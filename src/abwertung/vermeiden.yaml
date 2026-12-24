@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fair formulieren
+description: Verallgemeinernde und abwertende Äußerungen durch genaue, faire Sätze ersetzen.
+competencies: [diskriminierende-sprache]
+scope: |
+  Fair ist eine Aussage, die genau sagt, was wann geschah und wen sie betrifft, ohne „alle“, „immer“, „typisch“ und ohne
+  abwertende Bilder. So wird aus „Die sind alle unordentlich“: „Nach der Pause lag gestern Papier unter drei Tischen.“
+blocks:
+  - type: section
+    id: einstieg
+    title: Weg vom „die“
+    blocks:
+      - type: single-choice
+        id: einstieg-genau
+        text: "Welche Fassung ist fair? Ausgangssatz: „Die Kleinen aus der 5. Klasse sind alle so nervig.“"
+        options:
+          - text: "„Heute in der Pause haben zwei Kinder aus der 5. Klasse gedrängelt.“"
+            correct: true
+            info: "Wann, wer, was: eine prüfbare Tat ohne Urteil über alle."
+          - text: "„Manche Kleinen sind halt nervig, so sind sie.“"
+            correct: false
+            info: "„so sind sie“ bleibt ein starres Bild."
+          - text: "„Die 5. Klasse ist nicht ganz so schlimm.“"
+            correct: false
+            info: "Auch das bewertet die ganze Gruppe."
+        explanation: "Genau werden hilft: Zeit, Personen, Tat."
+  - type: section
+    id: regel
+    title: Fair in drei Schritten
+    blocks:
+      - type: text
+        text: |
+          1. **Genau:** wann, wer, was.
+          2. **Keine Gruppenwörter mit „alle“ oder „immer“**, keine abwertenden Bilder.
+          3. **Sache statt Person:** Sag, was dich stört, und was du dir wünschst.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: abwertung-regler
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: sachlich-abwertend
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-abwertung }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
+          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
+      - type: ordering
+        id: umformung-schritte
+        text: "Bring die Schritte in die richtige Reihenfolge, um „Die Zorkianer sind immer so laut!“ fair zu sagen."
+        items:
+          - "Prüfen: Was ist wirklich passiert, und wann?"
+          - "Nur die Beteiligten nennen, nicht alle Zorkianer."
+          - "Die Tat beschreiben, ohne „immer“ und ohne Wertung."
+          - "Sagen, was man sich wünscht."
+        explanation: "Erst klären, dann eingrenzen, dann beschreiben, dann bitten."
+      - type: single-choice
+        id: hilfe-einspruch
+        text: "Jemand sagt: „Die aus der Parallelklasse sind eben so.“ Wie kannst du widersprechen, ohne selbst abzuwerten?"
+        options:
+          - text: "„Das weiß ich nicht. Wer genau war es, und was ist passiert?“"
+            correct: true
+            info: "Die Nachfrage bringt die Rede zurück zu Personen und Taten."
+          - text: "„Du bist ja noch dümmer als die.“"
+            correct: false
+            info: "Das wertet wieder ab, nur eine andere Person."
+          - text: "„Ja, ja, die halt.“"
+            correct: false
+            info: "Das stimmt dem Klischee zu."
+        explanation: "Nachfragen statt mitmachen."
+  - type: section
+    id: selbst
+    title: Schreib es fair
+    blocks:
+      - type: open-task
+        id: fair-schreiben
+        task: |
+          Schreib diese Sätze fair um: 1. „Die Zorkianer sind doch alle Angeber.“ 2. „Die aus der 9c sind wie eine Herde
+          Schafe.“ Nenne bei beiden das Muster.
+        points:
+          - text: In meinen Sätzen kommen kein „alle“, „immer“, „typisch“ und kein Tiervergleich vor.
+            source: /abwertung/muster/#regel
+          - text: Ich habe gesagt, was wann geschah oder was ich mir wünsche.
+            source: /abwertung/vermeiden/#regel
+          - text: Ich habe zu beiden das Muster genannt.
+            source: /abwertung/muster/#regel
+          - text: Meine Sätze sagen nichts Neues gegen die Gruppe.
+            kind: form
+        solution: |
+          1. (Verallgemeinerung) „Beim Turnier hat ein Spieler aus Zork dreimal gesagt, er sei der Beste. Ich fand das
+          störend.“ 2. (abwertender Tiervergleich) „In der Pause sind gestern viele aus der 9c zusammen zum Kiosk gegangen,
+          die Schlange war lang.“

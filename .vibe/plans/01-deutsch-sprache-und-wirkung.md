@@ -189,7 +189,7 @@ page, which a link. -->
 - [x] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
 - [x] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen
 - [x] Kapitel beeinflussen: Wiederholung, woerter (Feld wertung), saetze (Regler mit Bauplan, zuletzt)
-- [ ] Kapitel abwertung: muster, vermeiden
+- [x] Kapitel abwertung: muster, vermeiden
 - [ ] Vorschau, Prüfer Kind und Fach, Korrekturen, dann Fable-Prüfer und Nachprüfung
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

@@ -24,3 +24,8 @@
   rechts: "beeinflussen"
   linksSatz: "Du erfährst, was geschieht."
   rechtsSatz: "Du sollst etwas glauben, fühlen oder tun."
+- id: "sachlich-abwertend"
+  links: "sachlich"
+  rechts: "abwertend"
+  linksSatz: "Nennt, was geschehen ist, ohne Urteil über Menschen."
+  rechtsSatz: "Macht Menschen wegen ihrer Gruppe klein."

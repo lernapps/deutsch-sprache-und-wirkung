@@ -2,6 +2,7 @@
 /// <reference types="vite-plus/client" />
 import { describe, expect, it } from "vite-plus/test";
 import { parse } from "yaml";
+import abwRoh from "../data/regler-fassungen-abwertung.yaml?raw";
 import bauRoh from "../data/regler-bauplaene.yaml?raw";
 import dialektRoh from "../data/regler-fassungen-dialekt.yaml?raw";
 import ebenenRoh from "../data/regler-fassungen-ebenen.yaml?raw";
@@ -27,6 +28,7 @@ const saetze: [string, Fassung[]][] = [
   ["alltag-fach", parse(fachRoh)],
   ["dialekt-standard", parse(dialektRoh)],
   ["sache-beziehung", parse(ebenenRoh)],
+  ["sachlich-abwertend", parse(abwRoh)],
 ];
 const seeds = Array.from({ length: 500 }, (_, i) => i + 1);
 

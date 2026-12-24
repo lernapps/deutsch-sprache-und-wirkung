@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Diskriminierende Sprache
+summary: Abwertende Muster erkennen und fair formulieren.
+pages: [muster, vermeiden]

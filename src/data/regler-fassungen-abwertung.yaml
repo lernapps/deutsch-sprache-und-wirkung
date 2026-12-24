@@ -1,0 +1,85 @@
+# Sachlich (1) bis abwertend (5). Erfundene Gruppen, keine Schimpfwörter.
+- {
+    botschaft: laerm,
+    stufe: 1,
+    text: "Gestern war die Gruppe B beim Vorlesen laut.",
+    zuLinks: "Zeit und Tat: „Gestern“, „beim Vorlesen“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: laerm,
+    stufe: 3,
+    text: "Die Gruppe B ist ziemlich laut.",
+    zuLinks: "den Bezug auf eine Eigenschaft, die man hören kann",
+    zuRechts: "dass es ohne Zeit für alle gilt",
+  }
+- {
+    botschaft: laerm,
+    stufe: 5,
+    text: "Die aus Gruppe B sind alle Krawallmacher.",
+    zuLinks: "-",
+    zuRechts: "„alle“ und das abwertende Wort „Krawallmacher“",
+  }
+- {
+    botschaft: spiel,
+    stufe: 1,
+    text: "Ein Spieler vom FC Wolkenkuckucksheim hat gefoult.",
+    zuLinks: "eine Person und eine Tat",
+    zuRechts: "-",
+  }
+- {
+    botschaft: spiel,
+    stufe: 3,
+    text: "Die vom FC Wolkenkuckucksheim spielen hart.",
+    zuLinks: "den Bezug auf das Spiel",
+    zuRechts: "dass alle Spieler gemeint sind",
+  }
+- {
+    botschaft: spiel,
+    stufe: 5,
+    text: "Die vom FC Wolkenkuckucksheim sind doch alle Grobiane.",
+    zuLinks: "-",
+    zuRechts: "„alle“ und das abwertende Wort „Grobiane“",
+  }
+- {
+    botschaft: zork,
+    stufe: 1,
+    text: "Der Gast vom Planeten Zork hat seinen Stuhl nicht zurückgestellt.",
+    zuLinks: "eine Person und eine Tat",
+    zuRechts: "-",
+  }
+- {
+    botschaft: zork,
+    stufe: 3,
+    text: "Zorkianer sind unordentlich.",
+    zuLinks: "den Ausdruck ohne Schimpfwort",
+    zuRechts: "die Behauptung über alle Zorkianer",
+  }
+- {
+    botschaft: zork,
+    stufe: 5,
+    text: "Typisch Zork: benehmen sich wie die Gänse.",
+    zuLinks: "-",
+    zuRechts: "„Typisch“ und der Tiervergleich",
+  }
+- {
+    botschaft: neu,
+    stufe: 1,
+    text: "Die Neue aus der 9c hat noch nicht mitgesprochen.",
+    zuLinks: "eine Person, ein beobachtbares Verhalten",
+    zuRechts: "-",
+  }
+- {
+    botschaft: neu,
+    stufe: 3,
+    text: "Die Neuen aus der 9c reden kaum mit uns.",
+    zuLinks: "die Beschreibung des Verhaltens",
+    zuRechts: "dass es alle Neuen trifft",
+  }
+- {
+    botschaft: neu,
+    stufe: 5,
+    text: "Die aus der 9c sind sowieso alle eingebildet.",
+    zuLinks: "-",
+    zuRechts: "„sowieso alle“ und das Urteil „eingebildet“",
+  }
