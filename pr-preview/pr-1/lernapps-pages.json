@@ -26,6 +26,25 @@
       ]
     },
     {
+      "path": "dialekt/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/standard-und-bildungssprache"
+    },
+    {
+      "path": "dialekt/merkmale/",
+      "title": "Woran erkennst du einen Dialekt?",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "dialekt/passend/",
+      "title": "Wann passt Dialekt?",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
       "path": "stil/wiederholung/",
       "title": "Das brauchst du hier",
       "recap": "deutsch/nominalisierung-grossschreiben"
