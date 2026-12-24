@@ -48,6 +48,9 @@ blocks:
           [Europäischen Charta](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Charta_der_Regional-_oder_Minderheitensprachen)
           der Regional- oder Minderheitensprachen eine **Regionalsprache**.
 
+          Niederdeutsch gilt rechtlich als Sprache der Region, viele nennen es auch einen Dialekt. An seinen Lauten sieht man
+          gut, wie sich Dialekte unterscheiden.
+
           **Grammatik** unterscheidet sich: Von der Mitte Deutschlands nach Süden steht in der Alltagssprache oft der
           Artikel vor Vornamen: „**der** Simon“, „**die** Anna“
           ([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)).
@@ -97,17 +100,11 @@ blocks:
             correct: false
             info: "Alles ist richtig geschrieben, es ist nur regional."
         explanation: "Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist."
-      - type: single-choice
-        id: laut-probe
-        text: "Jemand hört „Water“. Welches Merkmal ist das?"
-        options:
-          - text: Ein Lautmerkmal
-            correct: true
-            info: "Der Laut ist anders (t statt ss), das Wort ist dasselbe wie „Wasser“."
-          - text: Ein Wortmerkmal
-            correct: false
-            info: "Es ist kein anderes Wort wie „Schrippe“, nur anders ausgesprochen."
-          - text: Ein Grammatikmerkmal
-            correct: false
-            info: "Am Satzbau und an den Formen ändert sich nichts."
+      - type: matching
+        id: art-neu
+        text: "Neue Fälle: Welche Art von Merkmal ist das?"
+        pairs:
+          - { left: "„Schipp“ statt „Schiff“ (niederdeutsch)", right: "Laut" }
+          - { left: "„Sonnabend“ statt „Samstag“", right: "Wort" }
+          - { left: "„Du bist größer wie ich.“", right: "Grammatik" }
         explanation: "Frag: Ist es ein anderes Wort, ein anderer Laut oder ein anderer Bau?"

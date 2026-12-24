@@ -12,15 +12,15 @@ blocks:
     blocks:
       - type: single-choice
         id: einstieg-genau
-        text: "Welche Fassung ist fair? Ausgangssatz: „Die Kleinen aus der 5. Klasse sind alle so nervig.“"
+        text: "Welche Fassung ist fair? Ausgangssatz: „Die vom Chor Nebelhorn sind alle so nervig.“"
         options:
-          - text: "„Heute in der Pause haben zwei Kinder aus der 5. Klasse gedrängelt.“"
+          - text: "„Heute haben zwei aus dem Chor vorne gedrängelt.“"
             correct: true
             info: "Wann, wer, was: eine prüfbare Tat ohne Urteil über alle."
-          - text: "„Manche Kleinen sind halt nervig, so sind sie.“"
+          - text: "„Manche aus dem Chor sind halt nervig, so sind sie eben.“"
             correct: false
             info: "„so sind sie“ bleibt ein starres Bild."
-          - text: "„Die 5. Klasse ist nicht ganz so schlimm.“"
+          - text: "„Der Chor Nebelhorn ist gar nicht ganz so schlimm.“"
             correct: false
             info: "Auch das bewertet die ganze Gruppe."
         explanation: "Genau werden hilft: Zeit, Personen, Tat."
@@ -48,17 +48,25 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
-          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
-      - type: ordering
-        id: umformung-schritte
-        text: "Bring die Schritte in die richtige Reihenfolge, um „Die Zorkianer sind immer so laut!“ fair zu sagen."
-        items:
-          - "Prüfen: Was ist wirklich passiert, und wann?"
-          - "Nur die Beteiligten nennen, nicht alle Zorkianer."
-          - "Die Tat beschreiben, ohne „immer“ und ohne Wertung."
-          - "Sagen, was man sich wünscht."
-        explanation: "Erst klären, dann eingrenzen, dann beschreiben, dann bitten."
+          accepted: [{ answer: { "werte": [5, 1, 4, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [1, 5, 2, 4] }, seed: 1 }]
+      - type: multiple-choice
+        id: faire-fassungen
+        text: "Schwerer: Welche Sätze sind faire Fassungen von „Die Zorkianer sind immer so laut!“?"
+        options:
+          - text: "„Gestern haben zwei Gäste aus Zork beim Film laut geredet. Bitte seid leiser.“"
+            correct: true
+            info: "Zeit, Beteiligte, Tat und eine Bitte."
+          - text: "„Die meisten Zorkianer sind halt ziemlich laut, das weiß man doch.“"
+            correct: false
+            info: "„die meisten“ und „das weiß man“ bleiben ein Urteil über die Gruppe."
+          - text: "„Mich hat gestern das Reden beim Film gestört. Könnt ihr nächstes Mal leise sein?“"
+            correct: true
+            info: "Eine Ich-Botschaft mit Bitte, ohne Urteil über eine Gruppe."
+          - text: "„Nichts gegen Zorkianer, aber leise können die einfach nicht.“"
+            correct: false
+            info: "„Nichts gegen …, aber“ kündigt genau das Urteil an."
+        explanation: "Fair ist, was eine prüfbare Tat beschreibt und niemandem eine Eigenschaft zuschreibt."
       - type: single-choice
         id: hilfe-einspruch
         text: "Jemand sagt: „Die aus der Parallelklasse sind eben so.“ Wie kannst du widersprechen, ohne selbst abzuwerten?"
@@ -66,10 +74,10 @@ blocks:
           - text: "„Das weiß ich nicht. Wer genau war es, und was ist passiert?“"
             correct: true
             info: "Die Nachfrage bringt die Rede zurück zu Personen und Taten."
-          - text: "„Du bist ja noch dümmer als die.“"
+          - text: "„Ihr aus unserer Klasse urteilt ja immer so!“"
             correct: false
-            info: "Das wertet wieder ab, nur eine andere Person."
-          - text: "„Ja, ja, die halt.“"
+            info: "Auch das verallgemeinert, nur über eine andere Gruppe."
+          - text: "„Stimmt, das habe ich auch schon immer über die gedacht.“"
             correct: false
             info: "Das stimmt dem Klischee zu."
         explanation: "Nachfragen statt mitmachen."
@@ -80,18 +88,20 @@ blocks:
       - type: open-task
         id: fair-schreiben
         task: |
-          Schreib diese Sätze fair um: 1. „Die Zorkianer sind doch alle Angeber.“ 2. „Die aus der 9c sind wie eine Herde
-          Schafe.“ Nenne bei beiden das Muster.
+          Schreib diese Sätze fair um und nenne bei jedem das Muster:
+          1. „Die Zorkianer sind doch alle Angeber.“
+          2. „Die vom Chor Nebelhorn sind eine Herde Schafe.“
+          3. Schwerer: „Nett sind die Zorkianer ja, nur arbeiten können sie nicht.“
         points:
           - text: In meinen Sätzen kommen kein „alle“, „immer“, „typisch“ und kein Tiervergleich vor.
             source: /abwertung/muster/#regel
           - text: Ich habe gesagt, was wann geschah oder was ich mir wünsche.
             source: /abwertung/vermeiden/#regel
-          - text: Ich habe zu beiden das Muster genannt.
+          - text: Ich habe zu jedem Satz das Muster genannt, auch beim netten Anfang von Satz 3.
             source: /abwertung/muster/#regel
           - text: Meine Sätze sagen nichts Neues gegen die Gruppe.
             kind: form
         solution: |
-          1. (Verallgemeinerung) „Beim Turnier hat ein Spieler aus Zork dreimal gesagt, er sei der Beste. Ich fand das
-          störend.“ 2. (abwertender Tiervergleich) „In der Pause sind gestern viele aus der 9c zusammen zum Kiosk gegangen,
-          die Schlange war lang.“
+          Zum Beispiel: 1. (Verallgemeinerung) „Mich stört es, wenn jemand beim Turnier sagt, er sei der Beste.“
+          2. (Tiervergleich) „Ich würde gern von euch hören, was jeder selbst meint.“ 3. (Klischee mit nettem Vorspann)
+          „Beim Aufräumen gestern blieb Arbeit liegen. Können wir sie zusammen erledigen?“

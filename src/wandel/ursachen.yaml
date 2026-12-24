@@ -48,6 +48,10 @@ blocks:
               - Kam das Wort **von außen**?
               - Gab es die **Sache vorher nicht**?
               - Ist es **kürzer** geworden?
+              - Entstand es **im Netz** oder am Handy?
+              - Wurde eine **Regel oder Bezeichnung** geändert?
+
+              Oft passen mehrere Gründe. Dann zählt jeder, der wirklich mitwirkt.
       - type: example
         title: Vorsicht, typischer Fehler
         blocks:
@@ -73,24 +77,25 @@ blocks:
           rejected: [{ answer: ["kontakt"], seed: 1 }]
       - type: matching
         id: grund-zuordnen
-        text: "Schwerer, ohne Hinweise: Ordne jedem Wort seinen wichtigsten Grund zu."
+        text: "Schwerer, neue Fälle: Ordne jedem Wandel seinen wichtigsten Grund zu."
         pairs:
-          - { left: "Balkon", right: "Kontakt mit einer anderen Sprache" }
-          - { left: "Drohne (Fluggerät)", right: "neue Technik" }
-          - { left: "Uni", right: "Sprachökonomie" }
-          - { left: "Auszubildende statt Lehrling", right: "Wandel der Norm" }
-        explanation: "Frag bei jedem Wort: von außen, neue Sache, kürzer oder neu festgelegt?"
+          - { left: "„Balkon“ aus dem Französischen", right: "Kontakt mit einer anderen Sprache" }
+          - { left: "„E-Scooter“, seit es die Roller mit Motor gibt", right: "neue Sache oder Technik" }
+          - { left: "„Info“ statt „Information“", right: "Sprachökonomie" }
+          - { left: "„entfolgen“: jemandem im Netz nicht mehr folgen", right: "digitale Kommunikation" }
+          - { left: "„Känguru“ statt früher „Känguruh“", right: "Wandel der Norm" }
+        explanation: "Frag bei jedem: von außen, neue Sache, kürzer, im Netz oder neu geregelt?"
       - type: single-choice
         id: zwei-gruende
         text: "Jemand behauptet: „Bei ‚liken‘ ist nur Kontakt mit dem Englischen der Grund.“ Was stimmt?"
         options:
-          - text: Das Wort kommt aus dem Englischen, entstanden ist die Tätigkeit aber im Netz. Beides spielt mit.
+          - text: Woher das Wort kommt und wozu man es braucht, sind zwei Gründe.
             correct: true
             info: "Herkunft und Anlass sind zwei Fragen: woher das Wort kommt und wozu man es braucht."
-          - text: Es ist ein Erbwort, darum spielt kein Kontakt eine Rolle.
+          - text: Es ist ein Erbwort, darum spielt der Kontakt gar keine Rolle.
             correct: false
             info: "„to like“ ist englisch. Das Wort wurde übernommen."
-          - text: Es ist nur Sprachökonomie, weil „liken“ kürzer ist als „mögen“.
+          - text: Es ist Sprachökonomie, weil „liken“ kürzer ist als „mögen“.
             correct: false
             info: "„liken“ ist nicht kürzer als „mögen“, und es meint etwas anderes: auf den Daumen drücken."
         explanation: "Die Frage nach der Herkunft und die nach dem Anlass gehören zusammen."

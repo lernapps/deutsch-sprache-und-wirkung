@@ -13,12 +13,14 @@
       }
     - {
         stelle: alle,
+        ohne: " Eine Kugel Eis kostet dann 20 Cent mehr.",
         mit: " Jeder vernünftige Mensch findet das gut.",
         name: "die Verallgemeinerung „jeder“ (Frag: Wer genau?)",
         gewicht: 1,
       }
     - {
         stelle: frage,
+        ohne: " Öffnungszeiten und Angebot bleiben gleich.",
         mit: " Wollen Sie etwa, dass der Kiosk schließt?",
         name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
         gewicht: 2,
@@ -29,19 +31,21 @@
   signale:
     - {
         stelle: wort,
-        ohne: "eine Wiese",
-        mit: "eine Oase der Zukunft",
+        ohne: "eine Wiese mit zehn Bänken",
+        mit: "eine Wiese, eine Oase der Zukunft",
         name: "das Schlagwort „Zukunft“ (Frag: Was heißt das genau?)",
         gewicht: 1,
       }
     - {
         stelle: alle,
+        ohne: " Der Umbau beginnt im Mai.",
         mit: " Alle sagen das schon lange.",
         name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
         gewicht: 1,
       }
     - {
         stelle: frage,
+        ohne: " Die Kosten stehen noch nicht fest.",
         mit: " Wer will schon ewig im Beton leben?",
         name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
         gewicht: 2,
@@ -59,12 +63,14 @@
       }
     - {
         stelle: alle,
+        ohne: " Die Stellen fallen zum ersten Juli weg.",
         mit: " Alle anderen Firmen machen das immer so.",
         name: "die Verallgemeinerung „alle … immer“ (Frag: Wer genau?)",
         gewicht: 1,
       }
     - {
         stelle: frage,
+        ohne: " Der Betriebsrat wurde vorher informiert.",
         mit: " Sollen wir lieber alle im Chaos enden?",
         name: "die Suggestivfrage mit „Chaos“ (Frag: Welche Antwort soll ich geben?)",
         gewicht: 2,
@@ -82,13 +88,15 @@
       }
     - {
         stelle: alle,
+        ohne: " Die Handys bleiben bis Schulschluss aus.",
         mit: " Alle Eltern sind längst dafür.",
         name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
         gewicht: 1,
       }
     - {
         stelle: frage,
-        mit: " Wollen Sie wirklich, dass Ihr Kind den ganzen Tag am Handy klebt?",
+        ohne: " Ausnahmen gibt es für den Unterricht.",
+        mit: " Wollen Sie wirklich, dass Ihr Kind am Handy klebt?",
         name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
         gewicht: 2,
       }
@@ -105,13 +113,15 @@
       }
     - {
         stelle: alle,
-        mit: " Alle Goldfische wünschen sich das schon lange.",
+        ohne: " Sie kosten drei Euro das Stück.",
+        mit: " Alle Goldfische wünschen sich das.",
         name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
         gewicht: 1,
       }
     - {
         stelle: frage,
-        mit: " Wollen Sie wirklich, dass Ihre Goldfische weiter ohne Sonnenbrille leben?",
+        ohne: " Es gibt sie in Gelb und in Blau.",
+        mit: " Sollen Ihre Fische etwa weiter blinzeln?",
         name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
         gewicht: 2,
       }

@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
 recap: deutsch/standard-und-bildungssprache
+recapTitles:
+  deutsch/standard-und-bildungssprache: "Standard- und Bildungssprache"
 scope: |
   Alltagssprache spricht man mit Freunden und in der Familie. Standardsprache ist die überregionale Sprache, zum
   Beispiel in Nachrichten. Bildungssprache ist die genaue Sprache von Sachtexten und Unterricht.

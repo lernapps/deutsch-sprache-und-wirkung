@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
 recap: [deutsch/bedeutungswandel, deutsch/erbwort-lehnwort-fremdwort]
+recapTitles:
+  deutsch/bedeutungswandel: "Bedeutungswandel"
+  deutsch/erbwort-lehnwort-fremdwort: "Erbwort, Lehnwort, Fremdwort"
 scope: |
   Bedeutungswandel: Wörter ändern im Lauf der Zeit ihre Bedeutung. Erbwörter stammen aus der eigenen Sprachgeschichte,
   Lehnwörter wurden übernommen und angepasst, Fremdwörter haben die fremde Form behalten.

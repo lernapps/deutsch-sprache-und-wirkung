@@ -4,11 +4,11 @@
 - { id: stil.frage-wahl-verbal, text: "„{ausgang}“ Welcher Satz sagt dasselbe im Verbalstil?" }
 - {
     id: stil.frage-ordnen-nominal,
-    text: "„{ausgang}“ Baue daraus den Satz im Nominalstil. Tippe die Karten der Reihe nach an. Zwei Karten passen nicht.",
+    text: "„{ausgang}“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht.",
   }
 - {
     id: stil.frage-ordnen-verbal,
-    text: "„{ausgang}“ Baue daraus den Satz im Verbalstil. Tippe die Karten der Reihe nach an. Zwei Karten passen nicht.",
+    text: "„{ausgang}“ Baue daraus den Satz im Verbalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht.",
   }
 - {
     id: stil.erkennen-nominal,
@@ -72,7 +72,7 @@
 - { id: signale-mehrere, text: "{signale}" }
 - { id: fakt, text: "Die Tatsachen stehen trotzdem da (Frage: {fakt})" }
 - { id: nur-fakt, text: "Er beantwortet nur die Frage „{fakt}“ und will dich zu nichts bewegen" }
-- { id: zieht, text: "Schau auf „{text}“ Zum Pol „{pol}“ ziehen: {merkmale}." }
+- { id: zieht, text: "Schau auf „{text}“ Das zählt für „{pol}“: {merkmale}." }
 - { id: ohne-merkmal, text: "Schau auf „{text}“ Darin fehlt ein deutliches Merkmal für „{gegenpol}“." }
 - { id: mehrere, text: "{anzahl} Sätze liegen noch nicht richtig. Einer davon:" }
 - { id: vergleich, text: "Vergleiche „{a}“ und „{b}“ Welcher Satz liegt näher bei „{links}“, welcher bei „{rechts}“?" }
@@ -93,7 +93,7 @@
 - { id: netz.einsetzen.fehlt, text: "Wähl zuerst ein Wort." }
 - { id: netz.kandidaten, text: "Wörter" }
 - { id: netz.fehlt, text: "Wähl zuerst ein Wort." }
-- { id: netz.steckbrief.auftrag.ursache, text: "Warum gibt es das Wort „{wort}“ so?" }
+- { id: netz.steckbrief.auftrag.ursache, text: "Welcher Grund steckt hinter „{wort}“?" }
 - { id: netz.steckbrief.auftrag.wertung, text: "Wie bewertet das Wort „{wort}“ die Sache?" }
 - { id: netz.steckbrief.spur, text: "Spur:" }
 - { id: netz.steckbrief.feld.ursache, text: "Ursache" }
@@ -106,16 +106,13 @@
 - { id: netz.steckbrief.wahl.aufwertend, text: "aufwertend oder beschönigend" }
 - { id: netz.steckbrief.wahl.neutral, text: "neutral" }
 - { id: netz.steckbrief.wahl.abwertend, text: "abwertend" }
-- {
-    id: netz.steckbrief.falsch.ursache.kontakt,
-    text: "Prüfe: Kam das Wort von außen, und ist das der Hauptgrund? {merkmal}",
-  }
-- { id: netz.steckbrief.falsch.ursache.neu, text: "Prüfe: Gab es die Sache vorher wirklich nicht? {merkmal}" }
-- { id: netz.steckbrief.falsch.ursache.oekonomie, text: "Prüfe: Ist das Wort kürzer geworden? {merkmal}" }
-- { id: netz.steckbrief.falsch.ursache.digital, text: "Prüfe: Entstand es durch Internet oder Handy? {merkmal}" }
+- { id: netz.steckbrief.falsch.ursache.kontakt, text: "Prüfe: Kam das Wort von außen, und ist das hier entscheidend?" }
+- { id: netz.steckbrief.falsch.ursache.neu, text: "Prüfe: Gab es die Sache vorher wirklich nicht?" }
+- { id: netz.steckbrief.falsch.ursache.oekonomie, text: "Prüfe: Ist das Wort kürzer geworden?" }
+- { id: netz.steckbrief.falsch.ursache.digital, text: "Prüfe: Entstand es durch Internet oder Handy?" }
 - {
     id: netz.steckbrief.falsch.ursache.norm,
-    text: "Prüfe: Wurde eine Regel oder Bezeichnung neu festgelegt oder gilt sie nicht mehr? {merkmal}",
+    text: "Prüfe: Wurde eine Regel oder Bezeichnung neu festgelegt, oder gilt sie nicht mehr?",
   }
 - {
     id: netz.steckbrief.falsch.wertung.aufwertend,

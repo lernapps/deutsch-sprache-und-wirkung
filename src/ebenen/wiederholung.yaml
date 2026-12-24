@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
 recap: deutsch/kommunikationsmodell
+recapTitles:
+  deutsch/kommunikationsmodell: "Kommunikationsmodell"
 scope: |
   Im Kommunikationsmodell schickt ein Sender eine Nachricht an einen Empfänger. Ein Missverständnis entsteht, wenn der
   Empfänger etwas anderes versteht, als der Sender meint.

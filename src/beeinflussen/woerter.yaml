@@ -75,15 +75,15 @@ blocks:
         explanation: "Das nüchterne Wort sagt, was wirklich geschieht."
       - type: multiple-choice
         id: schlagwoerter
-        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Freiheit und Zukunft: Wählt die Liste Sonne! Am Freitag öffnet die Wahlurne um acht Uhr.“"
+        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Wählt die Liste Sonne! Am Freitag öffnet das Wahllokal um acht Uhr.“"
         options:
-          - text: Freiheit
+          - text: Gerechtigkeit
             correct: true
             info: "Ein großes Wort, das offenlässt, was gemeint ist."
-          - text: Zukunft
+          - text: Fortschritt
             correct: true
-            info: "Jeder will Zukunft, aber was genau versprochen wird, bleibt offen."
-          - text: Wahlurne
+            info: "Fast jeder will Fortschritt, aber was genau versprochen wird, bleibt offen."
+          - text: Wahllokal
             correct: false
             info: "Das ist eine Sache, die man genau benennen kann."
           - text: Freitag

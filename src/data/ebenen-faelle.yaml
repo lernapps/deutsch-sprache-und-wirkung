@@ -8,7 +8,7 @@
     - "Die Mutter ist enttäuscht von Tim."
   beziehung:
     - "Ich ärgere mich, weil du nicht mitdenkst."
-    - "Ich bin froh, dass du noch wach bist."
+    - "Ich bitte dich freundlich, das Licht auszumachen."
     - "In der Küche ist noch Licht an."
   signal: "„schon wieder“ und das Seufzen"
 - id: mathe
@@ -32,7 +32,7 @@
     - "Jonas macht sich Sorgen um seine Schwester."
   beziehung:
     - "Ich mache mir Sorgen um dich."
-    - "Du bist undankbar für das Essen."
+    - "Ich ärgere mich, weil du mein Essen verschmähst."
     - "Auf deinem Teller liegt noch alles."
   signal: "die leise Stimme und die Hand auf der Schulter"
 - id: ball

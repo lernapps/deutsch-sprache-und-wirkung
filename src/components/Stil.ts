@@ -168,10 +168,11 @@ export function kartenFuer(p: Plan, z: Zeit, ziel: Stilname): { karten: string[]
     const d = `durch ${p.agentAkk}`;
     return {
       karten: [...vorn, b, d],
-      folgen: [
-        [...vorn, b, d],
-        [...vorn, d, b],
-      ],
+      // Auch „erfolgte in Hamburg …“ ist richtiges Deutsch.
+      folgen: (p.ort ? [vorn, [...vorn.filter((k) => k !== p.ort), p.ort]] : [vorn]).flatMap((v) => [
+        [...v, b, d],
+        [...v, d, b],
+      ]),
     };
   }
   const t = verbalTeile(p, z);
@@ -186,7 +187,15 @@ export function kartenFuer(p: Plan, z: Zeit, ziel: Stilname): { karten: string[]
     [t.agent, t.pron],
   ];
   const folgen = vorn.flatMap((v) => hinten.map((h) => [t.konj.toLowerCase(), ...v, verbEnde(p, z), t.verb, ...h]));
-  return { karten: folgen[0] as string[], folgen };
+  // Der Ort darf auch im Hauptsatz stehen: „…, prüfte es der Techniker in Hamburg.“
+  const imHauptsatz = t.ort
+    ? [
+        [t.pron, t.agent, t.ort],
+        [t.agent, t.pron, t.ort],
+        [t.pron, t.ort, t.agent],
+      ].map((h) => [t.konj.toLowerCase(), t.subjekt, verbEnde(p, z), t.verb, ...h])
+    : [];
+  return { karten: folgen[0] as string[], folgen: [...folgen, ...imHauptsatz] };
 }
 
 /** Zwei Karten mit falscher Form (Fall und Zeit): Das Kind muss die richtige auswählen, nicht nur sortieren. */

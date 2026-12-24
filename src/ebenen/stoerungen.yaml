@@ -15,13 +15,13 @@ blocks:
         id: einstieg-streit
         text: "Sie: „Der Müll steht noch da.“ Er: „Ja, ich bin ja nicht dein Diener!“ Warum streiten sie?"
         options:
-          - text: Er hört einen Vorwurf auf der Beziehungsebene, obwohl sie vielleicht nur die Sache meinte.
+          - text: Er hört einen Vorwurf, wo sie vielleicht nur die Sache meinte.
             correct: true
             info: "Er antwortet auf das, was er über das Verhältnis herausgehört hat."
-          - text: Er hat die Sache nicht verstanden.
+          - text: Er hat nicht verstanden, dass es um den Müll geht.
             correct: false
             info: "Er weiß, dass es um den Müll geht."
-          - text: Der Müll ist zu schwer.
+          - text: Der Müll ist zu schwer, und er will ihn nicht tragen.
             correct: false
             info: "Davon ist nicht die Rede."
         explanation: "Störungen entstehen, wenn die Ebenen verwechselt werden."
@@ -31,10 +31,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          So wird ein Vorwurf zur Bitte:
+          Ein **Empfänger** hört manchmal nur den Vorwurf, obwohl der **Sender** vor allem die Sache meinte. Dann streitet
+          man über den Ärger statt über die Sache. So wird ein Vorwurf zur Bitte:
 
           1. Nenne die **Sache** ohne „immer“, „schon wieder“, „typisch“.
-          2. Sag, wie es **dir** geht („Ich …“).
+          2. Sag, wie es **dir** geht: eine **Ich-Botschaft** („Ich …“).
           3. Äußere eine **Bitte**.
 
           Statt „Du hast schon wieder das Licht angelassen!“: „Das Licht in der Küche ist noch an. Ich möchte Strom sparen.
@@ -43,6 +44,8 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: "Jeder Satz hat beide Ebenen. Der Regler fragt, welche **lauter** klingt, wenn du nur die Wörter liest, ohne Ton und Körpersprache."
       - type: vue-component
         id: ebenen-regler
         component: Regler
@@ -54,19 +57,19 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
-          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [3, 1, 3, 5] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [3, 5, 3, 1] }, seed: 1 }]
       - type: single-choice
         id: beste-umformung
         text: "Welche Fassung behält die Sache und schont die Beziehung? Ausgangssatz: „Du kommst ja immer zu spät!“"
         options:
-          - text: "„Wir wollten um vier beginnen. Ich warte ungern. Kommst du nächstes Mal pünktlich?“"
+          - text: "„Wir wollten um vier anfangen. Ich warte ungern. Kommst du pünktlich?“"
             correct: true
             info: "Sache, Ich-Botschaft und Bitte, ohne „immer“."
-          - text: "„Schön, dass du auch mal da bist.“"
+          - text: "„Schön, dass du es heute auch noch geschafft hast, bei uns zu sein.“"
             correct: false
             info: "Ironie verletzt: „auch mal“ ist ein Vorwurf."
-          - text: "„Vielleicht kommst du irgendwann.“"
+          - text: "„Ist nicht schlimm, komm einfach irgendwann, wir warten sowieso gern.“"
             correct: false
             info: "Die Sache (wann beginnen wir?) geht verloren."
         explanation: "Gute Umformungen verschweigen die Sache nicht."

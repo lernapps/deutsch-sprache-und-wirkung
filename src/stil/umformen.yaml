@@ -34,7 +34,7 @@ blocks:
         explanation: "Beim Erzählen tragen meist Verben die Handlung. Der Bericht macht daraus Nomen."
   - type: section
     id: regel
-    title: Zwei Stile
+    title: So formst du um
     blocks:
       - type: text
         text: |
@@ -104,15 +104,15 @@ blocks:
         component: Stil
         props: { modus: wahl, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [1] }, seed: 1 }]
-          rejected: [{ answer: { werte: [2] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [1] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2] }, seed: 1 }]
       - type: vue-component
         id: umformen-wahl-verbal
         component: Stil
         props: { modus: wahl, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [1] }, seed: 1 }]
-          rejected: [{ answer: { werte: [2] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [1] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2] }, seed: 1 }]
       - type: text
         text: "Jetzt ohne Angebote. Baue den Satz selbst aus Karten."
       - type: vue-component
@@ -120,15 +120,15 @@ blocks:
         component: Stil
         props: { modus: ordnen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
-          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
       - type: vue-component
         id: umformen-ordnen-nominal
         component: Stil
         props: { modus: ordnen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
-          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
       - type: single-choice
         id: wer-fragt
         text: "Schwer: Im Protokoll steht nur „Die Befragung des Reporters dauerte lange.“ Wer hat gefragt?"

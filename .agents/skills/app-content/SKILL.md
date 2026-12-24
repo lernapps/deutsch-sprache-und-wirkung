@@ -15,9 +15,17 @@ Lernlandkarte (lernapps.net/apps/map/deutsch/), kein Lehrplan.
 
 ## Competencies
 
-Strang `deutsch/sprache`, je Seite genau ein Baustein. Kapitel: `wandel` (sprachwandel), `dialekt` (dialekt), `stil`
-(nominalstil-und-verbalstil, fachsprache), `ebenen` (sach-und-beziehungsebene), `beeinflussen`
-(manipulation-durch-sprache), `abwertung` (diskriminierende-sprache). Wortlaut der „Ich kann …“-Sätze: die Karte.
+Strang `deutsch/sprache`, je Lernseite genau ein Baustein („Ich kann …“-Wortlaut: die Karte).
+
+| Kapitel (`src/`) | Seiten | Baustein | Wiederholungsseite |
+|---|---|---|---|
+| `wandel` | ursachen, formen | sprachwandel | bedeutungswandel, erbwort-lehnwort-fremdwort |
+| `dialekt` | merkmale, passend | dialekt | standard-und-bildungssprache |
+| `stil` | erkennen, umformen | nominalstil-und-verbalstil | nominalisierung-grossschreiben |
+| `stil` | fachsprache | fachsprache | (wie oben) |
+| `ebenen` | trennen, stoerungen | sach-und-beziehungsebene | kommunikationsmodell |
+| `beeinflussen` | woerter, saetze | manipulation-durch-sprache | nachricht-und-kommentar, rhetorische-figuren |
+| `abwertung` | muster, vermeiden | diskriminierende-sprache | keine (Voraussetzung übt die App selbst) |
 
 ## Content structure
 
@@ -29,14 +37,25 @@ Checkliste und Musterlösung). `scope` in app.yaml und auf jeder Seite.
 ## Terminology
 
 Du-Anrede, einfache Sprache. Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar:
-Verbalstil, Nominalstil, Sachebene, Beziehungsebene, Fachsprache, Dialekt, Umgangssprache, Standardsprache,
-beschönigendes Wort, Schlagwort, suggestive Frage, Klischee. KMK-Fachausdrücke (Nomen, Verb, Subjekt, Genitiv).
+Sprachwandel, Dialekt, Standardsprache, Verbalstil, Nominalstil, Fachsprache, Sachebene, Beziehungsebene,
+Euphemismus, Schlagwort, Suggestivfrage, Verallgemeinerung, Diskriminierende Sprache, Klischee. Schulübliche
+Ausdrücke (Nomen, Verb, Subjekt, Genitiv).
 
 ## Exercise patterns
 
-Zuordnen, urteilen mit Grund, umformen (generiert, `Stil`), ordnen (`Regler`), Steckbrief (`Wortnetz`), zwei Ebenen
-(`ZweiEbenen`), eigene Umschreibung (`open-task`). Komponenten: `src/components/`, Daten `src/data/`, Kindertexte
-als Daten. Kein Generator erfindet Fakten; Generiertes prüft ein Test an allen Bauplänen.
+Alle Kindertexte der Komponenten stehen in `src/data/meldungen.yaml`.
+
+- `Stil` (eigene Komponente): `wahl` und `ordnen` zu Verbal-/Nominalstil (`erkennen` ist nicht mehr im Einsatz), Sätze aus Bauplänen in
+  `src/data/stil-plaene.yaml`.
+- `Regler` (K-13, Kopie aus lernapps/deutsch-zeitung-werbung-film-theater): `einordnen`, `reihe`. Polpaare in
+  `regler-polpaare.yaml`, feste Fassungen in `regler-fassungen-*.yaml` (Stufe 1–5, `zuLinks`/`zuRechts`),
+  gebaute in `regler-bauplaene.yaml`.
+- `Wortnetz` (K-14, Kopie aus lernapps/deutsch-sprache-in-gebrauch, hier um die Steckbrief-Felder `ursache` und
+  `wertung` erweitert): `netze-ursache.yaml`, `netze-wertung.yaml`, `netze-fach.yaml` (Modus `einsetzen`).
+- `ZweiEbenen` (eigene Komponente): Fälle in `ebenen-faelle.yaml`, je Ebene die erste Deutung richtig.
+- Dazu Auswahl, Zuordnen, Ordnen und am Kapitelende eine `open-task` mit Checkliste und Musterlösung.
+
+Nach Änderungen an Daten ändern sich die Beispielantworten (`examples`, Seed 1): neu berechnen.
 
 ## Figures
 
@@ -44,13 +63,17 @@ Keine Bilder. Wenn doch, selbst gezeichnet mit alt-Text.
 
 ## Sources
 
-Fakten zu Sprachwandel und Dialekt nur aus geöffneten Quellen (DWDS, Atlas zur deutschen Alltagssprache, Europäische
-Charta, Amtliches Regelwerk), mit Link auf der Seite. Alte Texte nur gemeinfrei mit Quelle.
+- Sprachwandel: DWDS (Herkunft und Wertung der Wörter), Stand 12/2026. „Nullwachstum“ hat dort keinen Eintrag,
+  darum „Minuswachstum“ (verhüllend).
+- Dialekt: [Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/) (Brötchenwörter, Artikel vor
+  Vornamen), DWDS-Etymologie (niederdeutsche Formen), Europäische Charta der Regional- oder Minderheitensprachen.
+- Alter Text: Brüder Grimm, „Der Froschkönig“ (1857), Wikisource, gemeinfrei.
+- Alle Situationen, Gruppen und Beispielsätze sind erfunden.
 
 ## Adding a chapter or round
 
-Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `app.yaml` eintragen, Daten nach `src/data/`,
-`npx --no -- lernapps check`, committen.
+Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` unter `chapters` eintragen, Daten nach
+`src/data/`, für neue Komponentendaten einen Test in `src/components/`, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
@@ -61,3 +84,7 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `app.yaml` eintragen, 
   zwei Zusatzkarten mit falscher Form, sonst ist sie bloßes Sortieren.
 - Generierte Sätze eindeutig halten: handelnde Person männlich Singular, damit „ihn/ihr/sie“ nur eine Lesart hat.
 - Keine Schimpfwörter oder abwertenden Bezeichnungen, auch nicht als Beispiel; erfundene Gruppen.
+- Kein Wort darf allein die Lösung verraten (früher: „erfolgte“ nur im richtigen Satz). Richtige Option nicht als
+  einzige lang; „Schwer“ heißt neuer Fall, nicht Wortlaut der Regel.
+- Dialekt (Stufe 1) braucht eigene Laute; regionale Wörter und Vornamenartikel allein sind „regional gefärbt“.
+- Abwertung: Behauptung über alle steht auf Stufe 4 oder 5, nie in der Mitte.

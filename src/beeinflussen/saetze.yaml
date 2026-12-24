@@ -16,13 +16,13 @@ blocks:
         id: einstieg-frage
         text: "Was tut diese Frage: „Wollen Sie wirklich, dass unsere Stadt im Müll versinkt?“"
         options:
-          - text: Sie legt die Antwort „Nein“ in den Mund und malt eine Übertreibung.
+          - text: Sie legt dir die Antwort „Nein“ in den Mund.
             correct: true
             info: "Eine Suggestivfrage lässt nur eine Antwort angenehm erscheinen."
-          - text: Sie fragt offen nach deiner Meinung.
+          - text: Sie fragt offen, was du über die Stadt denkst.
             correct: false
             info: "Offen wäre: „Wie finden Sie die Sauberkeit in der Stadt?“"
-          - text: Sie informiert über die Müllmenge.
+          - text: Sie informiert dich, wie viel Müll anfällt.
             correct: false
             info: "Eine Menge wird nicht genannt."
         explanation: "Frag dich: Welche Antwort soll ich geben?"
@@ -38,7 +38,11 @@ blocks:
         explanation: Aus einzelnen Fällen wird „alle“, „immer“ oder „niemand“.
       - type: text
         text: |
-          Dazu kommen **Beschönigung** („passt die Preise an“) und **Schlagwort** („Zukunft“).
+          Dazu kommen **Beschönigung** (Euphemismus, „passt die Preise an“) und **Schlagwort** („Zukunft“). Wie ein Kommentar
+          will ein Satz mit diesen Mitteln, dass du etwas meinst.
+
+          **Wie stark?** Jedes Mittel schiebt den Satz ein Stück, die **Suggestivfrage zwei Stücke**, weil sie dir die Antwort
+          vorgibt.
 
           **Entlarven:** Was wird mir in den Mund gelegt? **Wer genau** sind „alle“? Was **heißt** das Wort? Was
           **passiert wirklich**?
@@ -47,7 +51,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Jede Frage ist nicht suggestiv. „Wann beginnt der Kiosk?“ fragt offen. Suggestiv ist sie erst, wenn die
+              Nicht jede Frage ist suggestiv. „Wann beginnt der Kiosk?“ fragt offen. Suggestiv ist sie erst, wenn die
               Antwort schon darin steckt.
   - type: section
     id: uebung
@@ -65,8 +69,8 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [5, 1, 4, 2] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1, 5, 2, 4] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [5, 1, 4, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [1, 5, 2, 4] }, seed: 1 }]
       - type: text
         text: "Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu beeinflussend."
       - type: vue-component
@@ -81,8 +85,8 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [0, 2, 3, 1] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1, 3, 2, 0] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [0, 2, 3, 1] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [1, 3, 2, 0] }, seed: 1 }]
       - type: multiple-choice
         id: flugblatt
         text: "Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollen Sie, dass unsere Kinder im Matsch spielen? Stimmen Sie am Sonntag für die Zukunft!“ Welche Mittel stecken darin?"

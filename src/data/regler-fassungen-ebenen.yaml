@@ -31,7 +31,7 @@
     botschaft: jacke,
     stufe: 3,
     text: "Deine Jacke liegt auf dem Stuhl.",
-    zuLinks: "den Ort der Jacke",
+    zuLinks: "der Ort der Jacke",
     zuRechts: "das Wort „Deine“, das dich anspricht",
   }
 - {
@@ -67,7 +67,7 @@
     botschaft: ball,
     stufe: 3,
     text: "Du hast den Ball in die Hecke geschossen.",
-    zuLinks: "den Ort des Balls",
+    zuLinks: "der Ort des Balls",
     zuRechts: "„Du hast“, das die Schuld zuweist",
   }
 - {

@@ -1,6 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
 recap: [deutsch/nachricht-und-kommentar, deutsch/rhetorische-figuren]
+recapTitles:
+  deutsch/nachricht-und-kommentar: "Nachricht und Kommentar"
+  deutsch/rhetorische-figuren: "Rhetorische Figuren"
 scope: |
   Eine Nachricht informiert sachlich, ein Kommentar sagt, was jemand davon hält. Rhetorische Figuren wie die
   rhetorische Frage oder die Antithese sind sprachliche Mittel, die wirken sollen.

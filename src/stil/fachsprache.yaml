@@ -16,13 +16,13 @@ blocks:
         id: einstieg-arzt
         text: "Du sagst: „Ich hab mir den Arm gebrochen.“ Im Arztbericht steht: „Fraktur der linken Speiche.“ Was sagt der Bericht zusätzlich?"
         options:
-          - text: Welcher Knochen gebrochen ist und auf welcher Seite.
+          - text: Welcher Knochen es ist und auf welcher Seite.
             correct: true
             info: "„Speiche“ ist einer der beiden Unterarmknochen, „links“ die Seite."
-          - text: Dass der Bruch sehr weh tut.
+          - text: Dass der Bruch beim Bewegen sehr weh tut.
             correct: false
             info: "Darüber sagt der Bericht nichts."
-          - text: Wie der Unfall passiert ist.
+          - text: Wie und wo der Unfall passiert ist.
             correct: false
             info: "Auch darüber sagt er nichts."
         explanation: "Fachsprache nennt Dinge genau, damit Fachleute nichts verwechseln."
@@ -55,7 +55,7 @@ blocks:
             info: "„Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin."
           - text: Nominalstil
             correct: true
-            info: "Die Nomen „Wundversorgung“ tragen die Handlung, „erfolgt“ sagt wenig."
+            info: "Das Nomen „Wundversorgung“ trägt die Handlung, „erfolgt“ sagt wenig."
           - text: Umgangssprache
             correct: false
             info: "Im Satz steht kein Wort wie „hab“ oder „rum“."
@@ -133,8 +133,8 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
-          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [3, 1, 3, 5] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [3, 5, 3, 1] }, seed: 1 }]
   - type: section
     id: selbst
     title: Dein Fachtext

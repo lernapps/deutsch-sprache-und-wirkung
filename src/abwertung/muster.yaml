@@ -16,13 +16,13 @@ blocks:
         id: einstieg-parallel
         text: "Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse schummeln immer.“ Was ist das Problem?"
         options:
-          - text: Aus einem Vorfall wird ein Urteil über alle in der Gruppe.
+          - text: Aus einem Vorfall wird ein Urteil über alle.
             correct: true
             info: "„immer“ und „die“ machen aus einzelnen Menschen eine starre Gruppe."
-          - text: Man darf nie über ein Spiel sprechen.
+          - text: Man darf über ein verlorenes Spiel nicht reden.
             correct: false
             info: "Über das Spiel darf man sprechen."
-          - text: Der Satz ist zu kurz.
+          - text: Der Satz nennt das Ergebnis des Spiels nicht.
             correct: false
             info: "Die Länge ist nicht das Problem."
         explanation: "Wer alle meint, trifft auch die, die gar nichts getan haben."
@@ -30,6 +30,12 @@ blocks:
     id: regel
     title: So erkennst du Abwertung
     blocks:
+      - type: text
+        text: |
+          In diesem Kapitel kommen **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor Nebelhorn und
+          die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung oft an Herkunft,
+          Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen zu
+          benachteiligen.
       - type: definition
         term: Diskriminierende Sprache
         explanation: Sprache, die Menschen abwertet, weil sie zu einer Gruppe gehören.
@@ -38,16 +44,18 @@ blocks:
         explanation: Ein starres Bild von einer Gruppe, das viele ungeprüft weitergeben.
       - type: text
         text: |
-          **Muster:** **Verallgemeinerung** („die immer“), **Klischee** („Fans von X sind laut“), **abwertender Vergleich**
+          **Muster:** **Verallgemeinerung** (ein Verhalten für alle: „die immer“), **Klischee** (eine Eigenschaft, die alle haben
+          sollen: „Chorsänger sind eitel“), **abwertender Vergleich**
           („benehmen sich wie Gänse“), **Spott über Merkmale**, **verkleinern** („ihr Kleinen mit eurem Meinchen“).
       - type: matching
         id: muster-zuordnen
         text: "Welches Muster steckt im Satz?"
         pairs:
           - { left: "„Die Leute vom FC Wolkenkuckucksheim sind doch alle gleich.“", right: "Verallgemeinerung" }
-          - { left: "„Die aus der 9c sind wie eine Herde Schafe.“", right: "abwertender Tiervergleich" }
+          - { left: "„Die vom Chor Nebelhorn sind eine Herde Schafe.“", right: "abwertender Tiervergleich" }
           - { left: "„Na, ihr Zwerge, habt ihr auch schon ein Meinchen?“", right: "Verkleinern" }
           - { left: "„Zorkianer mit ihren Fühlern, so was Komisches!“", right: "Spott über ein Merkmal" }
+          - { left: "„Chorsänger sind eitel.“", right: "Klischee" }
         explanation: "Allen gemeinsam: Sie treffen eine Gruppe als Ganzes."
       - type: note
         title: "Merke: die Probe"
@@ -87,17 +95,17 @@ blocks:
         explanation: "Entscheidend sind Zeitbezug, Tat und ob eine Eigenschaft für alle behauptet wird."
       - type: single-choice
         id: klischee-probe
-        text: "Schwer: Welcher Satz ist ein Klischee, obwohl er nett klingt?"
+        text: "Schwer: Welcher Satz legt Menschen auf ein starres Bild fest?"
         options:
-          - text: "„Die Zorkianer sind alle so gute Köche.“"
+          - text: "„Von Zork? Dann kochst du sicher wunderbar!“"
             correct: true
-            info: "Auch ein Lob über alle ist ein starres Bild und passt nicht zu jedem."
-          - text: "„Mara hat sehr gut gekocht.“"
+            info: "Auch ohne „alle“: Aus der Herkunft wird eine Eigenschaft geschlossen. Ein nettes Klischee bleibt eines."
+          - text: "„Deine Suppe war gestern richtig gut, Zorx!“"
             correct: false
-            info: "Das gilt für eine Person und eine Tat."
-          - text: "„Heute schmeckt die Suppe besser als gestern.“"
+            info: "Das lobt eine Person für eine Tat."
+          - text: "„Alle am Tisch haben heute ihre Suppe aufgegessen.“"
             correct: false
-            info: "Hier geht es um die Suppe, nicht um Menschen."
+            info: "„alle am Tisch“ beschreibt, was heute geschah, und schreibt keiner Gruppe eine Eigenschaft zu."
         explanation: "Positive Klischees legen Menschen auch fest."
       - type: ordering
         id: stufen-ordnen

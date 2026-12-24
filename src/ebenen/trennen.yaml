@@ -31,7 +31,7 @@ blocks:
     blocks:
       - type: definition
         term: Sachebene
-        explanation: Das, was über die Sache gesagt wird.
+        explanation: Das, was der Sender dem Empfänger über die Sache sagt.
       - type: definition
         term: Beziehungsebene
         explanation: Das, was die Äußerung darüber zeigt, wie jemand zum anderen steht.
@@ -62,8 +62,8 @@ blocks:
           faelle: { data: ebenen-faelle }
           texte: { data: meldungen }
         examples:
-          accepted: [{ answer: { werte: [1, 0] }, seed: 1 }]
-          rejected: [{ answer: { werte: [2, 1] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [1, 0] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2, 1] }, seed: 1 }]
       - type: multiple-choice
         id: signale-finden
         text: "Schwerer: Welche Signale der Beziehungsebene stecken hier? Anna guckt weg und sagt leise: „Ach so. Du hast also ohne mich angefangen.“"
@@ -77,9 +77,12 @@ blocks:
           - text: Das Wort „angefangen“
             correct: false
             info: "Das ist die Sache: Man hat etwas begonnen."
-          - text: Die Uhrzeit
+          - text: Die Wörter „ohne mich“
+            correct: true
+            info: "„ohne mich“ sagt, dass sie sich ausgeschlossen fühlt."
+          - text: Das Wort „du“
             correct: false
-            info: "Eine Uhrzeit wird nicht genannt."
+            info: "Eine normale Anrede zeigt noch nichts über das Verhältnis."
         explanation: "Sache: Ihr habt begonnen. Beziehung: Anna fühlt sich ausgeschlossen."
       - type: matching
         id: signal-wirkung

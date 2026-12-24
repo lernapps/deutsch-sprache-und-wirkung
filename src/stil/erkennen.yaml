@@ -59,20 +59,33 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: erkennen-nominal
-        component: Stil
-        props: { modus: erkennen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
-        examples:
-          accepted: [{ answer: { werte: [0] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1] }, seed: 1 }]
-      - type: vue-component
-        id: erkennen-verbal
-        component: Stil
-        props: { modus: erkennen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
-        examples:
-          accepted: [{ answer: { werte: [0] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+      - type: matching
+        id: handlungswort
+        text: "Mach die Probe: Welches Wort sagt, was geschieht?"
+        pairs:
+          - { left: "Die Abfahrt des Busses erfolgt um acht Uhr.", right: "Abfahrt" }
+          - { left: "Um acht Uhr startet der Bus an der Haltestelle.", right: "startet" }
+          - { left: "Eine Prüfung der Räder findet jeden Monat statt.", right: "Prüfung" }
+          - { left: "In der Werkstatt ölt die Mechanikerin die Kette.", right: "ölt" }
+        distractors: ["Haltestelle", "Werkstatt"]
+        explanation: "Ist das Wort ein Nomen, steht der Satz im Nominalstil, ist es ein Verb, im Verbalstil."
+      - type: multiple-choice
+        id: nominal-ohne-erfolgt
+        text: "Vorsicht, nicht jeder Nominalstil hat „erfolgt“: Welche Sätze stehen im Nominalstil?"
+        options:
+          - text: Der Ausfall der Heizung dauerte drei Tage.
+            correct: true
+            info: "Was geschieht, sagt das Nomen „Ausfall“: Die Heizung fiel aus."
+          - text: Der Hund von Frau Berg frisst im Garten den Knochen.
+            correct: false
+            info: "Viele Nomen, aber „frisst“ sagt, was geschieht."
+          - text: Die Freude über den Sieg war groß.
+            correct: true
+            info: "„Freude“ und „Sieg“ stehen für: Man freute sich, weil man gesiegt hatte."
+          - text: Weil es in der Nacht stark regnete, fiel das Fest aus.
+            correct: false
+            info: "„regnete“ und „fiel aus“ tragen die Handlung."
+        explanation: "Entscheidend ist nicht die Zahl der Nomen, sondern welches Wort sagt, was geschieht."
       - type: text
         text: "Schwerer: Viele Sätze liegen zwischen den beiden Stilen. Schiebe jeden auf seine Stufe."
       - type: vue-component
@@ -86,8 +99,8 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [5, 1, 4, 2] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1, 5, 2, 4] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [3, 1, 3, 5] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [3, 5, 3, 1] }, seed: 1 }]
       - type: table
         caption: Wann passt welcher Stil?
         header: [Nominalstil passt eher, Verbalstil passt eher]

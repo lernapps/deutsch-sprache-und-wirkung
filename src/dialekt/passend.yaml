@@ -33,8 +33,8 @@ blocks:
         text: |
           Zwischen Dialekt und Standardsprache liegen Stufen:
 
-          - **Dialekt:** eigene Wörter, Laute, Grammatik („Der Paul holt Weckle.“).
-          - **regional gefärbt:** vor allem Standardsprache, mit einzelnen Merkmalen.
+          - **Dialekt:** eigene Laute, Wörter und Grammatik („Ik drink Water.“).
+          - **regional gefärbt:** vor allem Standardsprache, mit einzelnen Merkmalen („Der Paul holt Weckle.“).
           - **Standardsprache:** überall verständlich („Paul holt Brötchen.“).
 
           **Dialekt** zeigt, woher jemand kommt, und schafft **Nähe**. **Standardsprache** sorgt dafür, dass **alle**
@@ -62,8 +62,8 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
-          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [1, 3, 5, 4] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [5, 3, 1, 2] }, seed: 1 }]
       - type: multiple-choice
         id: wann-dialekt
         text: "Wann passt Dialekt gut? Wähle alle passenden Lagen."

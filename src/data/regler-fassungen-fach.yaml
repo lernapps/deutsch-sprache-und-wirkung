@@ -10,7 +10,7 @@
     botschaft: herz,
     stufe: 3,
     text: "Das Herz pumpt das Blut durch den Körper.",
-    zuLinks: "den einfachen Wortschatz",
+    zuLinks: "der einfache Wortschatz",
     zuRechts: "die ruhige, vollständige Aussage ohne Umgangswörter",
   }
 - {
@@ -52,7 +52,7 @@
     botschaft: wetter,
     stufe: 3,
     text: "Heute regnet es stark.",
-    zuLinks: "den einfachen Wortschatz",
+    zuLinks: "der einfache Wortschatz",
     zuRechts: "die sachliche Aussage ohne Bild",
   }
 - {

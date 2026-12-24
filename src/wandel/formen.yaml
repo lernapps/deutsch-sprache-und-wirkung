@@ -14,17 +14,17 @@ blocks:
     blocks:
       - type: single-choice
         id: einstieg-buk
-        text: "In einem alten Kochbuch steht: „Die Mutter buk einen Kuchen.“ Heute sagen viele …"
+        text: "In einem alten Buch steht „Die Mutter buk einen Kuchen“, deine Freundin sagt „backte“. Was stimmt?"
         options:
-          - text: "„Die Mutter backte einen Kuchen.“"
+          - text: Beide Formen gibt es, „backte“ ist heute üblicher.
             correct: true
-            info: "Aus der starken Form „buk“ wird die schwache „backte“. Das Wörterbuch nennt beide."
-          - text: "„Die Mutter backt einen Kuchen.“"
+            info: "Aus der starken Form „buk“ wird nach und nach die schwache „backte“. Das Wörterbuch nennt beide."
+          - text: „Buk“ war schon immer ein Fehler im Buch.
             correct: false
-            info: "Das ist Präsens. „buk“ ist Vergangenheit."
-          - text: "„Die Mutter gebacken einen Kuchen.“"
+            info: "„buk“ ist eine alte, richtige Form, kein Fehler."
+          - text: „Backte“ ist falsch, richtig bleibt nur „buk“.
             correct: false
-            info: "Hier fehlt „hat“: „hat gebacken“."
+            info: "„backte“ steht ebenso im Wörterbuch."
         explanation: "Viele Verben wechseln im Lauf der Zeit von starken zu schwachen Formen."
   - type: section
     id: regel
@@ -59,7 +59,7 @@ blocks:
         options:
           - text: "„daß“ mit ß"
             correct: true
-            info: "Seit 1996 schreibt man „dass“."
+            info: "Die Rechtschreibreform (beschlossen 1996, gültig seit 1998) schreibt „dass“."
           - text: "„dessen Töchter waren alle schön“ als Wortstellung"
             correct: true
             info: "Heute stünde das Verb am Ende: „dessen Töchter alle schön waren“."
@@ -72,13 +72,14 @@ blocks:
         explanation: "Alte Texte unterscheiden sich in Schreibung, Satzbau und Formen."
       - type: matching
         id: formen-zuordnen
-        text: "Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu."
+        text: "Neue Fälle: Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu."
         pairs:
-          - { left: "er buk", right: "er backte" }
-          - { left: "wegen dem Sturm", right: "wegen des Sturms" }
-          - { left: "sie fieng den Ball", right: "sie fing den Ball" }
-          - { left: "in dem Walde", right: "im Wald" }
-        explanation: "Manche Formen sind nur alt, andere nur umgangssprachlich."
+          - { left: "er molk die Kuh", right: "er melkte die Kuh" }
+          - { left: "trotz dem Lärm", right: "trotz des Lärms" }
+          - { left: "der Hut von dem Lehrer", right: "der Hut des Lehrers" }
+          - { left: "im Jahre 1900 ward es kalt", right: "im Jahr 1900 wurde es kalt" }
+        distractors: ["er milkte die Kuh"]
+        explanation: "Manche Formen sind alt, andere nur umgangssprachlich."
       - type: single-choice
         id: standard-wahl
         text: "Du schreibst an die Stadtverwaltung, warum euer Straßenfest ausgefallen ist. Welcher Satz passt?"
@@ -106,12 +107,13 @@ blocks:
         points:
           - text: Ich habe drei Unterschiede genannt, nicht nur die Länge oder den Inhalt.
             source: /wandel/formen/#regel
-          - text: Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau oder Form betrifft.
+          - text: Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau, Form oder Wortwahl betrifft.
             source: /wandel/formen/#regel
           - text: Meine heutige Fassung sagt dasselbe wie das Original.
             kind: form
         solution: |
           Zum Beispiel: „In alten Zeiten, als das Wünschen noch half, lebte ein König, dessen Töchter alle schön waren, aber
-          die jüngste war so schön, dass die Sonne selbst, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht
-          schien.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren
+          die jüngste war so schön, dass die Sonne selber, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht
+          schien.“ „Wenn der Tag sehr heiß war, ging das Königskind in den Wald und setzte sich an den Rand des kühlen
+          Brunnens.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren
           alle schön“ wird „alle schön waren“ (Satzbau).
