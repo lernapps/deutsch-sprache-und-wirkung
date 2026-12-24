@@ -97,15 +97,15 @@ blocks:
         component: Stil
         props: { modus: wahl, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [0] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+          accepted: [{ answer: { werte: [1] }, seed: 1 }]
+          rejected: [{ answer: { werte: [2] }, seed: 1 }]
       - type: vue-component
         id: umformen-wahl-verbal
         component: Stil
         props: { modus: wahl, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [0] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+          accepted: [{ answer: { werte: [1] }, seed: 1 }]
+          rejected: [{ answer: { werte: [2] }, seed: 1 }]
       - type: text
         text: "Jetzt ohne Angebote. Baue den Satz selbst aus Karten."
       - type: vue-component

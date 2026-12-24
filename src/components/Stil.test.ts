@@ -5,7 +5,8 @@ import planRoh from "../data/stil-plaene.yaml?raw";
 import texteRoh from "../data/meldungen.yaml?raw";
 import {
   check,
-  falsche,
+  ACHSEN,
+  angeboteFuer,
   generate,
   kartenFuer,
   nominal,
@@ -51,9 +52,12 @@ describe("Stil", () => {
     for (const [p, z, s] of faelle) {
       const zulaessig = kartenFuer(p, z, s).folgen.map((f) => `${f.join(" ")}.`);
       for (const andere of alleZeiten.filter((x) => x !== z)) {
-        const falsch = falsche(p, z, s, andere).map((f) => f.satz);
-        expect(new Set([satz(p, z, s), ...falsch]).size).toBe(4);
-        for (const f of falsch) expect(zulaessig).not.toContain(f);
+        for (const paar of ACHSEN[s]) {
+          const angebote = angeboteFuer(p, z, s, paar, andere);
+          expect(angebote[0]?.satz).toBe(satz(p, z, s));
+          expect(new Set(angebote.map((a) => a.satz)).size).toBe(4);
+          for (const a of angebote.slice(1)) expect(zulaessig).not.toContain(a.satz);
+        }
       }
     }
   });

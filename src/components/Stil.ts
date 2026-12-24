@@ -114,25 +114,48 @@ export function nominal(p: Plan, z: Zeit): string {
 
 export const satz = (p: Plan, z: Zeit, s: Stilname) => (s === "verbal" ? verbal(p, z) : nominal(p, z));
 
-/** Die falschen Angebote zum Zielsatz: falscher Fall, verschobene Zeit, vertauschte Rollen. */
-export function falsche(p: Plan, z: Zeit, ziel: Stilname, andere: Zeit): { fehler: string; satz: string }[] {
+export type Achse = "kasus" | "zeit" | "rolle";
+
+/** Ein Zielsatz mit den genannten Fehlern: falscher Fall, verschobene Zeit (`andere`), vertauschte Rollen. */
+export function mitFehlern(p: Plan, z: Zeit, ziel: Stilname, fehler: Achse[], andere: Zeit): string {
+  const zeit = fehler.includes("zeit") ? andere : z;
+  const kasus = fehler.includes("kasus");
+  const rolle = fehler.includes("rolle");
   const g = genus(p);
   if (ziel === "nominal") {
-    return [
-      { fehler: "kasus", satz: nominal({ ...p, subjektGen: p.subjektAkk }, z) },
-      { fehler: "zeit", satz: nominal(p, andere) },
-      {
-        fehler: "rolle",
-        satz: `${teil([PRAEP[z], nomenForm(p, z), p.subjektGen, p.ort, "erfolgte die", p.nomenB, p.agentGen, "durch", p.subjektAkk])}.`,
-      },
-    ];
+    const vorn = [PRAEP[zeit], nomenForm(p, zeit), kasus ? p.subjektAkk : p.subjektGen, p.ort];
+    const hinten = rolle
+      ? ["erfolgte die", p.nomenB, p.agentGen, "durch", p.subjektAkk]
+      : ["erfolgte", POSS[g], p.nomenB, "durch", p.agentAkk];
+    return `${teil([...vorn, ...hinten])}.`;
   }
-  const t = verbalTeile(p, z);
-  return [
-    { fehler: "kasus", satz: `${teil([t.konj, t.subjekt, t.ort, t.ende, t.verb, PRON_DAT[g], t.agent])}.` },
-    { fehler: "zeit", satz: verbal(p, andere) },
-    { fehler: "rolle", satz: `${teil([t.konj, t.subjekt, t.ort, t.ende, p.praetBSg, PRON_NOM[g], p.agentAkk])}.` },
-  ];
+  const t = verbalTeile(p, zeit);
+  const hinten = rolle ? [p.praetBSg, PRON_NOM[g], p.agentAkk] : [t.verb, kasus ? PRON_DAT[g] : t.pron, t.agent];
+  return `${teil([t.konj, t.subjekt, t.ort, t.ende, ...hinten])}.`;
+}
+
+/**
+ * Die Fehlerpaare je Ziel. Immer zwei Achsen, alle vier Kombinationen: So lässt sich die richtige Antwort nicht durch
+ * Vergleichen der Angebote (Mehrheit) finden. Im Verbalstil vertragen sich Kasus- und Rollenfehler nicht.
+ */
+export const ACHSEN: Record<Stilname, [Achse, Achse][]> = {
+  nominal: [
+    ["kasus", "zeit"],
+    ["zeit", "rolle"],
+    ["kasus", "rolle"],
+  ],
+  verbal: [
+    ["kasus", "zeit"],
+    ["zeit", "rolle"],
+  ],
+};
+
+/** Vier Angebote: richtig, je ein Fehler, beide Fehler. */
+export function angeboteFuer(p: Plan, z: Zeit, ziel: Stilname, [a, b]: [Achse, Achse], andere: Zeit) {
+  return [[], [a], [b], [a, b]].map((f) => ({
+    fehler: f as Achse[],
+    satz: mitFehlern(p, z, ziel, f as Achse[], andere),
+  }));
 }
 
 /** Die Karten eines Zielsatzes in der Standardfolge und alle zulässigen Folgen. */
@@ -203,13 +226,13 @@ export function generate(seed: number, props: StilProps): Task {
     return { ...basis, ausgang, karten: gemischt, saetze: folgen.map(alsSatz) };
   }
   const andere = z.wahl(ZEITEN.filter((x) => x !== zeit));
-  const angebote = z.mische([{ fehler: "", satz: satz(plan, zeit, ziel) }, ...falsche(plan, zeit, ziel, andere)]);
+  const angebote = z.mische(angeboteFuer(plan, zeit, ziel, z.wahl(ACHSEN[ziel]), andere));
   return {
     ...basis,
     ausgang,
     optionen: angebote.map((a) => a.satz),
-    fehler: angebote.map((a) => a.fehler),
-    richtig: angebote.findIndex((a) => !a.fehler),
+    fehler: angebote.map((a) => a.fehler.join(" ")),
+    richtig: angebote.findIndex((a) => !a.fehler.length),
   };
 }
 
@@ -264,7 +287,10 @@ export function reason(task: Task, answer: Answer, props: StilProps, _lang?: str
   if (task.modus === "erkennen") return meldung(props, `erkennen-${task.ziel}`, w);
   if (task.modus === "wahl") {
     const fehler = task.fehler[answer.werte[0] ?? -1];
-    return fehler ? meldung(props, `${fehler}-${task.ziel}`, w) : undefined;
+    return fehler
+      ?.split(" ")
+      .map((f) => meldung(props, `${f}-${task.ziel}`, w))
+      .join(" ");
   }
   const folge = answer.werte.map((i) => task.karten[i] ?? "");
   const erste = task.saetze[0] as string;

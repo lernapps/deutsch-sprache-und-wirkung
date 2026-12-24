@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-sprache-und-wirkung, first version
@@ -177,7 +177,7 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite stil/umformen: Komponente Stil (generate, check, reason, Test) und Datei stil-*.yaml, Seite mit Regel, Probe und offener Aufgabe; zeigt das Üben mit generierten Sätzen
+- [x] Musterseite stil/umformen: Komponente Stil (generate, check, reason, Test) und Datei stil-*.yaml, Seite mit Regel, Probe und offener Aufgabe; zeigt das Üben mit generierten Sätzen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
