@@ -33,6 +33,13 @@ blocks:
           1. **Genau:** wann, wer, was.
           2. **Keine Gruppenwörter mit „alle“ oder „immer“**, keine abwertenden Bilder.
           3. **Sache statt Person:** Sag, was dich stört, und was du dir wünschst.
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „**Manche** von denen sind halt laut“ klingt vorsichtig, bleibt aber ein Urteil über die Gruppe. **Gegenbeispiel:**
+              „Gestern haben zwei beim Film geredet.“
   - type: section
     id: uebung
     title: Übung
@@ -41,15 +48,15 @@ blocks:
         id: abwertung-regler
         component: Regler
         props:
-          modus: einordnen
+          modus: reihe
           polpaar: sachlich-abwertend
           polpaare: { data: regler-polpaare }
           fassungen: { data: regler-fassungen-abwertung }
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { "werte": [5, 1, 4, 2] }, seed: 1 }]
-          rejected: [{ answer: { "werte": [1, 5, 2, 4] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [0, 3, 1, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2, 1, 3, 0] }, seed: 1 }]
       - type: multiple-choice
         id: faire-fassungen
         text: "Schwerer: Welche Sätze sind faire Fassungen von „Die Zorkianer sind immer so laut!“?"

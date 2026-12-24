@@ -96,15 +96,30 @@ blocks:
           - text: Ein anderer Laut wie in „Water“
             correct: false
             info: "Im Satz steht keine solche Lautform."
-          - text: Ein Rechtschreibfehler
+          - text: Eine regionale Verbform
             correct: false
-            info: "Alles ist richtig geschrieben, es ist nur regional."
+            info: "„hat geholt“ ist überall üblich."
         explanation: "Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist."
-      - type: matching
+      - type: multiple-choice
         id: art-neu
-        text: "Neue Fälle: Welche Art von Merkmal ist das?"
-        pairs:
-          - { left: "„Schipp“ statt „Schiff“ (niederdeutsch)", right: "Laut" }
-          - { left: "„Sonnabend“ statt „Samstag“", right: "Wort" }
-          - { left: "„Du bist größer wie ich.“", right: "Grammatik" }
-        explanation: "Frag: Ist es ein anderes Wort, ein anderer Laut oder ein anderer Bau?"
+        text: "Neue Fälle: Bei welchen Paaren liegt der Unterschied im Laut?"
+        options:
+          - text: "„Dag“ und „Tag“"
+            correct: true
+            info: "Dasselbe Wort, anderer Anfangslaut."
+          - text: "„Sonnabend“ und „Samstag“"
+            correct: false
+            info: "Zwei verschiedene Wörter."
+          - text: "„größer wie“ und „größer als“"
+            correct: false
+            info: "Das ist Grammatik: der Bau des Vergleichs."
+          - text: "„Pott“ und „Topf“"
+            correct: true
+            info: "Dasselbe Wort mit anderen Lauten."
+          - text: "„Erdapfel“ und „Kartoffel“"
+            correct: false
+            info: "Zwei verschiedene Wörter für dieselbe Sache."
+          - text: "„Schipp“ und „Schiff“"
+            correct: true
+            info: "„pp“ statt „ff“."
+        explanation: "Frag: Ist es dasselbe Wort mit anderem Klang, ein anderes Wort oder ein anderer Bau?"

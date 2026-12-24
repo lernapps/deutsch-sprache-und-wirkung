@@ -56,12 +56,12 @@ blocks:
           - text: Nominalstil
             correct: true
             info: "Das Nomen „Wundversorgung“ trägt die Handlung, „erfolgt“ sagt wenig."
-          - text: Umgangssprache
+          - text: Passiv
             correct: false
-            info: "Im Satz steht kein Wort wie „hab“ oder „rum“."
-          - text: Eine Frage an die Leser
+            info: "„erfolgt“ ist kein Passiv: Es fehlt „wird“ mit einem Partizip."
+          - text: Unpersönlicher Satz mit „man“
             correct: false
-            info: "Der Satz fragt nichts, er stellt fest."
+            info: "Das Wort „man“ kommt nicht vor."
         explanation: "Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz."
       - type: example
         title: Beispiel
@@ -101,12 +101,12 @@ blocks:
           - text: Unpersönlicher Satz mit „man“
             correct: true
             info: "„Man entnimmt“ nennt niemanden Bestimmtes."
-          - text: Ich-Erzählung
+          - text: Lange Zusammensetzungen aus Fachwörtern
             correct: false
-            info: "Es gibt kein „ich“."
-          - text: Ausrufe und Wertungen
+            info: "„Proben“, „Grad“ und „Messung“ sind keine langen Zusammensetzungen."
+          - text: Nominalstil mit „erfolgt“
             correct: false
-            info: "Der Text stellt nur fest."
+            info: "Hier tragen die Verben „lagern“ und „entnehmen“ die Handlung."
         explanation: "Fachtexte beschreiben oft Vorgänge, ohne zu sagen, wer sie ausführt."
       - type: text
         text: "Gleiches Ding, anderes Wort: Das Fachwort ist genauer festgelegt. Welches passt genau?"

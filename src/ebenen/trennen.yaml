@@ -77,9 +77,9 @@ blocks:
           - text: Das Wort „angefangen“
             correct: false
             info: "Das ist die Sache: Man hat etwas begonnen."
-          - text: Die Wörter „ohne mich“
+          - text: Das „Ach so.“
             correct: true
-            info: "„ohne mich“ sagt, dass sie sich ausgeschlossen fühlt."
+            info: "Es zeigt, dass ihr gerade etwas klar wird, das sie trifft."
           - text: Das Wort „du“
             correct: false
             info: "Eine normale Anrede zeigt noch nichts über das Verhältnis."

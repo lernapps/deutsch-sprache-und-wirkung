@@ -112,3 +112,31 @@
     zuLinks: "die Zeit „heute“ und die Tat",
     zuRechts: "alle Gäste zusammen",
   }
+- {
+    botschaft: laerm,
+    stufe: 3,
+    text: "Manche aus Gruppe B waren diese Woche öfter laut.",
+    zuLinks: "„manche“ und „diese Woche“",
+    zuRechts: "„öfter“ über mehrere Tage",
+  }
+- {
+    botschaft: spiel,
+    stufe: 3,
+    text: "Einige vom FC Wolkenkuckucksheim spielen in letzter Zeit hart.",
+    zuLinks: "„einige“ statt alle",
+    zuRechts: "„in letzter Zeit“, kein einzelnes Spiel",
+  }
+- {
+    botschaft: zork,
+    stufe: 3,
+    text: "Manche Gäste vom Planeten Zork räumen oft nicht auf.",
+    zuLinks: "„manche“ statt alle",
+    zuRechts: "„oft“, keine einzelne Tat",
+  }
+- {
+    botschaft: chor,
+    stufe: 3,
+    text: "Einige Neue im Chor reden selten mit uns.",
+    zuLinks: "„einige“ statt alle",
+    zuRechts: "„selten“, keine bestimmte Zeit",
+  }

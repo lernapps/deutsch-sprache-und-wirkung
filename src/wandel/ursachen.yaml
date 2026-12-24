@@ -14,17 +14,17 @@ blocks:
     blocks:
       - type: single-choice
         id: einstieg-wort
-        text: Deine Großeltern sagten „telefonieren“. Warum gibt es heute das Wort „simsen“?
+        text: Deine Großeltern sagten „telefonieren“. Warum gibt es heute das Wort „streamen“?
         options:
-          - text: Weil es SMS gibt und man ein Wort dafür brauchte.
+          - text: Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte.
             correct: true
             info: "Mit der neuen Technik kam die neue Tätigkeit, und die brauchte einen Namen."
           - text: Weil „telefonieren“ aus dem Deutschen verschwunden ist.
             correct: false
             info: "„telefonieren“ gibt es noch. Beides steht nebeneinander."
-          - text: Weil „simsen“ ein uraltes Erbwort ist.
+          - text: Weil „streamen“ ein uraltes Erbwort ist.
             correct: false
-            info: "Die SMS gibt es erst seit kurzem, das Wort ist jung."
+            info: "Das Abspielen aus dem Netz gibt es erst seit wenigen Jahrzehnten, das Wort ist jung."
         explanation: "Neue Wörter entstehen oft, weil es etwas Neues gibt."
   - type: section
     id: regel

@@ -39,7 +39,7 @@
     - {
         stelle: alle,
         ohne: " Der Umbau beginnt im Mai.",
-        mit: " Alle sagen das schon lange.",
+        mit: " Alle wollen das schon lange.",
         name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
         gewicht: 1,
       }

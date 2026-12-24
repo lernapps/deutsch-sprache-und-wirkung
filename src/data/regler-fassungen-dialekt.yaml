@@ -1,20 +1,6 @@
-# Dialekt (1) bis Standardsprache (5). Stufe 1 hat eigene Laute (niederdeutsch), 3 regionale Wörter und Grammatik,
-# 4 nur ein kleines regionales Merkmal. Nach Atlas zur deutschen Alltagssprache und DWDS.
-- {
-    botschaft: wasser,
-    stufe: 1,
-    text: "Ik drink Water.",
-    zuLinks: "die niederdeutschen Laute in „Ik“ und „Water“",
-    zuRechts: "-",
-  }
-- {
-    botschaft: wasser,
-    stufe: 4,
-    text: "Ich trink Wasser.",
-    zuLinks: "das gekürzte „trink“",
-    zuRechts: "die Standardlaute in „Ich“ und „Wasser“",
-  }
-- { botschaft: wasser, stufe: 5, text: "Ich trinke Wasser.", zuLinks: "-", zuRechts: "die vollen Standardformen" }
+# Dialekt (1) bis Standardsprache (5). Stufe 1 hat eigene Laute (niederdeutsch), 2 mehrere regionale Merkmale und
+# „gell“, 3 regionale Wörter und Grammatik, 4 nur ein kleines regionales Merkmal. Nach Atlas zur deutschen
+# Alltagssprache und DWDS. Alles erfunden.
 - {
     botschaft: apfel,
     stufe: 1,
@@ -37,13 +23,12 @@
     zuRechts: "die Standardlaute in „machen“ und „Apfelmus“",
   }
 - {
-    botschaft: machen,
-    stufe: 1,
-    text: "Ik maak dat.",
-    zuLinks: "die niederdeutschen Laute in „Ik“, „maak“ und „dat“",
-    zuRechts: "-",
+    botschaft: brot,
+    stufe: 2,
+    text: "Der Paul holt beim Bäck noch zwei Weckle, gell?",
+    zuLinks: "„beim Bäck“, „Weckle“, „gell“ und der Artikel vor dem Namen",
+    zuRechts: "die sonst verständlichen Wörter",
   }
-- { botschaft: machen, stufe: 5, text: "Ich mache das.", zuLinks: "-", zuRechts: "die Standardformen" }
 - {
     botschaft: brot,
     stufe: 3,
@@ -53,10 +38,24 @@
   }
 - {
     botschaft: brot,
+    stufe: 4,
+    text: "Der Paul holt beim Bäcker zwei Brötchen.",
+    zuLinks: "der Artikel vor dem Namen",
+    zuRechts: "das überregionale Wort „Brötchen“",
+  }
+- {
+    botschaft: brot,
     stufe: 5,
     text: "Paul holt beim Bäcker zwei Brötchen.",
     zuLinks: "-",
     zuRechts: "überall gebräuchliche Wörter ohne Artikel vor dem Namen",
+  }
+- {
+    botschaft: semmel,
+    stufe: 2,
+    text: "Die Anna hat sich halt drei Semmeln gekauft, gell?",
+    zuLinks: "„halt“, „Semmeln“, „gell“ und der Artikel vor dem Namen",
+    zuRechts: "die sonst verständlichen Wörter",
   }
 - {
     botschaft: semmel,
@@ -73,6 +72,20 @@
     zuRechts: "das überregionale Wort „Brötchen“",
   }
 - {
+    botschaft: semmel,
+    stufe: 5,
+    text: "Anna hat sich drei Brötchen gekauft.",
+    zuLinks: "-",
+    zuRechts: "überregionale Wörter ohne Artikel vor dem Namen",
+  }
+- {
+    botschaft: regen,
+    stufe: 2,
+    text: "Wegen dem Regen bleibt der Paul halt daheim, gell?",
+    zuLinks: "„wegen dem“, „halt“, „daheim“ und „gell“",
+    zuRechts: "die sonst verständlichen Wörter",
+  }
+- {
     botschaft: regen,
     stufe: 3,
     text: "Wegen dem Regen bleibt der Paul daheim.",
@@ -81,22 +94,15 @@
   }
 - {
     botschaft: regen,
-    stufe: 5,
-    text: "Wegen des Regens bleibt Paul zu Hause.",
-    zuLinks: "-",
-    zuRechts: "der Genitiv und überregionale Wörter",
-  }
-- {
-    botschaft: brot,
-    stufe: 4,
-    text: "Der Paul holt beim Bäcker zwei Brötchen.",
-    zuLinks: "der Artikel vor dem Namen",
-    zuRechts: "das überregionale Wort „Brötchen“",
-  }
-- {
-    botschaft: regen,
     stufe: 4,
     text: "Wegen des Regens bleibt der Paul zu Hause.",
     zuLinks: "der Artikel vor dem Namen",
     zuRechts: "der Genitiv und „zu Hause“",
+  }
+- {
+    botschaft: regen,
+    stufe: 5,
+    text: "Wegen des Regens bleibt Paul zu Hause.",
+    zuLinks: "-",
+    zuRechts: "der Genitiv und überregionale Wörter",
   }

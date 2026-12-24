@@ -77,3 +77,59 @@
     zuLinks: "-",
     zuRechts: "die Ausgrenzung ohne Bezug zur Sache",
   }
+- {
+    botschaft: licht,
+    stufe: 2,
+    text: "Das Licht ist noch an. Machst du es aus?",
+    zuLinks: "die Feststellung zum Licht",
+    zuRechts: "die Frage, die dich anspricht",
+  }
+- {
+    botschaft: licht,
+    stufe: 4,
+    text: "Du hast schon wieder das Licht angelassen.",
+    zuLinks: "die Sache „Licht angelassen“",
+    zuRechts: "„schon wieder“, ein Vorwurf",
+  }
+- {
+    botschaft: jacke,
+    stufe: 2,
+    text: "Auf dem Stuhl liegt eine Jacke. Ist das deine?",
+    zuLinks: "die Feststellung",
+    zuRechts: "die Frage an dich",
+  }
+- {
+    botschaft: jacke,
+    stufe: 4,
+    text: "Immer lässt du deine Jacke herumliegen.",
+    zuLinks: "die Jacke",
+    zuRechts: "„Immer lässt du“, ein Vorwurf",
+  }
+- {
+    botschaft: zeit,
+    stufe: 2,
+    text: "Es ist zehn nach vier. Können wir anfangen?",
+    zuLinks: "die Uhrzeit",
+    zuRechts: "die Bitte an die anderen",
+  }
+- {
+    botschaft: zeit,
+    stufe: 4,
+    text: "Kommst du etwa immer so spät?",
+    zuLinks: "das Zuspätkommen",
+    zuRechts: "„etwa immer“, ein Vorwurf",
+  }
+- {
+    botschaft: ball,
+    stufe: 2,
+    text: "Der Ball liegt in der Hecke. Holst du ihn?",
+    zuLinks: "die Feststellung zum Ball",
+    zuRechts: "die Bitte an dich",
+  }
+- {
+    botschaft: ball,
+    stufe: 4,
+    text: "Musst du den Ball schon wieder in die Hecke schießen?",
+    zuLinks: "der Ball in der Hecke",
+    zuRechts: "„Musst du … schon wieder“, ein Vorwurf",
+  }

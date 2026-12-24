@@ -67,7 +67,7 @@ blocks:
           - { left: "Um acht Uhr startet der Bus an der Haltestelle.", right: "startet" }
           - { left: "Eine Prüfung der Räder findet jeden Monat statt.", right: "Prüfung" }
           - { left: "In der Werkstatt ölt die Mechanikerin die Kette.", right: "ölt" }
-        distractors: ["Haltestelle", "Werkstatt"]
+        distractors: ["erfolgt", "findet"]
         explanation: "Ist das Wort ein Nomen, steht der Satz im Nominalstil, ist es ein Verb, im Verbalstil."
       - type: multiple-choice
         id: nominal-ohne-erfolgt

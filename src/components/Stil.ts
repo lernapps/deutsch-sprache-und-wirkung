@@ -116,16 +116,25 @@ export function nominal(p: Plan, z: Zeit): string {
 
 export const satz = (p: Plan, z: Zeit, s: Stilname) => (s === "verbal" ? verbal(p, z) : nominal(p, z));
 
-export type Achse = "kasus" | "zeit" | "rolle";
+export type Achse = "kasus" | "zeit" | "rolle" | "grund";
 
-/** Ein Zielsatz mit den genannten Fehlern: falscher Fall, verschobene Zeit (`andere`), vertauschte Rollen. */
+/**
+ * Ein Zielsatz mit den genannten Fehlern: falscher Fall, verschobene Zeit (`andere`), vertauschte Rollen oder ein
+ * Grund statt der Zeit („wegen“, „weil“): grammatisch richtig, aber ein anderer Sinn.
+ */
 export function mitFehlern(p: Plan, z: Zeit, ziel: Stilname, fehler: Achse[], andere: Zeit): string {
   const zeit = fehler.includes("zeit") ? andere : z;
   const kasus = fehler.includes("kasus");
   const rolle = fehler.includes("rolle");
+  const grund = fehler.includes("grund");
   const g = genus(p);
   if (ziel === "nominal") {
-    const vorn = [PRAEP[zeit], nomenForm(p, zeit), kasus ? p.subjektAkk : p.subjektGen, p.ort];
+    const vorn = [
+      grund ? "Wegen" : PRAEP[zeit],
+      grund ? p.nomenGen : nomenForm(p, zeit),
+      kasus ? p.subjektAkk : p.subjektGen,
+      p.ort,
+    ];
     const hinten = rolle
       ? ["erfolgte die", p.nomenB, p.agentGen, "durch", p.subjektAkk]
       : ["erfolgte", POSS[g], p.nomenB, "durch", p.agentAkk];
@@ -133,7 +142,7 @@ export function mitFehlern(p: Plan, z: Zeit, ziel: Stilname, fehler: Achse[], an
   }
   const t = verbalTeile(p, zeit);
   const hinten = rolle ? [p.praetBSg, PRON_NOM[g], p.agentAkk] : [t.verb, kasus ? PRON_DAT[g] : t.pron, t.agent];
-  return `${teil([t.konj, t.subjekt, t.ort, t.ende, ...hinten])}.`;
+  return `${teil([grund ? "Weil" : t.konj, t.subjekt, t.ort, t.ende, ...hinten])}.`;
 }
 
 /**
@@ -145,10 +154,14 @@ export const ACHSEN: Record<Stilname, [Achse, Achse][]> = {
     ["kasus", "zeit"],
     ["zeit", "rolle"],
     ["kasus", "rolle"],
+    ["kasus", "grund"],
+    ["grund", "rolle"],
   ],
   verbal: [
     ["kasus", "zeit"],
     ["zeit", "rolle"],
+    ["kasus", "grund"],
+    ["grund", "rolle"],
   ],
 };
 

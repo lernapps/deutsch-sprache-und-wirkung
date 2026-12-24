@@ -47,23 +47,32 @@ blocks:
               1. **Wem** sage ich es? Kennt die Person meine Region?
               2. **Wozu** sage ich es? Nähe, oder dass alle es verstehen?
               3. **Schriftlich und offiziell** heißt meist Standardsprache.
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Standardsprache ist immer besser.“ Nein. **Gegenbeispiel:** Beim Abendessen mit der Familie kann steife
+              Standardsprache fremd wirken. Es kommt auf Empfänger und Ziel an.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: "Dieselbe Aussage in mehreren Fassungen: Ordne sie vom Dialekt zur Standardsprache. Vergleiche Merkmal für Merkmal."
       - type: vue-component
         id: dialekt-regler
         component: Regler
         props:
-          modus: einordnen
+          modus: reihe
           polpaar: dialekt-standard
           polpaare: { data: regler-polpaare }
           fassungen: { data: regler-fassungen-dialekt }
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { "werte": [1, 3, 5, 4] }, seed: 1 }]
-          rejected: [{ answer: { "werte": [5, 3, 1, 2] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [3, 0, 1, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2, 1, 0, 3] }, seed: 1 }]
       - type: multiple-choice
         id: wann-dialekt
         text: "Wann passt Dialekt gut? Wähle alle passenden Lagen."
@@ -102,19 +111,20 @@ blocks:
       - type: open-task
         id: eigener-dialekt
         task: |
-          Denk an eine Person aus deiner Umgebung oder an den erfundenen Satz „Die Anna holt drei Semmeln.“
-          1. Schreib den Satz so, wie er in deiner Gegend oder im Beispiel klingt.
-          2. Schreib ihn in Standardsprache.
-          3. Nenne zwei Merkmale (Wort, Laut oder Grammatik) und eine Situation, in der jede Fassung passt.
+          Ausgangssatz: „Paul holt heute Abend noch Brötchen und Kartoffeln.“
+          1. Schreib eine Fassung, wie man den Satz in deiner Gegend oder in deiner Familie sagen könnte.
+          2. Benenne zwei Unterschiede und ordne sie zu: Wort, Laut oder Grammatik.
+          3. Nenne für jede Fassung eine Situation und begründe, warum sie dort passt.
         points:
-          - text: Ich habe zwei Merkmale benannt und zugeordnet (Wort, Laut oder Grammatik).
+          - text: Ich habe zwei Unterschiede benannt und zugeordnet (Wort, Laut oder Grammatik).
             source: /dialekt/merkmale/#regel
-          - text: Die Standardfassung sagt dasselbe.
+          - text: Meine Fassung sagt dasselbe wie der Ausgangssatz.
             source: /dialekt/passend/#regel
-          - text: Ich habe zu jeder Fassung eine passende Situation genannt.
+          - text: Ich habe beide Situationen mit Empfänger und Ziel begründet.
             source: /dialekt/passend/#regel
           - text: Ich habe den Dialekt nicht als falsch oder lächerlich beschrieben.
             kind: form
         solution: |
-          Zum Beispiel: „Die Anna holt drei Semmeln.“ Standard: „Anna holt drei Brötchen.“ Merkmale: Artikel vor dem
-          Vornamen (Grammatik) und „Semmeln“ (Wort). Mit der Familie passt die erste Fassung, in einem Aufsatz die zweite.
+          Zum Beispiel: „Der Paul holt heut Abend noch Weckle und Erdäpfel.“ Unterschiede: Artikel vor dem Vornamen
+          (Grammatik), „Weckle“ und „Erdäpfel“ (Wörter). Am Küchentisch passt das, weil es Nähe zeigt und alle es verstehen.
+          In einer E-Mail an Fremde passt der Ausgangssatz, weil er überall verstanden wird.

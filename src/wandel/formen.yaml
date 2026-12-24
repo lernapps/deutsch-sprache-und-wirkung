@@ -66,20 +66,41 @@ blocks:
           - text: "„die Sonne selber“"
             correct: false
             info: "„selber“ sagt man auch heute, vor allem im Gespräch."
-          - text: "„schön“"
+          - text: "„die Sonne“ mit dem Artikel „die“"
             correct: false
-            info: "Das Wort sieht heute genauso aus."
+            info: "Der Artikel ist heute derselbe."
         explanation: "Alte Texte unterscheiden sich in Schreibung, Satzbau und Formen."
-      - type: matching
+      - type: multiple-choice
         id: formen-zuordnen
-        text: "Neue Fälle: Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu."
-        pairs:
-          - { left: "er molk die Kuh", right: "er melkte die Kuh" }
-          - { left: "trotz dem Lärm", right: "trotz des Lärms" }
-          - { left: "der Hut von dem Lehrer", right: "der Hut des Lehrers" }
-          - { left: "im Jahre 1900 ward es kalt", right: "im Jahr 1900 wurde es kalt" }
-        distractors: ["er milkte die Kuh"]
+        text: "Neue Fälle: Welche Formen sind heutige Standardsprache? Die anderen sind alt oder umgangssprachlich."
+        options:
+          - text: trotz des Lärms
+            correct: true
+            info: "Nach „trotz“ steht in der Standardsprache meist der Genitiv."
+          - text: der Hut von dem Lehrer
+            correct: false
+            info: "Umgangssprachlich. Standard: „der Hut des Lehrers“."
+          - text: er ward müde
+            correct: false
+            info: "Alt. Heute: „er wurde müde“."
+          - text: sie melkte die Kuh
+            correct: true
+            info: "Heute üblich, neben dem älteren „molk“."
+          - text: meiner Mutter ihr Fahrrad
+            correct: false
+            info: "Umgangssprachlich. Standard: „das Fahrrad meiner Mutter“."
+          - text: der Sinn des Textes
+            correct: true
+            info: "Genitiv, Standardsprache."
         explanation: "Manche Formen sind alt, andere nur umgangssprachlich."
+      - type: matching
+        id: formen-art
+        text: "Alt, umgangssprachlich oder heutiger Standard?"
+        pairs:
+          - { left: "er ward müde", right: "alte Form" }
+          - { left: "dem Lehrer sein Hut", right: "umgangssprachlich" }
+          - { left: "die Farbe des Hauses", right: "heutiger Standard" }
+        explanation: "Alte Formen stehen in alten Texten, umgangssprachliche hört man heute im Gespräch."
       - type: single-choice
         id: standard-wahl
         text: "Du schreibst an die Stadtverwaltung, warum euer Straßenfest ausgefallen ist. Welcher Satz passt?"

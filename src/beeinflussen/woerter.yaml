@@ -38,9 +38,8 @@ blocks:
         explanation: Ein großes Wort wie „Freiheit“ oder „Chaos“, das Gefühle weckt, aber wenig genau sagt.
       - type: text
         text: |
-          **Aufwertend oder beschönigend:** „Seniorenresidenz“, „Preisanpassung“. **Neutral:** „Altersheim“,
-          „Preiserhöhung“. **Abwertend:** „Bruchbude“, „Gequatsche“. Quelle:
-          [DWDS](https://www.dwds.de/).
+          **Aufwertend oder beschönigend:** „Domizil“. **Neutral:** „Wohnung“, „Auto“. **Abwertend:** „Klapperkiste“.
+          Quelle: [DWDS](https://www.dwds.de/).
       - type: note
         title: "Merke: die Probe"
         blocks:
@@ -64,29 +63,58 @@ blocks:
         examples:
           accepted: [{ answer: ["neutral"], seed: 1 }]
           rejected: [{ answer: ["aufwertend"], seed: 1 }]
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein langes oder fremdes Wort ist noch keine Beschönigung: „Mülldeponie“ ist nüchtern. Beschönigend ist es erst,
+              wenn es etwas Unangenehmes verdeckt. **Gegenbeispiel:** „Der Bus fährt um acht.“ färbt nichts.
       - type: matching
         id: euphemismus-klartext
-        text: "Was steckt dahinter? Ordne dem färbenden Wort das nüchterne zu."
+        text: "Neue Fälle: Was steckt dahinter? Ordne dem färbenden Ausdruck den nüchternen zu."
         pairs:
-          - { left: "Minuswachstum", right: "Schrumpfung" }
-          - { left: "freisetzen", right: "entlassen" }
-          - { left: "Preisanpassung", right: "Preiserhöhung" }
-          - { left: "Seniorenresidenz", right: "Altersheim" }
+          - { left: "Entsorgungspark", right: "Mülldeponie" }
+          - { left: "eine Nullrunde beim Lohn", right: "keine Lohnerhöhung" }
+          - { left: "thermische Verwertung", right: "Verbrennung von Abfall" }
+          - { left: "Stellen abbauen", right: "Menschen verlieren ihre Arbeit" }
+        distractors: ["Mülltrennung", "neue Stellen schaffen"]
         explanation: "Das nüchterne Wort sagt, was wirklich geschieht."
       - type: multiple-choice
         id: schlagwoerter
-        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Wählt die Liste Sonne! Am Freitag öffnet das Wahllokal um acht Uhr.“"
+        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit: Die Liste Sonne will den Eintritt ins Freibad senken.“"
         options:
           - text: Gerechtigkeit
             correct: true
             info: "Ein großes Wort, das offenlässt, was gemeint ist."
-          - text: Fortschritt
-            correct: true
-            info: "Fast jeder will Fortschritt, aber was genau versprochen wird, bleibt offen."
-          - text: Wahllokal
+          - text: Eintritt
             correct: false
-            info: "Das ist eine Sache, die man genau benennen kann."
-          - text: Freitag
+            info: "Ein Eintrittspreis lässt sich genau benennen."
+          - text: senken
             correct: false
-            info: "Eine Zeitangabe, nüchtern."
+            info: "Es sagt genau, was geschehen soll."
+          - text: Freibad
+            correct: false
+            info: "Ein bestimmter Ort."
         explanation: "Frag: Kann ich genau sagen, was das Wort verspricht?"
+  - type: section
+    id: selbst
+    title: Nüchtern gesagt
+    blocks:
+      - type: open-task
+        id: aushang
+        task: |
+          Ein Aushang: „Liebe Gäste, unser Wohlfühlbad optimiert sein Angebot: Ab Mai passen wir die Preise an und
+          verschlanken die Öffnungszeiten.“ Schreib ihn nüchtern und erkläre, welches Wort was verdeckt hat.
+        points:
+          - text: Meine Fassung sagt, dass es teurer wird.
+            source: /beeinflussen/woerter/#regel
+          - text: Meine Fassung sagt, dass das Bad kürzer geöffnet ist.
+            source: /beeinflussen/woerter/#regel
+          - text: Ich habe zu mindestens zwei Ausdrücken erklärt, was sie verdecken.
+            source: /beeinflussen/woerter/#regel
+          - text: Meine Fassung wertet nicht selbst ab.
+            kind: form
+        solution: |
+          „Ab Mai kostet der Eintritt mehr, und das Schwimmbad ist kürzer geöffnet.“ „Optimiert sein Angebot“ klingt nach
+          Verbesserung, „passen an“ verdeckt die Erhöhung, „verschlanken“ verdeckt die Kürzung.

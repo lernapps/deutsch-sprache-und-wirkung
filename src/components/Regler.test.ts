@@ -23,18 +23,18 @@ import {
 } from "./Regler.ts";
 
 const texte = parse(texteRoh) as ReglerProps["texte"];
-const saetze: [string, Fassung[]][] = [
-  ["verbal-nominal", parse(stilRoh)],
-  ["alltag-fach", parse(fachRoh)],
-  ["dialekt-standard", parse(dialektRoh)],
-  ["sache-beziehung", parse(ebenenRoh)],
-  ["sachlich-abwertend", parse(abwRoh)],
+const saetze: [string, Fassung[], string][] = [
+  ["verbal-nominal", parse(stilRoh), "einordnen"],
+  ["alltag-fach", parse(fachRoh), "einordnen"],
+  ["dialekt-standard", parse(dialektRoh), "reihe"],
+  ["sache-beziehung", parse(ebenenRoh), "reihe"],
+  ["sachlich-abwertend", parse(abwRoh), "reihe"],
 ];
 const seeds = Array.from({ length: 500 }, (_, i) => i + 1);
 
-describe.each(saetze)("Regler %s", (polpaar, fassungen) => {
+describe.each(saetze)("Regler %s", (polpaar, fassungen, modus) => {
   const props: ReglerProps = {
-    modus: "einordnen",
+    modus: modus as ReglerProps["modus"],
     polpaar,
     polpaare: parse(paareRoh),
     fassungen,
@@ -42,14 +42,15 @@ describe.each(saetze)("Regler %s", (polpaar, fassungen) => {
     anzahl: 4,
   };
 
-  it("Lösung gilt, Gegenteil und „alles in die Mitte“ nicht, Meldung ohne offene Schlüssel", () => {
+  it("Lösung gilt, falsche Folge nicht, Meldung ohne offene Schlüssel", () => {
     for (const seed of seeds) {
       const task = generate(seed, props);
-      expect(task.items).toHaveLength(4);
-      expect(new Set(task.items.map((f) => f.botschaft)).size).toBe(4);
+      expect(task.items.length).toBeGreaterThanOrEqual(modus === "reihe" ? 3 : 4);
+      const botschaften = new Set(task.items.map((f) => f.botschaft)).size;
+      expect(botschaften).toBe(modus === "reihe" ? 1 : 4);
       expect(check(task, solution(task))).toBe(true);
       expect(check(task, wrong(task))).toBe(false);
-      expect(check(task, { werte: task.items.map(() => 3) })).toBe(false);
+      if (modus === "einordnen") expect(check(task, { werte: task.items.map(() => 3) })).toBe(false);
       const meldung = reason(task, wrong(task), props) ?? "";
       expect(meldung.length).toBeGreaterThan(20);
       expect(meldung).not.toMatch(/\{\w+\}/);

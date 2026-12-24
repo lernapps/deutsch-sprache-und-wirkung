@@ -23,6 +23,14 @@
     id: stil.kasus-verbal,
     text: "„{verb}“ braucht den Akkusativ: Wen oder was? Prüfe das Wort für „ihn“, „sie“ oder „es“.",
   }
+- {
+    id: stil.grund-nominal,
+    text: "Prüfe den Sinn: „Wegen“ nennt einen Grund. Der Ausgangssatz sagt nur, wann etwas geschieht.",
+  }
+- {
+    id: stil.grund-verbal,
+    text: "Prüfe den Sinn: „Weil“ nennt einen Grund. Der Ausgangssatz sagt nur, wann etwas geschieht.",
+  }
 - { id: stil.zeit-nominal, text: "Prüfe die Zeit: Der Ausgangssatz sagt „{konj}“. Passt das Wort am Satzanfang dazu?" }
 - { id: stil.zeit-verbal, text: "Prüfe die Zeit: Der Ausgangssatz sagt „{praep}“. Passt das Wort am Satzanfang dazu?" }
 - {

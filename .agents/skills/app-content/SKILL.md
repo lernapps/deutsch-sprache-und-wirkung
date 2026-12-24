@@ -47,7 +47,8 @@ Alle Kindertexte der Komponenten stehen in `src/data/meldungen.yaml`.
 
 - `Stil` (eigene Komponente): `wahl` und `ordnen` zu Verbal-/Nominalstil (`erkennen` ist nicht mehr im Einsatz), Sätze aus Bauplänen in
   `src/data/stil-plaene.yaml`.
-- `Regler` (K-13, Kopie aus lernapps/deutsch-zeitung-werbung-film-theater): `einordnen`, `reihe`. Polpaare in
+- `Regler` (K-13, Kopie aus lernapps/deutsch-zeitung-werbung-film-theater): `einordnen`, `reihe`. `einordnen` erlaubt ±1:
+  nur nehmen, wenn alle fünf Stufen vorkommen oder die Sätze zur Einführung dienen, sonst `reihe`. Polpaare in
   `regler-polpaare.yaml`, feste Fassungen in `regler-fassungen-*.yaml` (Stufe 1–5, `zuLinks`/`zuRechts`),
   gebaute in `regler-bauplaene.yaml`.
 - `Wortnetz` (K-14, Kopie aus lernapps/deutsch-sprache-in-gebrauch, hier um die Steckbrief-Felder `ursache` und

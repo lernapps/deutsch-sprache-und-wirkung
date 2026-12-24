@@ -12,6 +12,12 @@ blocks:
     id: einstieg
     title: Die aus der Parallelklasse
     blocks:
+      - type: text
+        text: |
+          In diesem Kapitel kommen **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor Nebelhorn und
+          die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung oft an Herkunft,
+          Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen zu
+          benachteiligen.
       - type: single-choice
         id: einstieg-parallel
         text: "Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse schummeln immer.“ Was ist das Problem?"
@@ -24,18 +30,12 @@ blocks:
             info: "Über das Spiel darf man sprechen."
           - text: Der Satz nennt das Ergebnis des Spiels nicht.
             correct: false
-            info: "Die Länge ist nicht das Problem."
+            info: "Das Ergebnis fehlt, aber das ist nicht das Problem."
         explanation: "Wer alle meint, trifft auch die, die gar nichts getan haben."
   - type: section
     id: regel
     title: So erkennst du Abwertung
     blocks:
-      - type: text
-        text: |
-          In diesem Kapitel kommen **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor Nebelhorn und
-          die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung oft an Herkunft,
-          Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen zu
-          benachteiligen.
       - type: definition
         term: Diskriminierende Sprache
         explanation: Sprache, die Menschen abwertet, weil sie zu einer Gruppe gehören.
@@ -47,16 +47,6 @@ blocks:
           **Muster:** **Verallgemeinerung** (ein Verhalten für alle: „die immer“), **Klischee** (eine Eigenschaft, die alle haben
           sollen: „Chorsänger sind eitel“), **abwertender Vergleich**
           („benehmen sich wie Gänse“), **Spott über Merkmale**, **verkleinern** („ihr Kleinen mit eurem Meinchen“).
-      - type: matching
-        id: muster-zuordnen
-        text: "Welches Muster steckt im Satz?"
-        pairs:
-          - { left: "„Die Leute vom FC Wolkenkuckucksheim sind doch alle gleich.“", right: "Verallgemeinerung" }
-          - { left: "„Die vom Chor Nebelhorn sind eine Herde Schafe.“", right: "abwertender Tiervergleich" }
-          - { left: "„Na, ihr Zwerge, habt ihr auch schon ein Meinchen?“", right: "Verkleinern" }
-          - { left: "„Zorkianer mit ihren Fühlern, so was Komisches!“", right: "Spott über ein Merkmal" }
-          - { left: "„Chorsänger sind eitel.“", right: "Klischee" }
-        explanation: "Allen gemeinsam: Sie treffen eine Gruppe als Ganzes."
       - type: note
         title: "Merke: die Probe"
         blocks:
@@ -65,6 +55,24 @@ blocks:
               1. **Person oder Gruppe?** Geht es um eine Tat oder um alle?
               2. **Beschreiben oder werten?** „Er kam zu spät.“ beschreibt. „Typisch für die!“ wertet.
               3. Würdest du es **gern hören**, wenn man so über deine Gruppe redet?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: muster-zuordnen
+        text: "Neue Sätze: Welches Muster steckt darin? Einer ist keine Abwertung."
+        pairs:
+          - { left: "„Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“", right: "Verallgemeinerung" }
+          - { left: "„Zorkianer sind geizig, das liegt denen im Blut.“", right: "Klischee" }
+          - {
+              left: "„Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“",
+              right: "abwertender Tiervergleich",
+            }
+          - { left: "„Ach, unsere niedlichen Möchtegern-Sängerlein!“", right: "Verkleinern" }
+          - { left: "„Mit drei Augen braucht ihr wohl drei Brillen, haha!“", right: "Spott über ein Merkmal" }
+          - { left: "„Der Chor Nebelhorn hat gestern zu spät angefangen.“", right: "keine Abwertung" }
+        explanation: "Der letzte Satz beschreibt eine Tat zu einer Zeit. Die anderen schreiben einer Gruppe etwas zu oder machen sie klein."
       - type: example
         title: Vorsicht, typischer Fehler
         blocks:
@@ -72,10 +80,6 @@ blocks:
             text: |
               „Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern bei der Verteilung geschummelt.“ ist Kritik an
               einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: multiple-choice
         id: person-oder-gruppe
         text: "Welche Sätze kritisieren nur eine Tat und werten keine Gruppe ab?"
@@ -93,6 +97,15 @@ blocks:
             correct: false
             info: "„Typisch“ macht aus einer Vermutung eine Eigenschaft der Gruppe."
         explanation: "Entscheidend sind Zeitbezug, Tat und ob eine Eigenschaft für alle behauptet wird."
+      - type: ordering
+        id: stufen-ordnen
+        text: "Ordne von sachlich (oben) zu abwertend (unten)."
+        items:
+          - "„Eine Person aus dem Chor Nebelhorn hat gestern den Einsatz verpasst.“"
+          - "„Die vom Chor Nebelhorn haben gestern schief gesungen.“"
+          - "„Die vom Chor Nebelhorn singen immer schief.“"
+          - "„Die vom Chor Nebelhorn sind alle Jaulbojen.“"
+        explanation: "Von einer Tat einer Person über alle an einem Tag bis zu „immer“ und zum abwertenden Wort."
       - type: single-choice
         id: klischee-probe
         text: "Schwer: Welcher Satz legt Menschen auf ein starres Bild fest?"
@@ -107,12 +120,3 @@ blocks:
             correct: false
             info: "„alle am Tisch“ beschreibt, was heute geschah, und schreibt keiner Gruppe eine Eigenschaft zu."
         explanation: "Positive Klischees legen Menschen auch fest."
-      - type: ordering
-        id: stufen-ordnen
-        text: "Ordne von sachlich (oben) zu abwertend (unten)."
-        items:
-          - "„Ein Spieler vom FC Wolkenkuckucksheim hat gestern gefoult.“"
-          - "„Die Spieler vom FC Wolkenkuckucksheim haben gestern hart gespielt.“"
-          - "„Die vom FC Wolkenkuckucksheim foulen immer.“"
-          - "„Die vom FC Wolkenkuckucksheim sind alle Grobiane.“"
-        explanation: "Von einer Tat einer Person über alle an einem Tag bis zu „immer“ und zum abwertenden Wort."

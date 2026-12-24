@@ -50,6 +50,7 @@
       art: neu
       spur: "„Die Drohne fliegt über das Feld.“ Ein Imker und ein Fotograf meinen damit Verschiedenes."
       merkmal: "Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung."
+      auch: [kontakt]
 - id: kita
   kern: { wort: Kita, art: nomen, artikel: die }
   nachbarn: []
