@@ -240,10 +240,10 @@
   nomen: Umzug
   nomenDat: dem Umzug
   nomenGen: des Umzugs
-  agent: die Nachbarn
-  agentGen: der Nachbarn
-  agentAkk: die Nachbarn
-  agentDat: den Nachbarn
+  agent: die Besucher
+  agentGen: der Besucher
+  agentAkk: die Besucher
+  agentDat: den Besuchern
   verbB: besichtigen
   praetB: besichtigten
   praetBSg: besichtigte
@@ -269,7 +269,7 @@
   praetBSg: kontrollierte
   nomenB: Kontrolle
 - id: bus
-  zeiten: vor nach
+  zeiten: vor
   genus: m
   subjekt: der Bus
   subjektGen: des Busses

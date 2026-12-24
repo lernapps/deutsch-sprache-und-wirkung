@@ -82,6 +82,9 @@ const t = (schluessel: string, werte: Record<string, string> = {}) => meldung(da
 .titel {
   font-weight: 700;
 }
+.frage {
+  white-space: pre-line;
+}
 .angebote {
   display: grid;
   gap: 0.5rem;

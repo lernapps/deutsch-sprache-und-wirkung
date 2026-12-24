@@ -2,7 +2,8 @@
 // Reine Logik: Aus den Bauplänen in src/data/stil-plaene.yaml baut `generate` beide Fassungen eines Satzes und die
 // falschen Angebote. Die Lösung steht vorher fest, der Generator rät nie. Kindertexte kommen aus `texte`.
 //
-// Modi: `erkennen` (welcher von vier Sätzen steht im gesuchten Stil), `wahl` (vier Umformungen, eine stimmt),
+// Modi: `erkennen` (welcher von vier Sätzen steht im gesuchten Stil), `pruefen` (eine Umformung: richtig oder welcher
+// Fehler; bewusst ohne Vergleichsangebote, aus denen sich die Lösung ablesen ließe),
 // `ordnen` (Karten zum Satz im Zielstil; jede zulässige Wortstellung gilt).
 import { text, zufall, type Zufall } from "./Zufall.ts";
 
@@ -51,7 +52,7 @@ export interface StilProps {
   modus: string;
   plaene: Plan[];
   texte: Meldung[];
-  /** `wahl` und `ordnen`: Zielstil; ohne Angabe wechselt er. @verbatim */
+  /** `pruefen` und `ordnen`: Zielstil; ohne Angabe wechselt er. @verbatim */
   richtung?: string;
 }
 
@@ -63,10 +64,11 @@ export interface Task {
   zeit: Zeit;
   /** Der Ausgangssatz (nicht bei `erkennen`). */
   ausgang: string;
-  /** `erkennen` und `wahl`: die Angebote. */
+  /** `erkennen`: die Sätze. `pruefen`: die Urteile zur Wahl. */
   optionen: string[];
-  /** Bei `wahl`: je Angebot der Fehlertyp ("" für das richtige). */
-  fehler: string[];
+  /** `pruefen`: die gezeigte Umformung und ihr Fehler. */
+  umgeformt: string;
+  fehler: string;
   richtig: number;
   /** `ordnen`: die Karten in gemischter Reihenfolge. */
   karten: string[];
@@ -76,7 +78,7 @@ export interface Task {
   saetze: string[];
 }
 
-/** `wahl`/`erkennen`: `[Index]`. `ordnen`: die Kartenindizes in der gewählten Folge. */
+/** `pruefen`/`erkennen`: `[Index]`. `ordnen`: die Kartenindizes in der gewählten Folge. */
 export interface Answer {
   werte: number[];
 }
@@ -84,6 +86,7 @@ export interface Answer {
 const KONJ: Record<Zeit, string> = { nach: "Nachdem", vor: "Bevor", waehrend: "Während" };
 const PRAEP: Record<Zeit, string> = { nach: "Nach", vor: "Vor", waehrend: "Während" };
 const PRON_AKK = { m: "ihn", f: "sie", n: "es" } as const;
+const PRON_NOM = { m: "er", f: "sie", n: "es" } as const;
 const PRON_DAT = { m: "ihm", f: "ihr", n: "ihm" } as const;
 const POSS = { m: "seine", f: "ihre", n: "seine" } as const;
 const ZEITEN: Zeit[] = ["nach", "vor", "waehrend"];
@@ -118,47 +121,40 @@ export function nominal(p: Plan, z: Zeit): string {
 
 export const satz = (p: Plan, z: Zeit, s: Stilname) => (s === "verbal" ? verbal(p, z) : nominal(p, z));
 
-export type Achse = "kasus" | "zeit" | "grund" | "fehlt";
+export const FEHLER = ["richtig", "kasus", "sinn", "rolle", "fehlt"] as const;
+export type Fehler = (typeof FEHLER)[number];
+/** Zwei Spielarten je Fehler, wo es zwei gibt: Stelle des falschen Falls, Zeit oder Grund. */
+export type Art = 0 | 1;
 
 /**
- * Ein Zielsatz mit den genannten Fehlern: falscher Fall der handelnden Person (Dativ), verschobene Zeit (`andere`),
- * ein Grund statt der Zeit („wegen“, „weil“) oder eine fehlende Angabe: „jemand“ statt der handelnden Person.
+ * Die Umformung mit höchstens einem typischen Fehler: falscher Fall, veränderter Sinn (andere Zeit oder Grund),
+ * vertauschte Rollen oder fehlende Ortsangabe.
  */
-export function mitFehlern(p: Plan, z: Zeit, ziel: Stilname, fehler: Achse[], andere: Zeit): string {
-  const zeit = fehler.includes("zeit") ? andere : z;
-  const kasus = fehler.includes("kasus");
-  const grund = fehler.includes("grund");
-  const fehlt = fehler.includes("fehlt");
+export function umformung(p: Plan, z: Zeit, ziel: Stilname, fehler: Fehler, art: Art, andere: Zeit): string {
+  const zeit = fehler === "sinn" && art === 0 ? andere : z;
+  const grund = fehler === "sinn" && art === 1;
+  const kasus = fehler === "kasus" ? art : undefined;
+  const ort = fehler === "fehlt" ? "" : p.ort;
+  const g = genus(p);
   if (ziel === "nominal") {
-    const wer = fehlt ? "jemanden" : kasus ? p.agentDat : p.agentAkk;
-    const teile = [
+    const hinten =
+      fehler === "rolle"
+        ? ["erfolgte die", p.nomenB, p.agentGen, "durch", p.subjektAkk]
+        : ["erfolgte", POSS[g], p.nomenB, "durch", kasus === 0 ? p.agentDat : p.agentAkk];
+    const vorn = [
       grund ? "Wegen" : PRAEP[zeit],
       grund ? p.nomenGen : nomenForm(p, zeit),
-      p.subjektGen,
-      p.ort,
-      "erfolgte",
-      POSS[genus(p)],
-      p.nomenB,
-      "durch",
-      wer,
+      kasus === 1 ? p.subjektAkk : p.subjektGen,
+      ort,
     ];
-    return `${teil(teile)}.`;
+    return `${teil([...vorn, ...hinten])}.`;
   }
   const t = verbalTeile(p, zeit);
-  const wer = fehlt ? "jemand" : kasus ? p.agentDat : t.agent;
-  return `${teil([grund ? "Weil" : t.konj, t.subjekt, t.ort, t.ende, t.verb, t.pron, wer])}.`;
-}
-
-/** Die Arten, den Sinn zu verschieben. */
-export const SINN = ["zeit", "grund"] as const;
-
-/**
- * Vier Angebote: richtig und drei mit je genau einem typischen Fehler (falscher Fall, verschobener Sinn, fehlende
- * Angabe), alle etwa gleich lang.
- */
-export function angeboteFuer(p: Plan, z: Zeit, ziel: Stilname, sinn: (typeof SINN)[number], andere: Zeit) {
-  const fehler: Achse[][] = [[], ["kasus"], [sinn], ["fehlt"]];
-  return fehler.map((f) => ({ fehler: f, satz: mitFehlern(p, z, ziel, f, andere) }));
+  const hinten =
+    fehler === "rolle"
+      ? [p.praetBSg, PRON_NOM[g], p.agentAkk]
+      : [t.verb, kasus === 1 ? PRON_DAT[g] : t.pron, kasus === 0 ? p.agentDat : t.agent];
+  return `${teil([grund ? "Weil" : t.konj, t.subjekt, ort, t.ende, ...hinten])}.`;
 }
 
 /** Die Karten eines Zielsatzes in der Standardfolge und alle zulässigen Folgen. Ohne Komma, Anfang klein. */
@@ -239,7 +235,8 @@ export function generate(seed: number, props: StilProps): Task {
     plan,
     zeit,
     optionen: [] as string[],
-    fehler: [] as string[],
+    umgeformt: "",
+    fehler: "",
     richtig: 0,
     karten: [] as string[],
     folge: [] as number[],
@@ -268,14 +265,15 @@ export function generate(seed: number, props: StilProps): Task {
       saetze: folgen.map((f) => alsSatz(f, plan, zeit, ziel)),
     };
   }
+  const fehler = z.wahl(FEHLER);
   const andere = z.wahl(ZEITEN.filter((x) => x !== zeit));
-  const angebote = z.mische(angeboteFuer(plan, zeit, ziel, z.wahl(SINN), andere));
   return {
     ...basis,
     ausgang,
-    optionen: angebote.map((a) => a.satz),
-    fehler: angebote.map((a) => a.fehler.join(" ")),
-    richtig: angebote.findIndex((a) => !a.fehler.length),
+    umgeformt: umformung(plan, zeit, ziel, fehler, z.wahl([0, 1] as const), andere),
+    fehler,
+    optionen: FEHLER.map((f) => meldung(props, `urteil-${f}`)),
+    richtig: FEHLER.indexOf(fehler),
   };
 }
 
@@ -321,13 +319,7 @@ export function reason(task: Task, answer: Answer, props: StilProps, _lang?: str
   if (check(task, answer)) return undefined;
   const w = werteVon(task);
   if (task.modus === "erkennen") return meldung(props, `erkennen-${task.ziel}`, w);
-  if (task.modus === "wahl") {
-    const fehler = task.fehler[answer.werte[0] ?? -1];
-    return fehler
-      ?.split(" ")
-      .map((f) => meldung(props, `${f}-${task.ziel}`, w))
-      .join(" ");
-  }
+  if (task.modus === "pruefen") return meldung(props, `nicht-${FEHLER[answer.werte[0] ?? 0]}`, w);
   const folge = answer.werte.map((i) => task.karten[i] ?? "");
   const richtig = task.folge.map((i) => task.karten[i] ?? "");
   if (folge.length < richtig.length) return meldung(props, "kurz", w);
@@ -345,7 +337,7 @@ export function unanswered(props: StilProps, _lang?: string): string {
 }
 
 export function frage(task: Task, props: StilProps): string {
-  const werte = { ausgang: task.ausgang };
+  const werte = { ausgang: task.ausgang, satz: task.umgeformt };
   if (task.modus === "erkennen") return meldung(props, `frage-erkennen-${task.ziel}`);
   return meldung(props, `frage-${task.modus}-${task.ziel}`, werte);
 }
@@ -360,8 +352,8 @@ export function describe(task: Task, props: StilProps, _lang: string): { task: s
 }
 
 export const about = {
-  task: "Verbalstil und Nominalstil: Je nach Aufgabe wählt das Kind den Satz im gesuchten Stil, wählt die richtige Umformung eines Satzes aus vier Angeboten oder setzt die Umformung aus Karten zusammen (zwei Karten haben eine falsche Form und bleiben liegen), dann drückt es „Prüfen“.",
-  answer: "Ein gewählter Satz oder die Karten in der Reihenfolge des Satzes.",
+  task: "Verbalstil und Nominalstil: Je nach Aufgabe wählt das Kind den Satz im gesuchten Stil, beurteilt eine Umformung (richtig, falscher Fall, Sinn verändert, Rollen vertauscht oder Ortsangabe fehlt) oder setzt die Umformung aus Karten zusammen (zwei Karten haben eine falsche Form und bleiben liegen), dann drückt es „Prüfen“.",
+  answer: "Ein gewählter Satz, ein gewähltes Urteil oder die Karten in der Reihenfolge des Satzes.",
   correct:
     "Im Nominalstil tragen Nomen die Handlung (nach der Landung des Flugzeugs erfolgte seine Prüfung durch den Techniker), im Verbalstil Verben (nachdem das Flugzeug gelandet war, prüfte es der Techniker). Bei Verben ohne Akkusativobjekt steht die handelnde Person oder Sache beim Nomen im Genitiv. Trifft die Handlung jemanden, steht dieser im Genitiv oder als „sein/ihr“ und die handelnde Person nach „durch“. Die Zeit bleibt beim Umformen gleich.",
   mistakes: [

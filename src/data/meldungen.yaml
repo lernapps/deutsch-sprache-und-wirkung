@@ -1,7 +1,20 @@
 - { id: stil.frage-erkennen-nominal, text: "Welcher Satz steht im Nominalstil?" }
 - { id: stil.frage-erkennen-verbal, text: "Welcher Satz steht im Verbalstil?" }
-- { id: stil.frage-wahl-nominal, text: "„{ausgang}“ Welcher Satz sagt dasselbe im Nominalstil?" }
-- { id: stil.frage-wahl-verbal, text: "„{ausgang}“ Welcher Satz sagt dasselbe im Verbalstil?" }
+- { id: stil.frage-pruefen-nominal, text: "Ausgangssatz: „{ausgang}“\nIm Nominalstil: „{satz}“\nWas stimmt?" }
+- { id: stil.frage-pruefen-verbal, text: "Ausgangssatz: „{ausgang}“\nIm Verbalstil: „{satz}“\nWas stimmt?" }
+- { id: stil.urteil-richtig, text: "Alles richtig umgeformt." }
+- { id: stil.urteil-kasus, text: "Ein Fall ist falsch." }
+- { id: stil.urteil-sinn, text: "Der Satz sagt etwas anderes (Zeit oder Grund)." }
+- { id: stil.urteil-rolle, text: "Die Rollen sind vertauscht." }
+- { id: stil.urteil-fehlt, text: "Eine Angabe zum Ort fehlt." }
+- {
+    id: stil.nicht-richtig,
+    text: "Da stimmt noch etwas nicht. Vergleiche Wort für Wort: Zeit, Fälle, wer handelt, alle Angaben.",
+  }
+- { id: stil.nicht-kasus, text: "Die Fälle passen. Vergleiche, was die beiden Sätze sagen." }
+- { id: stil.nicht-sinn, text: "Zeit und Grund passen. Prüfe den Satzbau und die Angaben." }
+- { id: stil.nicht-rolle, text: "Die Rollen stimmen. Prüfe Zeit, Fälle und Angaben." }
+- { id: stil.nicht-fehlt, text: "Der Ort steht noch da. Prüfe den Rest des Satzes." }
 - {
     id: stil.frage-ordnen-nominal,
     text: "„{ausgang}“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht.",
@@ -22,16 +35,6 @@
 - {
     id: stil.kasus-verbal,
     text: "Wer „{verb}“? Wer etwas tut, steht im Nominativ (wer?). Prüfe das letzte Wort und seinen Artikel.",
-  }
-- { id: stil.fehlt-nominal, text: "Prüfe, ob alles da ist: Sagt dein Satz noch, wer es getan hat?" }
-- { id: stil.fehlt-verbal, text: "Prüfe, ob alles da ist: Sagt dein Satz noch, wer es getan hat?" }
-- {
-    id: stil.grund-nominal,
-    text: "Prüfe den Sinn: „Wegen“ nennt einen Grund. Der Ausgangssatz sagt nur, wann etwas geschieht.",
-  }
-- {
-    id: stil.grund-verbal,
-    text: "Prüfe den Sinn: „Weil“ nennt einen Grund. Der Ausgangssatz sagt nur, wann etwas geschieht.",
   }
 - { id: stil.zeit-nominal, text: "Prüfe die Zeit: Der Ausgangssatz sagt „{konj}“. Passt das Wort am Satzanfang dazu?" }
 - { id: stil.zeit-verbal, text: "Prüfe die Zeit: Der Ausgangssatz sagt „{praep}“. Passt das Wort am Satzanfang dazu?" }

@@ -6,14 +6,14 @@ import texteRoh from "../data/meldungen.yaml?raw";
 import {
   check,
   alsSatz,
-  angeboteFuer,
+  FEHLER,
+  umformung,
   fallen,
   generate,
   kartenFuer,
   nominal,
   reason,
   satz,
-  SINN,
   solution,
   verbal,
   wrong,
@@ -49,18 +49,16 @@ describe("Stil", () => {
     for (const p of plaene.filter((x) => x.genus !== "m")) expect(p.agentAkk.startsWith("den "), p.id).toBe(true);
   });
 
-  it("jedes falsche Angebot hat genau einen Fehler, ist etwa gleich lang und keine zulässige Variante", () => {
+  it("jede Umformung mit Fehler weicht ab und ist keine zulässige Variante, die ohne Fehler ist richtig", () => {
     for (const [p, z, s] of faelle) {
       const zulaessig = kartenFuer(p, z, s).folgen.map((f) => alsSatz(f, p, z, s));
       for (const andere of alleZeiten.filter((x) => x !== z)) {
-        for (const sinn of SINN) {
-          const angebote = angeboteFuer(p, z, s, sinn, andere);
-          expect(angebote[0]?.satz).toBe(satz(p, z, s));
-          expect(new Set(angebote.map((a) => a.satz)).size).toBe(4);
-          for (const a of angebote.slice(1)) {
-            expect(a.fehler).toHaveLength(1);
-            expect(zulaessig).not.toContain(a.satz);
-            expect(Math.abs(a.satz.length - satz(p, z, s).length)).toBeLessThanOrEqual(14);
+        for (const art of [0, 1] as const) {
+          expect(umformung(p, z, s, "richtig", art, andere)).toBe(satz(p, z, s));
+          for (const f of FEHLER.filter((x) => x !== "richtig")) {
+            const u = umformung(p, z, s, f, art, andere);
+            expect(u).not.toMatch(/undefined|\{| {2}/);
+            expect(zulaessig).not.toContain(u);
           }
         }
       }
@@ -99,7 +97,7 @@ describe("Stil", () => {
   });
 
   it("Lösung gilt, Gegenteil nicht, jede falsche Antwort hat eine Meldung", () => {
-    for (const modus of ["erkennen", "wahl", "ordnen"]) {
+    for (const modus of ["erkennen", "pruefen", "ordnen"]) {
       const props: StilProps = { ...basis, modus };
       for (const seed of seeds) {
         const task = generate(seed, props);
@@ -108,18 +106,19 @@ describe("Stil", () => {
         expect(reason(task, wrong(task), props)).toBeTruthy();
         expect(reason(task, wrong(task), props)).not.toMatch(/^stil\./);
         if (modus !== "ordnen") {
-          expect(task.optionen).toHaveLength(4);
-          for (let i = 0; i < 4; i++) if (i !== task.richtig) expect(reason(task, { werte: [i] }, props)).toBeTruthy();
+          const n = modus === "erkennen" ? 4 : 5;
+          expect(task.optionen).toHaveLength(n);
+          for (let i = 0; i < n; i++) if (i !== task.richtig) expect(reason(task, { werte: [i] }, props)).toBeTruthy();
         }
       }
     }
   });
 
   it("die richtige Antwort steht an jeder Stelle ungefähr gleich oft", () => {
-    for (const modus of ["erkennen", "wahl"]) {
-      const n = [0, 0, 0, 0];
+    for (const modus of ["erkennen", "pruefen"]) {
+      const n = Array.from({ length: modus === "erkennen" ? 4 : 5 }, () => 0);
       for (const seed of seeds) n[generate(seed, { ...basis, modus }).richtig]! += 1;
-      for (const x of n) expect(x).toBeGreaterThan(60);
+      for (const x of n) expect(x).toBeGreaterThan(50);
     }
   });
 });

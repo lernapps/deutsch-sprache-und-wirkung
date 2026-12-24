@@ -100,21 +100,21 @@ blocks:
     title: Übung
     blocks:
       - type: vue-component
-        id: umformen-wahl-nominal
+        id: umformen-pruefen-nominal
         component: Stil
-        props: { modus: wahl, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        props: { modus: pruefen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
           accepted: [{ answer: { "werte": [1] }, seed: 1 }]
           rejected: [{ answer: { "werte": [2] }, seed: 1 }]
       - type: vue-component
-        id: umformen-wahl-verbal
+        id: umformen-pruefen-verbal
         component: Stil
-        props: { modus: wahl, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        props: { modus: pruefen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
           accepted: [{ answer: { "werte": [1] }, seed: 1 }]
           rejected: [{ answer: { "werte": [2] }, seed: 1 }]
       - type: text
-        text: "Jetzt ohne Angebote. Baue den Satz selbst aus Karten."
+        text: "Jetzt baust du den Satz selbst aus Karten."
       - type: vue-component
         id: umformen-ordnen-verbal
         component: Stil
