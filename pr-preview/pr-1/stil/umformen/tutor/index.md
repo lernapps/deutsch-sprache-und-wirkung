@@ -70,7 +70,7 @@ Wie wird aus dem Verbalstil der Nominalstil?:
 - Konjunktion **während** | Präposition **während** (während **der** Landung, mit Genitiv)
 - der Techniker **prüft** es | seine **Prüfung** durch den Techniker
 
-**Aus dem Verb wird ein Nomen:** oft mit **-ung** (prüfen, Prüfung), manchmal als das Verb selbst (eintreffen,
+**Aus dem Verb wird ein Nomen:** oft mit **‑ung** (prüfen, Prüfung), manchmal als das Verb selbst (eintreffen,
 das Eintreffen) oder als ein anderes Wort (ankommen, Ankunft).
 
 **Wer steht im Genitiv (wessen?)** Das hängt vom Verb ab:
