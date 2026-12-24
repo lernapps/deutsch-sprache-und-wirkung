@@ -3,16 +3,19 @@
 - { id: stil.frage-pruefen-nominal, text: "Ausgangssatz: „{ausgang}“\nIm Nominalstil: „{satz}“\nWas stimmt?" }
 - { id: stil.frage-pruefen-verbal, text: "Ausgangssatz: „{ausgang}“\nIm Verbalstil: „{satz}“\nWas stimmt?" }
 - { id: stil.urteil-richtig, text: "Alles richtig umgeformt." }
-- { id: stil.urteil-kasus, text: "Ein Fall ist falsch." }
+- { id: stil.urteil-kasus, text: "Ein Fall ist falsch: So ist es kein richtiges Deutsch." }
 - { id: stil.urteil-sinn, text: "Der Satz sagt etwas anderes (Zeit oder Grund)." }
-- { id: stil.urteil-rolle, text: "Die Rollen sind vertauscht." }
+- { id: stil.urteil-rolle, text: "Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt." }
 - { id: stil.urteil-fehlt, text: "Eine Angabe zum Ort fehlt." }
 - {
     id: stil.nicht-richtig,
     text: "Da stimmt noch etwas nicht. Vergleiche Wort für Wort: Zeit, Fälle, wer handelt, alle Angaben.",
   }
-- { id: stil.nicht-kasus, text: "Die Fälle passen. Vergleiche, was die beiden Sätze sagen." }
-- { id: stil.nicht-sinn, text: "Zeit und Grund passen. Prüfe den Satzbau und die Angaben." }
+- {
+    id: stil.nicht-kasus,
+    text: "Der Satz ist richtiges Deutsch. Vergleiche, wer was wann und wo tut. Oder passt alles?",
+  }
+- { id: stil.nicht-sinn, text: "Zeit und Grund passen. Prüfe Satzbau und Angaben. Oder passt alles?" }
 - { id: stil.nicht-rolle, text: "Die Rollen stimmen. Prüfe Zeit, Fälle und Angaben." }
 - { id: stil.nicht-fehlt, text: "Der Ort steht noch da. Prüfe den Rest des Satzes." }
 - {
