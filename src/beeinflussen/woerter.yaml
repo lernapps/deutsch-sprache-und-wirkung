@@ -77,16 +77,19 @@ blocks:
           - { left: "Entsorgungspark", right: "Mülldeponie" }
           - { left: "eine Nullrunde beim Lohn", right: "keine Lohnerhöhung" }
           - { left: "thermische Verwertung", right: "Verbrennung von Abfall" }
-          - { left: "Stellen abbauen", right: "Menschen verlieren ihre Arbeit" }
+          - { left: "Stellen abbauen", right: "Stellen werden gestrichen" }
         distractors: ["Mülltrennung", "neue Stellen schaffen"]
         explanation: "Das nüchterne Wort sagt, was wirklich geschieht."
       - type: multiple-choice
         id: schlagwoerter
-        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit: Die Liste Sonne will den Eintritt ins Freibad senken.“"
+        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Die Liste Sonne will den Eintritt ins Freibad senken.“"
         options:
           - text: Gerechtigkeit
             correct: true
             info: "Ein großes Wort, das offenlässt, was gemeint ist."
+          - text: Fortschritt
+            correct: true
+            info: "Fast jeder will Fortschritt, aber was versprochen wird, bleibt offen."
           - text: Eintritt
             correct: false
             info: "Ein Eintrittspreis lässt sich genau benennen."

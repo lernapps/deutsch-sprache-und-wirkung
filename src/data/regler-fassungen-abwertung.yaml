@@ -1,4 +1,4 @@
-# Sachlich (1) bis abwertend (5): 1 eine Person und eine Tat, 2 eine Gruppe zu einer Zeit, 4 Behauptung über alle,
+# Sachlich (1) bis abwertend (5): 1 eine Person und eine Tat, 3 einige wiederholt, 4 Behauptung über alle,
 # 5 abwertendes Wort oder Vergleich. Erfundene Gruppen, keine Schimpfwörter.
 - {
     botschaft: laerm,
@@ -6,13 +6,6 @@
     text: "Gestern hat Ali beim Vorlesen dazwischengerufen.",
     zuLinks: "eine Person, eine Tat und die Zeit",
     zuRechts: "-",
-  }
-- {
-    botschaft: laerm,
-    stufe: 2,
-    text: "Gestern war die Gruppe B beim Vorlesen laut.",
-    zuLinks: "Zeit und Anlass",
-    zuRechts: "die ganze Gruppe statt einzelner Personen",
   }
 - {
     botschaft: laerm,
@@ -34,13 +27,6 @@
     text: "Ein Spieler vom FC Wolkenkuckucksheim hat gefoult.",
     zuLinks: "eine Person und eine Tat",
     zuRechts: "-",
-  }
-- {
-    botschaft: spiel,
-    stufe: 2,
-    text: "Der FC Wolkenkuckucksheim hat heute hart gespielt.",
-    zuLinks: "die Zeit „heute“",
-    zuRechts: "die ganze Mannschaft",
   }
 - {
     botschaft: spiel,
@@ -86,13 +72,6 @@
   }
 - {
     botschaft: chor,
-    stufe: 2,
-    text: "Heute haben die Neuen im Chor kaum mit uns geredet.",
-    zuLinks: "die Zeit „heute“",
-    zuRechts: "alle Neuen zusammen",
-  }
-- {
-    botschaft: chor,
     stufe: 4,
     text: "Die Neuen im Chor reden nie mit uns.",
     zuLinks: "die Beschreibung des Verhaltens",
@@ -104,13 +83,6 @@
     text: "Die Neuen sind sowieso alle eingebildet.",
     zuLinks: "-",
     zuRechts: "„sowieso alle“ und das Urteil „eingebildet“",
-  }
-- {
-    botschaft: zork,
-    stufe: 2,
-    text: "Die Gäste vom Planeten Zork haben heute nicht aufgeräumt.",
-    zuLinks: "die Zeit „heute“ und die Tat",
-    zuRechts: "alle Gäste zusammen",
   }
 - {
     botschaft: laerm,

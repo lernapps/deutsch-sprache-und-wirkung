@@ -22,6 +22,8 @@ export interface Plan {
   subjektGen: string;
   subjektAkk: string;
   ort: string;
+  /** Richtung oder Herkunft („in die Antarktis“): Der Ort darf nicht verschoben werden. */
+  ortFest?: boolean;
   /** Präteritum im Nebensatz (trennbar zusammen). */
   praet: string;
   /** Plusquamperfekt im Nebensatz, zum Beispiel „gelandet war“. */
@@ -179,14 +181,24 @@ export function kartenFuer(p: Plan, z: Zeit, ziel: Stilname): { karten: string[]
     const vorn = [PRAEP[z].toLowerCase(), nomenForm(p, z), p.subjektGen, p.ort, "erfolgte"].filter(Boolean);
     const b = `${POSS[genus(p)]} ${p.nomenB}`;
     const d = `durch ${p.agentAkk}`;
-    return {
-      karten: [...vorn, b, d],
-      // Auch „erfolgte in Hamburg …“ ist richtiges Deutsch.
-      folgen: (p.ort ? [vorn, [...vorn.filter((k) => k !== p.ort), p.ort]] : [vorn]).flatMap((v) => [
-        [...v, b, d],
-        [...v, d, b],
-      ]),
-    };
+    // Ein Ort, der nur die Lage nennt, darf auch hinter „erfolgte“ und zwischen oder hinter den Angaben stehen.
+    const feste = [
+      [...vorn, b, d],
+      [...vorn, d, b],
+    ];
+    const frei =
+      p.ort && !p.ortFest
+        ? feste.flatMap((f) => {
+            const rest = f.filter((k) => k !== p.ort);
+            const ab = rest.indexOf("erfolgte") + 1;
+            return Array.from({ length: rest.length - ab + 1 }, (_, i) => [
+              ...rest.slice(0, ab + i),
+              p.ort,
+              ...rest.slice(ab + i),
+            ]);
+          })
+        : [];
+    return { karten: [...vorn, b, d], folgen: [...feste, ...frei] };
   }
   const t = verbalTeile(p, z);
   const vorn = t.ort
@@ -201,13 +213,14 @@ export function kartenFuer(p: Plan, z: Zeit, ziel: Stilname): { karten: string[]
   ];
   const folgen = vorn.flatMap((v) => hinten.map((h) => [t.konj.toLowerCase(), ...v, verbEnde(p, z), t.verb, ...h]));
   // Der Ort darf auch im Hauptsatz stehen: „…, prüfte es der Techniker in Hamburg.“
-  const imHauptsatz = t.ort
-    ? [
-        [t.pron, t.agent, t.ort],
-        [t.agent, t.pron, t.ort],
-        [t.pron, t.ort, t.agent],
-      ].map((h) => [t.konj.toLowerCase(), t.subjekt, verbEnde(p, z), t.verb, ...h])
-    : [];
+  const imHauptsatz =
+    t.ort && !p.ortFest
+      ? [
+          [t.pron, t.agent, t.ort],
+          [t.agent, t.pron, t.ort],
+          [t.pron, t.ort, t.agent],
+        ].map((h) => [t.konj.toLowerCase(), t.subjekt, verbEnde(p, z), t.verb, ...h])
+      : [];
   return { karten: folgen[0] as string[], folgen: [...folgen, ...imHauptsatz] };
 }
 

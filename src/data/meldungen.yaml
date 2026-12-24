@@ -78,9 +78,9 @@
 - { id: stufe-benannt, text: "Stufe {nr} von {von}, {mitte}" }
 - { id: signale-eins, text: "{signale}" }
 - { id: signale-mehrere, text: "{signale}" }
-- { id: fakt, text: "Die Tatsachen stehen trotzdem da (Frage: {fakt})" }
+- { id: fakt, text: "Die Tatsachen stehen auch da (Frage: {fakt})" }
 - { id: nur-fakt, text: "Er beantwortet nur die Frage „{fakt}“ und will dich zu nichts bewegen" }
-- { id: zieht, text: "Schau auf „{text}“ Das zählt für „{pol}“: {merkmale}." }
+- { id: zieht, text: "Schau auf „{text}“ Richtung „{pol}“ zieht: {merkmale}." }
 - { id: ohne-merkmal, text: "Schau auf „{text}“ Darin fehlt ein deutliches Merkmal für „{gegenpol}“." }
 - { id: mehrere, text: "{anzahl} Sätze liegen noch nicht richtig. Einer davon:" }
 - { id: vergleich, text: "Vergleiche „{a}“ und „{b}“ Welcher Satz liegt näher bei „{links}“, welcher bei „{rechts}“?" }
@@ -93,7 +93,7 @@
 - { id: mitte-daneben, text: "„{text}“ liegt in der Mitte ({mitte}). Gesucht ist etwas näher an „{pol}“." }
 - { id: wer, text: "{situation}" }
 - { id: schalter, text: "Prüfe den Schalter bei „{text}“" }
-- { id: reihe, text: "„{davor}“ steht vor „{danach}“, liegt aber näher am anderen Pol als „{links}“." }
+- { id: reihe, text: "„{davor}“ steht vor „{danach}“. Es gehört aber dahinter: Es liegt weiter von „{links}“ weg." }
 - { id: hoch, text: "Nach oben: {text}" }
 - { id: runter, text: "Nach unten: {text}" }
 # Wortnetz (K-14)

@@ -113,9 +113,12 @@ blocks:
           - text: "„größer wie“ und „größer als“"
             correct: false
             info: "Das ist Grammatik: der Bau des Vergleichs."
-          - text: "„Pott“ und „Topf“"
+          - text: "„Kopp“ und „Kopf“"
             correct: true
             info: "Dasselbe Wort mit anderen Lauten."
+          - text: "„wegen dem“ und „wegen des“"
+            correct: false
+            info: "Sieht ähnlich aus, ist aber Grammatik: ein anderer Fall."
           - text: "„Erdapfel“ und „Kartoffel“"
             correct: false
             info: "Zwei verschiedene Wörter für dieselbe Sache."

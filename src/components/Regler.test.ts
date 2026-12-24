@@ -24,8 +24,8 @@ import {
 
 const texte = parse(texteRoh) as ReglerProps["texte"];
 const saetze: [string, Fassung[], string][] = [
-  ["verbal-nominal", parse(stilRoh), "einordnen"],
-  ["alltag-fach", parse(fachRoh), "einordnen"],
+  ["verbal-nominal", parse(stilRoh), "reihe"],
+  ["alltag-fach", parse(fachRoh), "reihe"],
   ["dialekt-standard", parse(dialektRoh), "reihe"],
   ["sache-beziehung", parse(ebenenRoh), "reihe"],
   ["sachlich-abwertend", parse(abwRoh), "reihe"],

@@ -67,6 +67,7 @@
   subjektGen: der Rakete
   subjektAkk: die Rakete
   ort: in Richtung Mars
+  ortFest: true
   praet: startete
   pqp: gestartet war
   nomen: Start
@@ -162,6 +163,7 @@
   subjektGen: der Klasse
   subjektAkk: die Klasse
   ort: aus Berlin
+  ortFest: true
   praet: zurückkehrte
   pqp: zurückgekehrt war
   nomen: Rückkehr
@@ -181,6 +183,7 @@
   subjektGen: der Expedition
   subjektAkk: die Expedition
   ort: in die Antarktis
+  ortFest: true
   praet: aufbrach
   pqp: aufgebrochen war
   nomen: Aufbruch
@@ -220,6 +223,7 @@
   subjektGen: des Toasters
   subjektAkk: den Toaster
   ort: in die Mondstation
+  ortFest: true
   praet: umzog
   pqp: umgezogen war
   nomen: Umzug
@@ -258,6 +262,7 @@
   subjektGen: des Busses
   subjektAkk: den Bus
   ort: vom Hof
+  ortFest: true
   praet: abfuhr
   pqp: abgefahren war
   nomen: Abfahrt

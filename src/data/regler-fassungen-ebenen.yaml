@@ -8,13 +8,6 @@
   }
 - {
     botschaft: licht,
-    stufe: 3,
-    text: "Du hast das Licht angelassen.",
-    zuLinks: "die Sache „Licht angelassen“",
-    zuRechts: "die Anrede „Du hast“, die auf dich zeigt",
-  }
-- {
-    botschaft: licht,
     stufe: 5,
     text: "Du denkst wirklich nie an die anderen!",
     zuLinks: "-",
@@ -29,26 +22,12 @@
   }
 - {
     botschaft: jacke,
-    stufe: 3,
-    text: "Deine Jacke liegt auf dem Stuhl.",
-    zuLinks: "der Ort der Jacke",
-    zuRechts: "das Wort „Deine“, das dich anspricht",
-  }
-- {
-    botschaft: jacke,
     stufe: 5,
     text: "Du bist so was von unordentlich.",
     zuLinks: "-",
     zuRechts: "die Wertung über die Person",
   }
 - { botschaft: zeit, stufe: 1, text: "Es ist zehn nach vier.", zuLinks: "die Uhrzeit ohne Kommentar", zuRechts: "-" }
-- {
-    botschaft: zeit,
-    stufe: 3,
-    text: "Du bist zehn Minuten später da.",
-    zuLinks: "die Zeitangabe",
-    zuRechts: "„Du bist“, das auf dich zeigt",
-  }
 - {
     botschaft: zeit,
     stufe: 5,
@@ -62,13 +41,6 @@
     text: "Der Ball liegt in der Hecke.",
     zuLinks: "die Feststellung zum Ball",
     zuRechts: "-",
-  }
-- {
-    botschaft: ball,
-    stufe: 3,
-    text: "Du hast den Ball in die Hecke geschossen.",
-    zuLinks: "der Ort des Balls",
-    zuRechts: "„Du hast“, das die Schuld zuweist",
   }
 - {
     botschaft: ball,

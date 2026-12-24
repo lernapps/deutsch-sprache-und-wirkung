@@ -121,20 +121,20 @@ blocks:
           accepted: [{ answer: ["Fraktur"], seed: 1 }]
           rejected: [{ answer: ["Prellung"], seed: 1 }]
       - type: text
-        text: "Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe."
+        text: "Ordne die Fassungen einer Aussage von der Alltagssprache zur Fachsprache."
       - type: vue-component
         id: fach-regler
         component: Regler
         props:
-          modus: einordnen
+          modus: reihe
           polpaar: alltag-fach
           polpaare: { data: regler-polpaare }
           fassungen: { data: regler-fassungen-fach }
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { "werte": [3, 1, 3, 5] }, seed: 1 }]
-          rejected: [{ answer: { "werte": [3, 5, 3, 1] }, seed: 1 }]
+          accepted: [{ answer: { "werte": [2, 1, 0] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2] }, seed: 1 }]
   - type: section
     id: selbst
     title: Dein Fachtext

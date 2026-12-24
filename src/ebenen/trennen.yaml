@@ -42,6 +42,7 @@ blocks:
             text: |
               - **Wörter** wie „schon wieder“, „etwa“, „immer“, „typisch“
               - **Ton** und Lautstärke
+              - **kleine Wörter** wie „also“, „ach so“, „doch“
               - **Anrede** (plötzlich „Herr …“)
               - **Körpersprache** (Augen verdrehen, Arme verschränken, Hand auflegen)
       - type: example

@@ -89,3 +89,7 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` unter `
   einzige lang; „Schwer“ heißt neuer Fall, nicht Wortlaut der Regel.
 - Dialekt (Stufe 1) braucht eigene Laute; regionale Wörter und Vornamenartikel allein sind „regional gefärbt“.
 - Abwertung: Behauptung über alle steht auf Stufe 4 oder 5, nie in der Mitte.
+- `Stil`-Baupläne: Nennt `ort` eine Richtung oder Herkunft, `ortFest: true` setzen, sonst gilt ein verschobener Ort als
+  richtig und es entsteht falsches Deutsch.
+- Reihen (`Regler`, `reihe`): nur Stufen, deren Folge eindeutig ist; zwei benachbarte Stufen, die man begründet
+  vertauschen kann, streichen.

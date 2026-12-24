@@ -14,7 +14,7 @@ blocks:
     blocks:
       - type: single-choice
         id: einstieg-wort
-        text: Deine Großeltern sagten „telefonieren“. Warum gibt es heute das Wort „streamen“?
+        text: Als deine Großeltern jung waren, gab es das Wort „streamen“ bei uns noch nicht. Warum gibt es es heute?
         options:
           - text: Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte.
             correct: true
@@ -41,7 +41,7 @@ blocks:
           4. **Digitale Kommunikation:** Im Netz entstehen Wörter („liken“).
           5. **Wandel der Norm:** Eine Regel oder Bezeichnung ändert sich („daß“ wird „dass“).
       - type: note
-        title: "Merke: drei Fragen"
+        title: "Merke: fünf Fragen"
         blocks:
           - type: text
             text: |
@@ -79,11 +79,11 @@ blocks:
         id: grund-zuordnen
         text: "Schwerer, neue Fälle: Ordne jedem Wandel seinen wichtigsten Grund zu."
         pairs:
-          - { left: "„Balkon“ aus dem Französischen", right: "Kontakt mit einer anderen Sprache" }
-          - { left: "„E-Scooter“, seit es die Roller mit Motor gibt", right: "neue Sache oder Technik" }
-          - { left: "„Info“ statt „Information“", right: "Sprachökonomie" }
-          - { left: "„entfolgen“: jemandem im Netz nicht mehr folgen", right: "digitale Kommunikation" }
-          - { left: "„Känguru“ statt früher „Känguruh“", right: "Wandel der Norm" }
+          - { left: "„Restaurant“", right: "Kontakt mit einer anderen Sprache" }
+          - { left: "„Wärmepumpe“", right: "neue Sache oder Technik" }
+          - { left: "„Labor“ für „Laboratorium“", right: "Sprachökonomie" }
+          - { left: "„entfolgen“", right: "digitale Kommunikation" }
+          - { left: "„Känguru“ ohne h am Ende", right: "Wandel der Norm" }
         explanation: "Frag bei jedem: von außen, neue Sache, kürzer, im Netz oder neu geregelt?"
       - type: single-choice
         id: zwei-gruende

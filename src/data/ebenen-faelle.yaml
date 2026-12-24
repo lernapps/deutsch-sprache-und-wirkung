@@ -20,7 +20,7 @@
     - "Mira hält ihren Bruder für langsam."
   beziehung:
     - "Ich finde, du brauchst zu lange."
-    - "Ich ärgere mich, dass du nicht nachfragst."
+    - "Ich mache mir Sorgen um deine Note."
     - "Ich möchte wissen, ob du die Aufgabe verstehst."
   signal: "„etwa immer noch“ und das Augenverdrehen"
 - id: essen
@@ -80,6 +80,6 @@
     - "Der Drache ist misstrauisch gegenüber seinem Gast."
   beziehung:
     - "Ich traue dir nicht."
-    - "Ich ärgere mich, weil du Unordnung machst."
+    - "Ich will dir zeigen, wie man richtig zählt."
     - "Ein Goldstück liegt an einer anderen Stelle."
   signal: "die funkelnden Augen und das Knurren"
