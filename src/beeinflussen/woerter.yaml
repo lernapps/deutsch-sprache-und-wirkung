@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wörter, die färben
+description: Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
+competencies: [manipulation-durch-sprache]
+scope: |
+  Wörter können dieselbe Sache verschieden bewerten: „Preisanpassung“ klingt harmloser als „Preiserhöhung“,
+  „freisetzen“ harmloser als „entlassen“, „Minuswachstum“ harmloser als „Schrumpfung“. Solche Beschönigungen nennt man
+  Euphemismen. Abwertende Wörter („Bruchbude“) machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“
+  wecken Gefühle, ohne genau zu sagen, was gemeint ist. Probe: Was passiert wirklich, und welches nüchterne Wort gibt es?
+blocks:
+  - type: section
+    id: einstieg
+    title: Harmlos?
+    blocks:
+      - type: single-choice
+        id: einstieg-preis
+        text: "Im Schwimmbad hängt ein Zettel: „Ab Mai gibt es eine Preisanpassung.“ Was ist wohl gemeint?"
+        options:
+          - text: Der Eintritt wird teurer.
+            correct: true
+            info: "„Preisanpassung“ klingt harmlos, meint hier aber eine Erhöhung. Ein Preis könnte auch sinken, das hätte man eher „Rabatt“ genannt."
+          - text: Der Eintritt wird kostenlos.
+            correct: false
+            info: "Dann hätte der Zettel fröhlich „Eintritt frei“ gesagt."
+          - text: Die Öffnungszeiten ändern sich.
+            correct: false
+            info: "Es geht um Preise."
+        explanation: "Ein beschönigendes Wort lenkt davon ab, dass es teurer wird."
+  - type: section
+    id: regel
+    title: Färbende Wörter
+    blocks:
+      - type: definition
+        term: Euphemismus
+        explanation: Ein beschönigendes Wort, das etwas Unangenehmes harmloser klingen lässt.
+      - type: definition
+        term: Schlagwort
+        explanation: Ein großes Wort wie „Freiheit“ oder „Chaos“, das Gefühle weckt, aber wenig genau sagt.
+      - type: text
+        text: |
+          **Aufwertend oder beschönigend:** „Seniorenresidenz“, „Preisanpassung“. **Neutral:** „Altersheim“,
+          „Preiserhöhung“. **Abwertend:** „Bruchbude“, „Gequatsche“. Quelle:
+          [DWDS](https://www.dwds.de/).
+      - type: note
+        title: "Merke: die Probe"
+        blocks:
+          - type: text
+            text: |
+              1. Was passiert **wirklich**?
+              2. Welches **nüchterne** Wort gibt es dafür?
+              3. Wem nützt das **färbende** Wort?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: wertung-netz
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: wertung
+          netze: { data: netze-wertung }
+          texte: { data: meldungen }
+        examples:
+          accepted: [{ answer: ["neutral"], seed: 1 }]
+          rejected: [{ answer: ["aufwertend"], seed: 1 }]
+      - type: matching
+        id: euphemismus-klartext
+        text: "Was steckt dahinter? Ordne dem färbenden Wort das nüchterne zu."
+        pairs:
+          - { left: "Minuswachstum", right: "Schrumpfung" }
+          - { left: "freisetzen", right: "entlassen" }
+          - { left: "Preisanpassung", right: "Preiserhöhung" }
+          - { left: "Seniorenresidenz", right: "Altersheim" }
+        explanation: "Das nüchterne Wort sagt, was wirklich geschieht."
+      - type: multiple-choice
+        id: schlagwoerter
+        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Freiheit und Zukunft: Wählt die Liste Sonne! Am Freitag öffnet die Wahlurne um acht Uhr.“"
+        options:
+          - text: Freiheit
+            correct: true
+            info: "Ein großes Wort, das offenlässt, was gemeint ist."
+          - text: Zukunft
+            correct: true
+            info: "Jeder will Zukunft, aber was genau versprochen wird, bleibt offen."
+          - text: Wahlurne
+            correct: false
+            info: "Das ist eine Sache, die man genau benennen kann."
+          - text: Freitag
+            correct: false
+            info: "Eine Zeitangabe, nüchtern."
+        explanation: "Frag: Kann ich genau sagen, was das Wort verspricht?"

@@ -1,0 +1,76 @@
+# K-14, Steckbrief „wertung“. „verhüllend“/„abwertend“ nach DWDS (Stand 12/2026). Die Meldung nennt ein Wort mit anderer Wertung.
+- id: preisanpassung
+  kern: { wort: Preisanpassung, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      {
+        art: aufwertend,
+        spur: "„Ab Mai gibt es eine Preisanpassung.“ Gemeint ist: Es wird teurer.",
+        merkmal: "Nüchtern wäre „Preiserhöhung“.",
+      }
+- id: preiserhoehung
+  kern: { wort: Preiserhöhung, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      {
+        art: neutral,
+        spur: "„Ab Mai gibt es eine Preiserhöhung.“",
+        merkmal: "Das Wort sagt nur, was geschieht. Beschönigend wäre „Preisanpassung“.",
+      }
+- id: minuswachstum
+  kern: { wort: Minuswachstum, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      {
+        art: aufwertend,
+        spur: "„Die Wirtschaft hat ein Minuswachstum.“ Sie wird kleiner.",
+        merkmal: "Nüchtern wäre „Schrumpfung“.",
+      }
+- id: freisetzen
+  kern: { wort: freisetzen, art: verb }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      {
+        art: aufwertend,
+        spur: "„Die Firma setzt Mitarbeiter frei.“ Sie verlieren ihre Stelle.",
+        merkmal: "Nüchtern wäre „entlassen“.",
+      }
+- id: entlassen
+  kern: { wort: entlassen, art: verb }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      {
+        art: neutral,
+        spur: "„Die Firma entlässt zehn Leute.“",
+        merkmal: "Das Wort sagt nur, was geschieht. Beschönigend wäre „freisetzen“.",
+      }
+- id: residenz
+  kern: { wort: Seniorenresidenz, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      {
+        art: aufwertend,
+        spur: "Auf dem Schild steht „Seniorenresidenz“ statt „Altersheim“.",
+        merkmal: "„Residenz“ klingt nach Schloss. Nüchtern wäre „Altersheim“.",
+      }
+- id: bruchbude
+  kern: { wort: Bruchbude, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: abwertend, spur: "„Er wohnt in einer Bruchbude.“", merkmal: "Nüchtern wäre „altes Haus“." }
+- id: gequatsche
+  kern: { wort: Gequatsche, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: abwertend, spur: "„Hört mit dem Gequatsche auf!“", merkmal: "Nüchtern wäre „Gespräch“." }
+- id: haus
+  kern: { wort: Haus, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: neutral, spur: "„Sie wohnen in einem Haus.“", merkmal: "Abwertend wäre „Bruchbude“." }

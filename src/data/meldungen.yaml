@@ -68,8 +68,8 @@
 - { id: stufe-eher, text: "Stufe {nr} von {von}, näher an „{pol}“" }
 - { id: stufe-mitte, text: "Stufe {nr} von {von}, in der Mitte" }
 - { id: stufe-benannt, text: "Stufe {nr} von {von}, {mitte}" }
-- { id: signale-eins, text: "{signale} beeinflusst" }
-- { id: signale-mehrere, text: "{signale} beeinflussen" }
+- { id: signale-eins, text: "{signale}" }
+- { id: signale-mehrere, text: "{signale}" }
 - { id: fakt, text: "Die Tatsachen stehen trotzdem da (Frage: {fakt})" }
 - { id: nur-fakt, text: "Er beantwortet nur die Frage „{fakt}“ und will dich zu nichts bewegen" }
 - { id: zieht, text: "Schau auf „{text}“ Zum Pol „{pol}“ ziehen: {merkmale}." }
@@ -103,7 +103,7 @@
 - { id: netz.steckbrief.wahl.oekonomie, text: "Sprachökonomie (kürzer)" }
 - { id: netz.steckbrief.wahl.digital, text: "digitale Kommunikation" }
 - { id: netz.steckbrief.wahl.norm, text: "Wandel der Norm" }
-- { id: netz.steckbrief.wahl.aufwertend, text: "aufwertend" }
+- { id: netz.steckbrief.wahl.aufwertend, text: "aufwertend oder beschönigend" }
 - { id: netz.steckbrief.wahl.neutral, text: "neutral" }
 - { id: netz.steckbrief.wahl.abwertend, text: "abwertend" }
 - {

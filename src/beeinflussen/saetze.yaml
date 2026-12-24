@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze, die lenken
+description: Suggestivfragen, Verallgemeinerungen und Schlagwörter erkennen und sachlich formulieren.
+competencies: [manipulation-durch-sprache]
+scope: |
+  Sätze können informieren oder beeinflussen. Beeinflussende Mittel sind Suggestivfragen (die die Antwort vorgeben),
+  Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Die Frage zum Entlarven: Was wird
+  mir in den Mund gelegt? Wer genau? Was heißt das Wort? Was passiert wirklich? Je mehr und je stärkere Mittel, desto mehr
+  will ein Satz bewirken.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wollen Sie wirklich …?
+    blocks:
+      - type: single-choice
+        id: einstieg-frage
+        text: "Was tut diese Frage: „Wollen Sie wirklich, dass unsere Stadt im Müll versinkt?“"
+        options:
+          - text: Sie legt die Antwort „Nein“ in den Mund und malt eine Übertreibung.
+            correct: true
+            info: "Eine Suggestivfrage lässt nur eine Antwort angenehm erscheinen."
+          - text: Sie fragt offen nach deiner Meinung.
+            correct: false
+            info: "Offen wäre: „Wie finden Sie die Sauberkeit in der Stadt?“"
+          - text: Sie informiert über die Müllmenge.
+            correct: false
+            info: "Eine Menge wird nicht genannt."
+        explanation: "Frag dich: Welche Antwort soll ich geben?"
+  - type: section
+    id: regel
+    title: Vier Mittel
+    blocks:
+      - type: definition
+        term: Suggestivfrage
+        explanation: Eine Frage, die eine bestimmte Antwort vorgibt.
+      - type: definition
+        term: Verallgemeinerung
+        explanation: Aus einzelnen Fällen wird „alle“, „immer“ oder „niemand“.
+      - type: text
+        text: |
+          Dazu kommen **Beschönigung** („passt die Preise an“) und **Schlagwort** („Zukunft“).
+
+          **Entlarven:** Was wird mir in den Mund gelegt? **Wer genau** sind „alle“? Was **heißt** das Wort? Was
+          **passiert wirklich**?
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Jede Frage ist nicht suggestiv. „Wann beginnt der Kiosk?“ fragt offen. Suggestiv ist sie erst, wenn die
+              Antwort schon darin steckt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: beeinflussen-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: informieren-beeinflussen
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { werte: [5, 1, 4, 2] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1, 5, 2, 4] }, seed: 1 }]
+      - type: text
+        text: "Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu beeinflussend."
+      - type: vue-component
+        id: beeinflussen-reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: informieren-beeinflussen
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { werte: [0, 2, 3, 1] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1, 3, 2, 0] }, seed: 1 }]
+      - type: multiple-choice
+        id: flugblatt
+        text: "Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollen Sie, dass unsere Kinder im Matsch spielen? Stimmen Sie am Sonntag für die Zukunft!“ Welche Mittel stecken darin?"
+        options:
+          - text: Verallgemeinerung
+            correct: true
+            info: "„Alle wissen“: Wer sind alle?"
+          - text: Suggestivfrage
+            correct: true
+            info: "„Wollen Sie, dass … im Matsch spielen?“ legt „Nein“ in den Mund."
+          - text: Schlagwort
+            correct: true
+            info: "„Zukunft“ sagt nicht, was geschieht."
+          - text: Sachliche Zahlen
+            correct: false
+            info: "Es werden keine Zahlen genannt."
+        explanation: "Ein informierender Text würde sagen, was am Sonntag zur Abstimmung steht."
+  - type: section
+    id: selbst
+    title: Jetzt sachlich
+    blocks:
+      - type: open-task
+        id: sachlich-schreiben
+        task: |
+          Schreib den Text des Flugblatts von oben so um, dass er nur informiert. Du darfst Angaben erfinden, die ein
+          informierender Text braucht. Nenne zu jedem Mittel, das du entfernt hast, warum.
+        points:
+          - text: Meine Fassung enthält keine Suggestivfrage.
+            source: /beeinflussen/saetze/#regel
+          - text: Ich habe „alle“ und „Zukunft“ entfernt oder genau gesagt, was gemeint ist.
+            source: /beeinflussen/saetze/#regel
+          - text: Meine Fassung sagt, wer was wann entscheidet.
+            source: /beeinflussen/saetze/#regel
+          - text: Ich habe zu jedem entfernten Mittel begründet, warum.
+            kind: form
+        solution: |
+          Zum Beispiel: „Am Sonntag stimmt die Gemeinde darüber ab, ob der Sportplatz für 40 000 Euro neu befestigt wird.
+          Heute ist er bei Regen matschig.“ Entfernt: „Alle wissen“ (Verallgemeinerung), die Suggestivfrage und das
+          Schlagwort „Zukunft“.

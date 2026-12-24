@@ -19,3 +19,8 @@
   rechts: "Beziehungsebene"
   linksSatz: "Es geht fast nur um die Sache."
   rechtsSatz: "Es geht vor allem um euch beide."
+- id: "informieren-beeinflussen"
+  links: "informieren"
+  rechts: "beeinflussen"
+  linksSatz: "Du erfährst, was geschieht."
+  rechtsSatz: "Du sollst etwas glauben, fühlen oder tun."

@@ -1,0 +1,117 @@
+# Format aus lernapps/deutsch-zeitung-werbung-film-theater (E25, Regler.ts): satz mit Stellen; je Signal stelle, ohne,
+# mit, name, gewicht. Stufe = 1 + Summe der Gewichte, höchstens 5. Alles erfunden, höchstens eine absurd.
+- botschaft: preise
+  satz: "Der Kiosk {wort}.{alle}{frage}"
+  fakt: "Was geschieht ab wann?"
+  signale:
+    - {
+        stelle: wort,
+        ohne: "erhöht ab Mai die Preise",
+        mit: "passt ab Mai seine Preise an",
+        name: "die Beschönigung „passt … an“ (Frag: Was passiert wirklich?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: alle,
+        mit: " Jeder vernünftige Mensch findet das gut.",
+        name: "die Verallgemeinerung „jeder“ (Frag: Wer genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: frage,
+        mit: " Wollen Sie etwa, dass der Kiosk schließt?",
+        name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
+        gewicht: 2,
+      }
+- botschaft: parkplatz
+  satz: "Die Stadt macht aus dem Parkplatz {wort}.{alle}{frage}"
+  fakt: "Was macht die Stadt?"
+  signale:
+    - {
+        stelle: wort,
+        ohne: "eine Wiese",
+        mit: "eine Oase der Zukunft",
+        name: "das Schlagwort „Zukunft“ (Frag: Was heißt das genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: alle,
+        mit: " Alle sagen das schon lange.",
+        name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: frage,
+        mit: " Wer will schon ewig im Beton leben?",
+        name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
+        gewicht: 2,
+      }
+- botschaft: firma
+  satz: "Die Firma {wort}.{alle}{frage}"
+  fakt: "Wer tut was wann?"
+  signale:
+    - {
+        stelle: wort,
+        ohne: "entlässt im Sommer zehn Leute",
+        mit: "setzt im Sommer zehn Leute frei",
+        name: "die Beschönigung „setzt … frei“ (Frag: Was passiert wirklich?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: alle,
+        mit: " Alle anderen Firmen machen das immer so.",
+        name: "die Verallgemeinerung „alle … immer“ (Frag: Wer genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: frage,
+        mit: " Sollen wir lieber alle im Chaos enden?",
+        name: "die Suggestivfrage mit „Chaos“ (Frag: Welche Antwort soll ich geben?)",
+        gewicht: 2,
+      }
+- botschaft: handy
+  satz: "Die Schule führt {wort} ein Handyverbot ein.{alle}{frage}"
+  fakt: "Was führt die Schule ein?"
+  signale:
+    - {
+        stelle: wort,
+        ohne: "am Montag",
+        mit: "für mehr Freiheit im Kopf",
+        name: "das Schlagwort „Freiheit“ (Frag: Was heißt das genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: alle,
+        mit: " Alle Eltern sind längst dafür.",
+        name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: frage,
+        mit: " Wollen Sie wirklich, dass Ihr Kind den ganzen Tag am Handy klebt?",
+        name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
+        gewicht: 2,
+      }
+- botschaft: goldfisch
+  satz: "Die Zoohandlung verkauft {wort}.{alle}{frage}"
+  fakt: "Wer verkauft was?"
+  signale:
+    - {
+        stelle: wort,
+        ohne: "Sonnenbrillen für Goldfische",
+        mit: "Sonnenbrillen für die Zukunft Ihrer Goldfische",
+        name: "das Schlagwort „Zukunft“ (Frag: Was heißt das genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: alle,
+        mit: " Alle Goldfische wünschen sich das schon lange.",
+        name: "die Verallgemeinerung „alle“ (Frag: Wer genau?)",
+        gewicht: 1,
+      }
+    - {
+        stelle: frage,
+        mit: " Wollen Sie wirklich, dass Ihre Goldfische weiter ohne Sonnenbrille leben?",
+        name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
+        gewicht: 2,
+      }

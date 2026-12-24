@@ -188,7 +188,7 @@ page, which a link. -->
 - [x] Kapitel wandel: Wiederholung, ursachen (Wortnetz mit Feld ursache), formen
 - [x] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
 - [x] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen
-- [ ] Kapitel beeinflussen: Wiederholung, woerter (Feld wertung), saetze (Regler mit Bauplan, zuletzt)
+- [x] Kapitel beeinflussen: Wiederholung, woerter (Feld wertung), saetze (Regler mit Bauplan, zuletzt)
 - [ ] Kapitel abwertung: muster, vermeiden
 - [ ] Vorschau, Prüfer Kind und Fach, Korrekturen, dann Fable-Prüfer und Nachprüfung
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->

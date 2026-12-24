@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/nachricht-und-kommentar, deutsch/rhetorische-figuren]
+scope: |
+  Eine Nachricht informiert sachlich, ein Kommentar sagt, was jemand davon hält. Rhetorische Figuren wie die
+  rhetorische Frage oder die Antithese sind sprachliche Mittel, die wirken sollen.
+blocks:
+  - type: text
+    text: |
+      **Nachricht und Kommentar:** Ich kann Nachricht und Kommentar unterscheiden und erkennen, wo ein Text informiert
+      und wo er wertet. Eine **Nachricht** sagt, was geschah. Ein **Kommentar** sagt, was jemand davon hält.
+
+      **Rhetorische Figuren:** Ich kann rhetorische Figuren wie Anapher, Alliteration, Klimax, Antithese und rhetorische
+      Frage erkennen und ihre Wirkung erklären. Eine **rhetorische Frage** will keine Antwort („Wer will das schon?“).

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sprache, die beeinflusst
+summary: Beschönigungen, Schlagwörter und Suggestivfragen erkennen und sachlich sagen.
+pages: [wiederholung, woerter, saetze]
