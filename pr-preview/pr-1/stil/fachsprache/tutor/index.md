@@ -108,10 +108,10 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
 - Aufgabe: Du sagst: „Ich hab mir den Arm gebrochen.“ Im Arztbericht steht: „Fraktur der linken Speiche.“ Was sagt der Bericht zusätzlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Welcher Knochen gebrochen ist und auf welcher Seite. – „Speiche“ ist einer der beiden Unterarmknochen, „links“ die Seite.
-  - ✗ Dass der Bruch sehr weh tut. – Darüber sagt der Bericht nichts.
-  - ✗ Wie der Unfall passiert ist. – Auch darüber sagt er nichts.
-- Lösung: Welcher Knochen gebrochen ist und auf welcher Seite.
+  - ✓ Welcher Knochen es ist und auf welcher Seite. – „Speiche“ ist einer der beiden Unterarmknochen, „links“ die Seite.
+  - ✗ Dass der Bruch beim Bewegen sehr weh tut. – Darüber sagt der Bericht nichts.
+  - ✗ Wie und wo der Unfall passiert ist. – Auch darüber sagt er nichts.
+- Lösung: Welcher Knochen es ist und auf welcher Seite.
 - Erklärung: Fachsprache nennt Dinge genau, damit Fachleute nichts verwechseln.
 - Link: [../?via=tutor#einstieg-arzt](../?via=tutor#einstieg-arzt)
 
@@ -121,7 +121,7 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Fachwort – „Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin.
-  - ✓ Nominalstil – Die Nomen „Wundversorgung“ tragen die Handlung, „erfolgt“ sagt wenig.
+  - ✓ Nominalstil – Das Nomen „Wundversorgung“ trägt die Handlung, „erfolgt“ sagt wenig.
   - ✗ Umgangssprache – Im Satz steht kein Wort wie „hab“ oder „rum“.
   - ✗ Eine Frage an die Leser – Der Satz fragt nichts, er stellt fest.
 - Lösung: Ein Fachwort; Nominalstil

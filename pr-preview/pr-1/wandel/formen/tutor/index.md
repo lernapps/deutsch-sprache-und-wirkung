@@ -82,13 +82,13 @@ Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
 
 ### Aufgabe einstieg-buk
 
-- Aufgabe: In einem alten Kochbuch steht: „Die Mutter buk einen Kuchen.“ Heute sagen viele …
+- Aufgabe: In einem alten Buch steht „Die Mutter buk einen Kuchen“, deine Freundin sagt „backte“. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Die Mutter backte einen Kuchen.“ – Aus der starken Form „buk“ wird die schwache „backte“. Das Wörterbuch nennt beide.
-  - ✗ „Die Mutter backt einen Kuchen.“ – Das ist Präsens. „buk“ ist Vergangenheit.
-  - ✗ „Die Mutter gebacken einen Kuchen.“ – Hier fehlt „hat“: „hat gebacken“.
-- Lösung: „Die Mutter backte einen Kuchen.“
+  - ✓ Beide Formen gibt es, „backte“ ist heute üblicher. – Aus der starken Form „buk“ wird nach und nach die schwache „backte“. Das Wörterbuch nennt beide.
+  - ✗ „Buk“ war schon immer ein Fehler im Buch. – „buk“ ist eine alte, richtige Form, kein Fehler.
+  - ✗ „Backte“ ist falsch, richtig bleibt nur „buk“. – „backte“ steht ebenso im Wörterbuch.
+- Lösung: Beide Formen gibt es, „backte“ ist heute üblicher.
 - Erklärung: Viele Verben wechseln im Lauf der Zeit von starken zu schwachen Formen.
 - Link: [../?via=tutor#einstieg-buk](../?via=tutor#einstieg-buk)
 
@@ -97,7 +97,7 @@ Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
 - Aufgabe: Was ist im Märchensatz anders, als man es heute schriebe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „daß“ mit ß – Seit 1996 schreibt man „dass“.
+  - ✓ „daß“ mit ß – Die Rechtschreibreform (beschlossen 1996, gültig seit 1998) schreibt „dass“.
   - ✓ „dessen Töchter waren alle schön“ als Wortstellung – Heute stünde das Verb am Ende: „dessen Töchter alle schön waren“.
   - ✗ „die Sonne selber“ – „selber“ sagt man auch heute, vor allem im Gespräch.
   - ✗ „schön“ – Das Wort sieht heute genauso aus.
@@ -107,10 +107,10 @@ Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
 
 ### Aufgabe formen-zuordnen
 
-- Aufgabe: Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu.
+- Aufgabe: Neue Fälle: Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: er buk – er backte; wegen dem Sturm – wegen des Sturms; sie fieng den Ball – sie fing den Ball; in dem Walde – im Wald
-- Erklärung: Manche Formen sind nur alt, andere nur umgangssprachlich.
+- Lösung: er molk die Kuh – er melkte die Kuh; trotz dem Lärm – trotz des Lärms; der Hut von dem Lehrer – der Hut des Lehrers; im Jahre 1900 ward es kalt – im Jahr 1900 wurde es kalt
+- Erklärung: Manche Formen sind alt, andere nur umgangssprachlich.
 - Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
 
 ### Aufgabe standard-wahl
@@ -131,8 +131,8 @@ Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe drei Unterschiede genannt, nicht nur die Länge oder den Inhalt. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
-  - P2 (Inhalt) Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau oder Form betrifft. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
+  - P2 (Inhalt) Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau, Form oder Wortwahl betrifft. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
   - P3 (Form) Meine heutige Fassung sagt dasselbe wie das Original.
-- Musterantwort: Zum Beispiel: „In alten Zeiten, als das Wünschen noch half, lebte ein König, dessen Töchter alle schön waren, aber die jüngste war so schön, dass die Sonne selbst, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht schien.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren alle schön“ wird „alle schön waren“ (Satzbau).
+- Musterantwort: Zum Beispiel: „In alten Zeiten, als das Wünschen noch half, lebte ein König, dessen Töchter alle schön waren, aber die jüngste war so schön, dass die Sonne selber, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht schien.“ „Wenn der Tag sehr heiß war, ging das Königskind in den Wald und setzte sich an den Rand des kühlen Brunnens.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren alle schön“ wird „alle schön waren“ (Satzbau).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#maerchen-vergleich](../?via=tutor#maerchen-vergleich)

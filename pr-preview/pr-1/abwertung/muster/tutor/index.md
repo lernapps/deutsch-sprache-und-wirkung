@@ -53,11 +53,17 @@ Verallgemeinerung, Klischee, Tiervergleich und Spott erkennen und zwischen Perso
 
 ### So erkennst du Abwertung
 
+In diesem Kapitel kommen **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor Nebelhorn und
+die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung oft an Herkunft,
+Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen zu
+benachteiligen.
+
 - **Diskriminierende Sprache**: Sprache, die Menschen abwertet, weil sie zu einer Gruppe gehören.
 
 - **Klischee**: Ein starres Bild von einer Gruppe, das viele ungeprüft weitergeben.
 
-**Muster:** **Verallgemeinerung** („die immer“), **Klischee** („Fans von X sind laut“), **abwertender Vergleich**
+**Muster:** **Verallgemeinerung** (ein Verhalten für alle: „die immer“), **Klischee** (eine Eigenschaft, die alle haben
+sollen: „Chorsänger sind eitel“), **abwertender Vergleich**
 („benehmen sich wie Gänse“), **Spott über Merkmale**, **verkleinern** („ihr Kleinen mit eurem Meinchen“).
 
 - Aufgabe `muster-zuordnen` (unten)
@@ -86,10 +92,10 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 - Aufgabe: Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse schummeln immer.“ Was ist das Problem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus einem Vorfall wird ein Urteil über alle in der Gruppe. – „immer“ und „die“ machen aus einzelnen Menschen eine starre Gruppe.
-  - ✗ Man darf nie über ein Spiel sprechen. – Über das Spiel darf man sprechen.
-  - ✗ Der Satz ist zu kurz. – Die Länge ist nicht das Problem.
-- Lösung: Aus einem Vorfall wird ein Urteil über alle in der Gruppe.
+  - ✓ Aus einem Vorfall wird ein Urteil über alle. – „immer“ und „die“ machen aus einzelnen Menschen eine starre Gruppe.
+  - ✗ Man darf über ein verlorenes Spiel nicht reden. – Über das Spiel darf man sprechen.
+  - ✗ Der Satz nennt das Ergebnis des Spiels nicht. – Die Länge ist nicht das Problem.
+- Lösung: Aus einem Vorfall wird ein Urteil über alle.
 - Erklärung: Wer alle meint, trifft auch die, die gar nichts getan haben.
 - Link: [../?via=tutor#einstieg-parallel](../?via=tutor#einstieg-parallel)
 
@@ -97,7 +103,7 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 
 - Aufgabe: Welches Muster steckt im Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Die Leute vom FC Wolkenkuckucksheim sind doch alle gleich.“ – Verallgemeinerung; „Die aus der 9c sind wie eine Herde Schafe.“ – abwertender Tiervergleich; „Na, ihr Zwerge, habt ihr auch schon ein Meinchen?“ – Verkleinern; „Zorkianer mit ihren Fühlern, so was Komisches!“ – Spott über ein Merkmal
+- Lösung: „Die Leute vom FC Wolkenkuckucksheim sind doch alle gleich.“ – Verallgemeinerung; „Die vom Chor Nebelhorn sind eine Herde Schafe.“ – abwertender Tiervergleich; „Na, ihr Zwerge, habt ihr auch schon ein Meinchen?“ – Verkleinern; „Zorkianer mit ihren Fühlern, so was Komisches!“ – Spott über ein Merkmal; „Chorsänger sind eitel.“ – Klischee
 - Erklärung: Allen gemeinsam: Sie treffen eine Gruppe als Ganzes.
 - Link: [../?via=tutor#muster-zuordnen](../?via=tutor#muster-zuordnen)
 
@@ -116,13 +122,13 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 
 ### Aufgabe klischee-probe
 
-- Aufgabe: Schwer: Welcher Satz ist ein Klischee, obwohl er nett klingt?
+- Aufgabe: Schwer: Welcher Satz legt Menschen auf ein starres Bild fest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Die Zorkianer sind alle so gute Köche.“ – Auch ein Lob über alle ist ein starres Bild und passt nicht zu jedem.
-  - ✗ „Mara hat sehr gut gekocht.“ – Das gilt für eine Person und eine Tat.
-  - ✗ „Heute schmeckt die Suppe besser als gestern.“ – Hier geht es um die Suppe, nicht um Menschen.
-- Lösung: „Die Zorkianer sind alle so gute Köche.“
+  - ✓ „Von Zork? Dann kochst du sicher wunderbar!“ – Auch ohne „alle“: Aus der Herkunft wird eine Eigenschaft geschlossen. Ein nettes Klischee bleibt eines.
+  - ✗ „Deine Suppe war gestern richtig gut, Zorx!“ – Das lobt eine Person für eine Tat.
+  - ✗ „Alle am Tisch haben heute ihre Suppe aufgegessen.“ – „alle am Tisch“ beschreibt, was heute geschah, und schreibt keiner Gruppe eine Eigenschaft zu.
+- Lösung: „Von Zork? Dann kochst du sicher wunderbar!“
 - Erklärung: Positive Klischees legen Menschen auch fest.
 - Link: [../?via=tutor#klischee-probe](../?via=tutor#klischee-probe)
 

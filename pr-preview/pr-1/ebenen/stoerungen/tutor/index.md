@@ -53,16 +53,19 @@ Störungen mit den zwei Ebenen erklären und eine Äußerung so umschreiben, das
 
 ### Sache sagen, ohne zu verletzen
 
-So wird ein Vorwurf zur Bitte:
+Ein **Empfänger** hört manchmal nur den Vorwurf, obwohl der **Sender** vor allem die Sache meinte. Dann streitet
+man über den Ärger statt über die Sache. So wird ein Vorwurf zur Bitte:
 
 1. Nenne die **Sache** ohne „immer“, „schon wieder“, „typisch“.
-2. Sag, wie es **dir** geht („Ich …“).
+2. Sag, wie es **dir** geht: eine **Ich-Botschaft** („Ich …“).
 3. Äußere eine **Bitte**.
 
 Statt „Du hast schon wieder das Licht angelassen!“: „Das Licht in der Küche ist noch an. Ich möchte Strom sparen.
 Machst du es aus?“
 
 ### Übung
+
+Jeder Satz hat beide Ebenen. Der Regler fragt, welche **lauter** klingt, wenn du nur die Wörter liest, ohne Ton und Körpersprache.
 
 - Aufgabe `ebenen-regler` (unten)
 
@@ -77,10 +80,10 @@ Machst du es aus?“
 - Aufgabe: Sie: „Der Müll steht noch da.“ Er: „Ja, ich bin ja nicht dein Diener!“ Warum streiten sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er hört einen Vorwurf auf der Beziehungsebene, obwohl sie vielleicht nur die Sache meinte. – Er antwortet auf das, was er über das Verhältnis herausgehört hat.
-  - ✗ Er hat die Sache nicht verstanden. – Er weiß, dass es um den Müll geht.
-  - ✗ Der Müll ist zu schwer. – Davon ist nicht die Rede.
-- Lösung: Er hört einen Vorwurf auf der Beziehungsebene, obwohl sie vielleicht nur die Sache meinte.
+  - ✓ Er hört einen Vorwurf, wo sie vielleicht nur die Sache meinte. – Er antwortet auf das, was er über das Verhältnis herausgehört hat.
+  - ✗ Er hat nicht verstanden, dass es um den Müll geht. – Er weiß, dass es um den Müll geht.
+  - ✗ Der Müll ist zu schwer, und er will ihn nicht tragen. – Davon ist nicht die Rede.
+- Lösung: Er hört einen Vorwurf, wo sie vielleicht nur die Sache meinte.
 - Erklärung: Störungen entstehen, wenn die Ebenen verwechselt werden.
 - Link: [../?via=tutor#einstieg-streit](../?via=tutor#einstieg-streit)
 
@@ -167,10 +170,10 @@ Machst du es aus?“
 - Aufgabe: Welche Fassung behält die Sache und schont die Beziehung? Ausgangssatz: „Du kommst ja immer zu spät!“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Wir wollten um vier beginnen. Ich warte ungern. Kommst du nächstes Mal pünktlich?“ – Sache, Ich-Botschaft und Bitte, ohne „immer“.
-  - ✗ „Schön, dass du auch mal da bist.“ – Ironie verletzt: „auch mal“ ist ein Vorwurf.
-  - ✗ „Vielleicht kommst du irgendwann.“ – Die Sache (wann beginnen wir?) geht verloren.
-- Lösung: „Wir wollten um vier beginnen. Ich warte ungern. Kommst du nächstes Mal pünktlich?“
+  - ✓ „Wir wollten um vier anfangen. Ich warte ungern. Kommst du pünktlich?“ – Sache, Ich-Botschaft und Bitte, ohne „immer“.
+  - ✗ „Schön, dass du es heute auch noch geschafft hast, bei uns zu sein.“ – Ironie verletzt: „auch mal“ ist ein Vorwurf.
+  - ✗ „Ist nicht schlimm, komm einfach irgendwann, wir warten sowieso gern.“ – Die Sache (wann beginnen wir?) geht verloren.
+- Lösung: „Wir wollten um vier anfangen. Ich warte ungern. Kommst du pünktlich?“
 - Erklärung: Gute Umformungen verschweigen die Sache nicht.
 - Link: [../?via=tutor#beste-umformung](../?via=tutor#beste-umformung)
 

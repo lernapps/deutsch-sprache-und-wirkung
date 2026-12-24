@@ -97,15 +97,15 @@ Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
   - F2: Synonym und Gegenwort verwechseln
 - Link zu Nummer n: `../?wertung-netz=n&via=tutor#wertung-netz`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wie bewertet das Wort „entlassen“ die Sache? „Die Firma entlässt zehn Leute.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung neutral Das Wort sagt nur, was geschieht. Beschönigend wäre „freisetzen“.
-  - Nr. 2: Wie bewertet das Wort „Gequatsche“ die Sache? „Hört mit dem Gequatsche auf!“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung abwertend Nüchtern wäre „Gespräch“.
-  - Nr. 3: Wie bewertet das Wort „Minuswachstum“ die Sache? „Die Wirtschaft hat ein Minuswachstum.“ Sie wird kleiner. Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Nüchtern wäre „Schrumpfung“.
-  - Nr. 4: Wie bewertet das Wort „Seniorenresidenz“ die Sache? Auf dem Schild steht „Seniorenresidenz“ statt „Altersheim“. Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend „Residenz“ klingt nach Schloss. Nüchtern wäre „Altersheim“.
-  - Nr. 5: Wie bewertet das Wort „Bruchbude“ die Sache? „Er wohnt in einer Bruchbude.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung abwertend Nüchtern wäre „altes Haus“.
-  - Nr. 6: Wie bewertet das Wort „Haus“ die Sache? „Sie wohnen in einem Haus.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung neutral Abwertend wäre „Bruchbude“.
-  - Nr. 7: Wie bewertet das Wort „freisetzen“ die Sache? „Die Firma setzt Mitarbeiter frei.“ Sie verlieren ihre Stelle. Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Nüchtern wäre „entlassen“.
-  - Nr. 8: Wie bewertet das Wort „Preisanpassung“ die Sache? „Ab Mai gibt es eine Preisanpassung.“ Gemeint ist: Es wird teurer. Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Nüchtern wäre „Preiserhöhung“.
-  - Nr. 9: Wie bewertet das Wort „Preiserhöhung“ die Sache? „Ab Mai gibt es eine Preiserhöhung.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung neutral Das Wort sagt nur, was geschieht. Beschönigend wäre „Preisanpassung“.
+  - Nr. 1: Wie bewertet das Wort „entlassen“ die Sache? „Die Firma entlässt zehn Leute.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung neutral Vergleiche mit „freisetzen“.
+  - Nr. 2: Wie bewertet das Wort „Gequatsche“ die Sache? „Hört mit dem Gequatsche auf!“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung abwertend Vergleiche mit „Gespräch“.
+  - Nr. 3: Wie bewertet das Wort „Minuswachstum“ die Sache? „Die Wirtschaft hat ein Minuswachstum.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Vergleiche mit „Schrumpfung“.
+  - Nr. 4: Wie bewertet das Wort „Seniorenresidenz“ die Sache? „Oma zieht in eine Seniorenresidenz.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Vergleiche mit „Altersheim“.
+  - Nr. 5: Wie bewertet das Wort „Bruchbude“ die Sache? „Er wohnt in einer Bruchbude.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung abwertend Vergleiche mit „altes Haus“.
+  - Nr. 6: Wie bewertet das Wort „Haus“ die Sache? „Sie wohnen in einem Haus.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung neutral Vergleiche mit „Bruchbude“.
+  - Nr. 7: Wie bewertet das Wort „freisetzen“ die Sache? „Die Firma setzt Mitarbeiter frei.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Vergleiche mit „entlassen“.
+  - Nr. 8: Wie bewertet das Wort „Preisanpassung“ die Sache? „Ab Mai gibt es eine Preisanpassung.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung aufwertend oder beschönigend Vergleiche mit „Preiserhöhung“.
+  - Nr. 9: Wie bewertet das Wort „Preiserhöhung“ die Sache? „Ab Mai gibt es eine Preiserhöhung.“ Wertung aufwertend oder beschönigend, neutral, abwertend. → Lösung: Wertung neutral Vergleiche mit „Preisanpassung“.
 
 ### Aufgabe euphemismus-klartext
 
@@ -117,13 +117,13 @@ Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
 
 ### Aufgabe schlagwoerter
 
-- Aufgabe: Schwer: Welche Wörter sind hier Schlagwörter? „Für Freiheit und Zukunft: Wählt die Liste Sonne! Am Freitag öffnet die Wahlurne um acht Uhr.“
+- Aufgabe: Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Wählt die Liste Sonne! Am Freitag öffnet das Wahllokal um acht Uhr.“
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Freiheit – Ein großes Wort, das offenlässt, was gemeint ist.
-  - ✓ Zukunft – Jeder will Zukunft, aber was genau versprochen wird, bleibt offen.
-  - ✗ Wahlurne – Das ist eine Sache, die man genau benennen kann.
+  - ✓ Gerechtigkeit – Ein großes Wort, das offenlässt, was gemeint ist.
+  - ✓ Fortschritt – Fast jeder will Fortschritt, aber was genau versprochen wird, bleibt offen.
+  - ✗ Wahllokal – Das ist eine Sache, die man genau benennen kann.
   - ✗ Freitag – Eine Zeitangabe, nüchtern.
-- Lösung: Freiheit; Zukunft
+- Lösung: Gerechtigkeit; Fortschritt
 - Erklärung: Frag: Kann ich genau sagen, was das Wort verspricht?
 - Link: [../?via=tutor#schlagwoerter](../?via=tutor#schlagwoerter)

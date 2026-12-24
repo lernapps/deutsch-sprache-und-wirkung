@@ -66,6 +66,10 @@ Gründe für Sprachwandel an Beispielwörtern erkennen und begründen.
 - Kam das Wort **von außen**?
 - Gab es die **Sache vorher nicht**?
 - Ist es **kürzer** geworden?
+- Entstand es **im Netz** oder am Handy?
+- Wurde eine **Regel oder Bezeichnung** geändert?
+
+Oft passen mehrere Gründe. Dann zählt jeder, der wirklich mitwirkt.
 
 **Beispiel: Vorsicht, typischer Fehler**
 
@@ -103,29 +107,29 @@ mehrere Gründe zusammen.
   - F2: Synonym und Gegenwort verwechseln
 - Link zu Nummer n: `../?ursache-netz=n&via=tutor#ursache-netz`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Warum gibt es das Wort „Akku“ so? „Akkumulator“ sagt kaum jemand, wenn er das Handy lädt. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Aus einem langen Wort wurde ein kurzes.
-  - Nr. 2: Warum gibt es das Wort „dass“ so? Bis 1996 schrieb man „daß“. Seit der Rechtschreibreform schreibt man „dass“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Eine Regel wurde neu festgelegt.
-  - Nr. 3: Warum gibt es das Wort „Smartphone“ so? Ein Telefon mit Internet und Apps gab es vorher nicht. Man brauchte einen Namen dafür. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Das Gerät selbst war neu.
-  - Nr. 4: Warum gibt es das Wort „posten“ so? Jemand stellt ein Foto oder eine Nachricht in ein soziales Netzwerk. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es beschreibt etwas, das man im Netz tut.
-  - Nr. 5: Warum gibt es das Wort „Drohne“ so? Früher hieß so vor allem die männliche Biene. Seit es ferngesteuerte Flugzeuge ohne Pilot gibt, heißen auch diese so. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung.
-  - Nr. 6: Warum gibt es das Wort „Joghurt“ so? Das Wort kommt aus dem Türkischen, wo „yoğurt“ gegorene Milch heißt. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kam mit dem Lebensmittel aus einer anderen Sprache.
-  - Nr. 7: Warum gibt es das Wort „Fräulein“ so? Früher sprach man unverheiratete Frauen so an. Heute gilt das als veraltet. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Die Gesellschaft findet die Unterscheidung nach Heirat nicht mehr richtig.
-  - Nr. 8: Warum gibt es das Wort „googeln“ so? Wer im Netz mit einer Suchmaschine sucht, sagt oft so. Das Wort ist nach einer Suchmaschine gebildet. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch das Suchen im Internet.
-  - Nr. 9: Warum gibt es das Wort „Uni“ so? Im 20. Jahrhundert taucht „Uni“ neben „Universität“ auf. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Die Kurzform spart Silben.
-  - Nr. 10: Warum gibt es das Wort „chillen“ so? Aus dem englischen „to chill out“ wurde „chillen“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kommt aus dem Englischen. Entspannen konnte man auch vorher.
-  - Nr. 11: Warum gibt es das Wort „Fenster“ so? Die Römer bauten Häuser aus Stein. Ihr Wort „fenestra“ für die Öffnung in der Wand wurde zu „Fenster“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Ein Wort aus dem Lateinischen wurde übernommen.
-  - Nr. 12: Warum gibt es das Wort „Bus“ so? „Omnibus“ wurde auf die letzte Silbe gekürzt. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Das Wort ist kürzer geworden.
-  - Nr. 13: Warum gibt es das Wort „liken“ so? In sozialen Netzwerken drückst du auf ein Herz oder einen Daumen. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch die Kommunikation in sozialen Netzwerken.
-  - Nr. 14: Warum gibt es das Wort „Auszubildende“ so? Seit dem Berufsbildungsgesetz steht in Verträgen „Auszubildende“ statt „Lehrling“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Ein Gesetz legte eine neue Bezeichnung fest.
-  - Nr. 15: Warum gibt es das Wort „Kita“ so? „Kindertagesstätte“ hat sechs Silben, „Kita“ nur zwei. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Das Wort ist kürzer geworden, die Sache blieb gleich.
-  - Nr. 16: Warum gibt es das Wort „Balkon“ so? Ende des 17. Jahrhunderts übernahm man das französische „balcon“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Ein französisches Wort wurde übernommen.
+  - Nr. 1: Welcher Grund steckt hinter „Akku“? „Mein Akku ist leer.“ Im Fachbuch steht „Akkumulator“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Aus einem langen Wort wurde ein kurzes.
+  - Nr. 2: Welcher Grund steckt hinter „dass“? In einem Buch von 1980 steht „daß“, in einem neuen „dass“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Eine Regel wurde neu festgelegt.
+  - Nr. 3: Welcher Grund steckt hinter „Smartphone“? Vor einigen Jahrzehnten trug niemand ein Gerät mit Internet und Apps bei sich. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Das Gerät selbst war neu.
+  - Nr. 4: Welcher Grund steckt hinter „posten“? Jemand stellt ein Foto oder eine Nachricht in ein soziales Netzwerk. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es beschreibt etwas, das man im Netz tut.
+  - Nr. 5: Welcher Grund steckt hinter „Drohne“? „Die Drohne fliegt über das Feld.“ Ein Imker und ein Fotograf meinen damit Verschiedenes. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung.
+  - Nr. 6: Welcher Grund steckt hinter „Joghurt“? Auf Türkisch heißt gegorene Milch „yoğurt“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kam mit dem Lebensmittel aus einer anderen Sprache.
+  - Nr. 7: Welcher Grund steckt hinter „Fräulein“? In alten Briefen steht „Fräulein Meier“. Heute schreibt man „Frau Meier“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Die Gesellschaft findet die Unterscheidung nach Heirat nicht mehr richtig.
+  - Nr. 8: Welcher Grund steckt hinter „googeln“? „Ich google schnell, wann der Bus fährt.“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch das Suchen im Internet.
+  - Nr. 9: Welcher Grund steckt hinter „Uni“? Im 20. Jahrhundert taucht „Uni“ neben „Universität“ auf. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Die Kurzform spart Silben.
+  - Nr. 10: Welcher Grund steckt hinter „chillen“? Aus dem englischen „to chill out“ wurde „chillen“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kommt aus dem Englischen. Entspannen konnte man auch vorher.
+  - Nr. 11: Welcher Grund steckt hinter „Fenster“? Die Römer bauten Häuser aus Stein mit Öffnungen in der Wand, die sie „fenestra“ nannten. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Ein Wort aus dem Lateinischen wurde übernommen.
+  - Nr. 12: Welcher Grund steckt hinter „Bus“? „Omnibus“ wurde auf die letzte Silbe gekürzt. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Das Wort ist kürzer geworden.
+  - Nr. 13: Welcher Grund steckt hinter „liken“? „Hast du mein Foto gelikt?“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch die Kommunikation in sozialen Netzwerken.
+  - Nr. 14: Welcher Grund steckt hinter „Auszubildende“? Im Ausbildungsvertrag steht „Auszubildende“, nicht „Lehrling“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Ein Gesetz legte eine neue Bezeichnung fest.
+  - Nr. 15: Welcher Grund steckt hinter „Kita“? An der Tür steht „Kindertagesstätte“, gesagt wird: „Ich hole Ben aus der Kita.“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Das Wort ist kürzer geworden, die Sache blieb gleich.
+  - Nr. 16: Welcher Grund steckt hinter „Balkon“? Ende des 17. Jahrhunderts übernahm man das französische „balcon“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Ein französisches Wort wurde übernommen.
 
 ### Aufgabe grund-zuordnen
 
-- Aufgabe: Schwerer, ohne Hinweise: Ordne jedem Wort seinen wichtigsten Grund zu.
+- Aufgabe: Schwerer, neue Fälle: Ordne jedem Wandel seinen wichtigsten Grund zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Balkon – Kontakt mit einer anderen Sprache; Drohne (Fluggerät) – neue Technik; Uni – Sprachökonomie; Auszubildende statt Lehrling – Wandel der Norm
-- Erklärung: Frag bei jedem Wort: von außen, neue Sache, kürzer oder neu festgelegt?
+- Lösung: „Balkon“ aus dem Französischen – Kontakt mit einer anderen Sprache; „E-Scooter“, seit es die Roller mit Motor gibt – neue Sache oder Technik; „Info“ statt „Information“ – Sprachökonomie; „entfolgen“: jemandem im Netz nicht mehr folgen – digitale Kommunikation; „Känguru“ statt früher „Känguruh“ – Wandel der Norm
+- Erklärung: Frag bei jedem: von außen, neue Sache, kürzer, im Netz oder neu geregelt?
 - Link: [../?via=tutor#grund-zuordnen](../?via=tutor#grund-zuordnen)
 
 ### Aufgabe zwei-gruende
@@ -133,9 +137,9 @@ mehrere Gründe zusammen.
 - Aufgabe: Jemand behauptet: „Bei ‚liken‘ ist nur Kontakt mit dem Englischen der Grund.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Wort kommt aus dem Englischen, entstanden ist die Tätigkeit aber im Netz. Beides spielt mit. – Herkunft und Anlass sind zwei Fragen: woher das Wort kommt und wozu man es braucht.
-  - ✗ Es ist ein Erbwort, darum spielt kein Kontakt eine Rolle. – „to like“ ist englisch. Das Wort wurde übernommen.
-  - ✗ Es ist nur Sprachökonomie, weil „liken“ kürzer ist als „mögen“. – „liken“ ist nicht kürzer als „mögen“, und es meint etwas anderes: auf den Daumen drücken.
-- Lösung: Das Wort kommt aus dem Englischen, entstanden ist die Tätigkeit aber im Netz. Beides spielt mit.
+  - ✓ Woher das Wort kommt und wozu man es braucht, sind zwei Gründe. – Herkunft und Anlass sind zwei Fragen: woher das Wort kommt und wozu man es braucht.
+  - ✗ Es ist ein Erbwort, darum spielt der Kontakt gar keine Rolle. – „to like“ ist englisch. Das Wort wurde übernommen.
+  - ✗ Es ist Sprachökonomie, weil „liken“ kürzer ist als „mögen“. – „liken“ ist nicht kürzer als „mögen“, und es meint etwas anderes: auf den Daumen drücken.
+- Lösung: Woher das Wort kommt und wozu man es braucht, sind zwei Gründe.
 - Erklärung: Die Frage nach der Herkunft und die nach dem Anlass gehören zusammen.
 - Link: [../?via=tutor#zwei-gruende](../?via=tutor#zwei-gruende)

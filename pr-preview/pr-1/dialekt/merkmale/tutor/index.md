@@ -66,6 +66,9 @@ Merkmale von Dialekten in Wörtern, Lauten und Grammatik mit der Standardsprache
 [Europäischen Charta](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Charta_der_Regional-_oder_Minderheitensprachen)
 der Regional- oder Minderheitensprachen eine **Regionalsprache**.
 
+Niederdeutsch gilt rechtlich als Sprache der Region, viele nennen es auch einen Dialekt. An seinen Lauten sieht man
+gut, wie sich Dialekte unterscheiden.
+
 **Grammatik** unterscheidet sich: Von der Mitte Deutschlands nach Süden steht in der Alltagssprache oft der
 Artikel vor Vornamen: „**der** Simon“, „**die** Anna“
 ([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)).
@@ -83,7 +86,7 @@ Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
 
 - Aufgabe `merkmale-satz` (unten)
 
-- Aufgabe `laut-probe` (unten)
+- Aufgabe `art-neu` (unten)
 
 ### Aufgabe einstieg-brot
 
@@ -126,14 +129,10 @@ Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
 - Erklärung: Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist.
 - Link: [../?via=tutor#merkmale-satz](../?via=tutor#merkmale-satz)
 
-### Aufgabe laut-probe
+### Aufgabe art-neu
 
-- Aufgabe: Jemand hört „Water“. Welches Merkmal ist das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Lautmerkmal – Der Laut ist anders (t statt ss), das Wort ist dasselbe wie „Wasser“.
-  - ✗ Ein Wortmerkmal – Es ist kein anderes Wort wie „Schrippe“, nur anders ausgesprochen.
-  - ✗ Ein Grammatikmerkmal – Am Satzbau und an den Formen ändert sich nichts.
-- Lösung: Ein Lautmerkmal
+- Aufgabe: Neue Fälle: Welche Art von Merkmal ist das?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Schipp“ statt „Schiff“ (niederdeutsch) – Laut; „Sonnabend“ statt „Samstag“ – Wort; „Du bist größer wie ich.“ – Grammatik
 - Erklärung: Frag: Ist es ein anderes Wort, ein anderer Laut oder ein anderer Bau?
-- Link: [../?via=tutor#laut-probe](../?via=tutor#laut-probe)
+- Link: [../?via=tutor#art-neu](../?via=tutor#art-neu)
