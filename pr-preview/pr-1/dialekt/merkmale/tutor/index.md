@@ -137,9 +137,10 @@ Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
   - ✓ „Dag“ und „Tag“ – Dasselbe Wort, anderer Anfangslaut.
   - ✗ „Sonnabend“ und „Samstag“ – Zwei verschiedene Wörter.
   - ✗ „größer wie“ und „größer als“ – Das ist Grammatik: der Bau des Vergleichs.
-  - ✓ „Pott“ und „Topf“ – Dasselbe Wort mit anderen Lauten.
+  - ✓ „Kopp“ und „Kopf“ – Dasselbe Wort mit anderen Lauten.
+  - ✗ „wegen dem“ und „wegen des“ – Sieht ähnlich aus, ist aber Grammatik: ein anderer Fall.
   - ✗ „Erdapfel“ und „Kartoffel“ – Zwei verschiedene Wörter für dieselbe Sache.
   - ✓ „Schipp“ und „Schiff“ – „pp“ statt „ff“.
-- Lösung: „Dag“ und „Tag“; „Pott“ und „Topf“; „Schipp“ und „Schiff“
+- Lösung: „Dag“ und „Tag“; „Kopp“ und „Kopf“; „Schipp“ und „Schiff“
 - Erklärung: Frag: Ist es dasselbe Wort mit anderem Klang, ein anderes Wort oder ein anderer Bau?
 - Link: [../?via=tutor#art-neu](../?via=tutor#art-neu)

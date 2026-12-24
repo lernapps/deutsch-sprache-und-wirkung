@@ -56,6 +56,7 @@ Dialekt und Standardsprache passend zu Situation und Ziel wählen.
 Zwischen Dialekt und Standardsprache liegen Stufen:
 
 - **Dialekt:** eigene Laute, Wörter und Grammatik („Ik drink Water.“).
+- **stark regional gefärbt:** mehrere Merkmale und Wörtchen wie „gell“ oder „halt“ („Du holst halt Weckle, gell?“).
 - **regional gefärbt:** vor allem Standardsprache, mit einzelnen Merkmalen („Der Paul holt Weckle.“).
 - **Standardsprache:** überall verständlich („Paul holt Brötchen.“).
 
@@ -75,7 +76,7 @@ Standardsprache fremd wirken. Es kommt auf Empfänger und Ziel an.
 
 ### Übung
 
-Dieselbe Aussage in mehreren Fassungen: Ordne sie vom Dialekt zur Standardsprache. Vergleiche Merkmal für Merkmal.
+Dieselbe Aussage in mehreren Fassungen: Ordne sie von der stärksten regionalen Färbung (oben) zur Standardsprache. Zähle die Merkmale.
 
 - Aufgabe `dialekt-regler` (unten)
 

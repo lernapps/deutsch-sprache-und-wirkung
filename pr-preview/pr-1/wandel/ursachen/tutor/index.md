@@ -61,7 +61,7 @@ Gründe für Sprachwandel an Beispielwörtern erkennen und begründen.
 4. **Digitale Kommunikation:** Im Netz entstehen Wörter („liken“).
 5. **Wandel der Norm:** Eine Regel oder Bezeichnung ändert sich („daß“ wird „dass“).
 
-**Merke: Merke: drei Fragen**
+**Merke: Merke: fünf Fragen**
 
 - Kam das Wort **von außen**?
 - Gab es die **Sache vorher nicht**?
@@ -87,7 +87,7 @@ mehrere Gründe zusammen.
 
 ### Aufgabe einstieg-wort
 
-- Aufgabe: Deine Großeltern sagten „telefonieren“. Warum gibt es heute das Wort „streamen“?
+- Aufgabe: Als deine Großeltern jung waren, gab es das Wort „streamen“ bei uns noch nicht. Warum gibt es es heute?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte. – Mit der neuen Technik kam die neue Tätigkeit, und die brauchte einen Namen.
@@ -111,7 +111,7 @@ mehrere Gründe zusammen.
   - Nr. 2: Welcher Grund steckt hinter „dass“? In einem Buch von 1980 steht „daß“, in einem neuen „dass“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Eine Regel wurde neu festgelegt.
   - Nr. 3: Welcher Grund steckt hinter „Smartphone“? Vor einigen Jahrzehnten trug niemand ein Gerät mit Internet und Apps bei sich. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Das Gerät selbst war neu.
   - Nr. 4: Welcher Grund steckt hinter „posten“? Jemand stellt ein Foto oder eine Nachricht in ein soziales Netzwerk. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es beschreibt etwas, das man im Netz tut.
-  - Nr. 5: Welcher Grund steckt hinter „Drohne“? „Die Drohne fliegt über das Feld.“ Ein Imker und ein Fotograf meinen damit Verschiedenes. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung.
+  - Nr. 5: Welcher Grund steckt hinter „Drohne“? „Die Drohne fliegt über das Feld.“ Ein Imker und ein Fotograf meinen damit Verschiedenes. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung, auch nach dem englischen „drone“.
   - Nr. 6: Welcher Grund steckt hinter „Joghurt“? Auf Türkisch heißt gegorene Milch „yoğurt“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kam mit dem Lebensmittel aus einer anderen Sprache.
   - Nr. 7: Welcher Grund steckt hinter „Fräulein“? In alten Briefen steht „Fräulein Meier“. Heute schreibt man „Frau Meier“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Die Gesellschaft findet die Unterscheidung nach Heirat nicht mehr richtig.
   - Nr. 8: Welcher Grund steckt hinter „googeln“? „Ich google schnell, wann der Bus fährt.“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch das Suchen im Internet.
@@ -128,7 +128,7 @@ mehrere Gründe zusammen.
 
 - Aufgabe: Schwerer, neue Fälle: Ordne jedem Wandel seinen wichtigsten Grund zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Balkon“ aus dem Französischen – Kontakt mit einer anderen Sprache; „E-Scooter“, seit es die Roller mit Motor gibt – neue Sache oder Technik; „Info“ statt „Information“ – Sprachökonomie; „entfolgen“: jemandem im Netz nicht mehr folgen – digitale Kommunikation; „Känguru“ statt früher „Känguruh“ – Wandel der Norm
+- Lösung: „Restaurant“ – Kontakt mit einer anderen Sprache; „Wärmepumpe“ – neue Sache oder Technik; „Labor“ für „Laboratorium“ – Sprachökonomie; „entfolgen“ – digitale Kommunikation; „Känguru“ ohne h am Ende – Wandel der Norm
 - Erklärung: Frag bei jedem: von außen, neue Sache, kürzer, im Netz oder neu geregelt?
 - Link: [../?via=tutor#grund-zuordnen](../?via=tutor#grund-zuordnen)
 

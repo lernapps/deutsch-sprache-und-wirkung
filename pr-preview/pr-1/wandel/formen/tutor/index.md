@@ -59,6 +59,9 @@ wechseln: **buk → backte**. Das Wörterbuch führt beide Formen.
 **Nach „wegen“** steht in der Standardsprache der Genitiv: „wegen **des Regens**“. Umgangssprachlich und im Süden
 oft der Dativ: „wegen **dem Regen**“. In einem Bewerbungsschreiben nimmst du den Genitiv.
 
+**Umgangssprachlich** sind auch „von dem“ statt Genitiv („das Auto **von dem** Opa“) und „dem Opa **sein** Auto“.
+**Alt** sind Formen wie „**ward**“ (wurde) oder „**molk**“ (neben „melkte“).
+
 **Beispiel: Vorsicht, typischer Fehler**
 
 „Sprache wird immer schlechter.“ Wandel ist nicht Verfall. Sprache ändert sich, weil Menschen sie benutzen.

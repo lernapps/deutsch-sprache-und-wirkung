@@ -119,20 +119,21 @@ wenn es etwas Unangenehmes verdeckt. **Gegenbeispiel:** „Der Bus fährt um ach
 
 - Aufgabe: Neue Fälle: Was steckt dahinter? Ordne dem färbenden Ausdruck den nüchternen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Entsorgungspark – Mülldeponie; eine Nullrunde beim Lohn – keine Lohnerhöhung; thermische Verwertung – Verbrennung von Abfall; Stellen abbauen – Menschen verlieren ihre Arbeit
+- Lösung: Entsorgungspark – Mülldeponie; eine Nullrunde beim Lohn – keine Lohnerhöhung; thermische Verwertung – Verbrennung von Abfall; Stellen abbauen – Stellen werden gestrichen
 - Erklärung: Das nüchterne Wort sagt, was wirklich geschieht.
 - Link: [../?via=tutor#euphemismus-klartext](../?via=tutor#euphemismus-klartext)
 
 ### Aufgabe schlagwoerter
 
-- Aufgabe: Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit: Die Liste Sonne will den Eintritt ins Freibad senken.“
+- Aufgabe: Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Die Liste Sonne will den Eintritt ins Freibad senken.“
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gerechtigkeit – Ein großes Wort, das offenlässt, was gemeint ist.
+  - ✓ Fortschritt – Fast jeder will Fortschritt, aber was versprochen wird, bleibt offen.
   - ✗ Eintritt – Ein Eintrittspreis lässt sich genau benennen.
   - ✗ senken – Es sagt genau, was geschehen soll.
   - ✗ Freibad – Ein bestimmter Ort.
-- Lösung: Gerechtigkeit
+- Lösung: Gerechtigkeit; Fortschritt
 - Erklärung: Frag: Kann ich genau sagen, was das Wort verspricht?
 - Link: [../?via=tutor#schlagwoerter](../?via=tutor#schlagwoerter)
 
