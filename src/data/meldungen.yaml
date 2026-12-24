@@ -1,0 +1,54 @@
+- { id: stil.frage-erkennen-nominal, text: "Welcher Satz steht im Nominalstil?" }
+- { id: stil.frage-erkennen-verbal, text: "Welcher Satz steht im Verbalstil?" }
+- { id: stil.frage-wahl-nominal, text: "„{ausgang}“ Welcher Satz sagt dasselbe im Nominalstil?" }
+- { id: stil.frage-wahl-verbal, text: "„{ausgang}“ Welcher Satz sagt dasselbe im Verbalstil?" }
+- {
+    id: stil.frage-ordnen-nominal,
+    text: "„{ausgang}“ Baue daraus den Satz im Nominalstil. Tippe die Karten der Reihe nach an.",
+  }
+- {
+    id: stil.frage-ordnen-verbal,
+    text: "„{ausgang}“ Baue daraus den Satz im Verbalstil. Tippe die Karten der Reihe nach an.",
+  }
+- {
+    id: stil.erkennen-nominal,
+    text: "Probe: Trägt ein Verb die Handlung, ist es Verbalstil. Gesucht ist der Satz, in dem Nomen wie „{nomen}“ die Handlung tragen.",
+  }
+- {
+    id: stil.erkennen-verbal,
+    text: "Probe: Tragen Nomen die Handlung, ist es Nominalstil. Gesucht ist der Satz, in dem Verben die Handlung tragen.",
+  }
+- { id: stil.kasus-nominal, text: "Prüfe den Fall beim Nomen „{nomen}“: Wessen? Wer etwas tut, steht dort im Genitiv." }
+- { id: stil.kasus-verbal, text: "„{verb}“ verlangt den Akkusativ (Wen oder was?). Prüfe das Pronomen." }
+- { id: stil.zeit-nominal, text: "Prüfe die Zeit: Der Ausgangssatz sagt „{konj}“. Passt das Wort am Satzanfang dazu?" }
+- { id: stil.zeit-verbal, text: "Prüfe die Zeit: Der Ausgangssatz sagt „{praep}“. Passt das Wort am Satzanfang dazu?" }
+- {
+    id: stil.rolle-nominal,
+    text: "Wer tut was? Im Ausgangssatz geht es um „{verb}“. Prüfe, wer handelt und wen es trifft.",
+  }
+- {
+    id: stil.rolle-verbal,
+    text: "Wer tut was? Das Nomen „{nomenB}“ kommt von „{verb}“. Prüfe, wer handelt und wen es trifft.",
+  }
+- {
+    id: stil.anfang-nominal,
+    text: "Der Satz beginnt mit dem Wort, das die Zeit nennt. Im Nominalstil ist das eine Präposition.",
+  }
+- {
+    id: stil.anfang-verbal,
+    text: "Der Satz beginnt mit dem Wort, das die Zeit nennt. Im Verbalstil ist das eine Konjunktion.",
+  }
+- {
+    id: stil.folge-nominal,
+    text: "Prüfe die Reihenfolge: Das Genitivattribut steht direkt hinter seinem Nomen, der Ort dahinter. Danach kommt „erfolgte“.",
+  }
+- {
+    id: stil.folge-verbal,
+    text: "Prüfe die Reihenfolge: Im Nebensatz steht das gebeugte Verb am Ende, im folgenden Hauptsatz am Anfang.",
+  }
+- { id: stil.fehlt-wahl, text: "Wähle zuerst einen Satz." }
+- { id: stil.fehlt-ordnen, text: "Tippe alle Karten an, bis der Satz vollständig ist." }
+- { id: stil.karten, text: "Karten" }
+- { id: stil.satz, text: "Dein Satz" }
+- { id: stil.zurueck, text: "Zurücksetzen" }
+- { id: stil.entfernen, text: "Karte zurücklegen: {karte}" }

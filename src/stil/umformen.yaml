@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze umformen
+description: Sätze vom Verbalstil in den Nominalstil und zurück umformen, ohne den Sinn zu ändern.
+competencies: [nominalstil-und-verbalstil]
+scope: |
+  Im Verbalstil tragen Verben die Handlung: „Nachdem das Flugzeug gelandet war, prüfte es der Techniker.“ Im
+  Nominalstil tragen Nomen die Handlung: „Nach der Landung des Flugzeugs erfolgte seine Prüfung durch den
+  Techniker.“ Beim Umformen wird aus dem Verb ein Nomen (landen, Landung). Wer etwas tut, steht danach im Genitiv
+  (die Landung des Flugzeugs) oder nach „durch“ (die Prüfung durch den Techniker). Die Konjunktion (nachdem, bevor,
+  während) wird zur Präposition (nach, vor, während). Die Zeit und die Rollen bleiben gleich. Zurück geht es genau
+  umgekehrt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zweimal dasselbe
+    blocks:
+      - type: text
+        text: |
+          Du liest in einem Bericht: „Nach der Ankunft des Zuges erfolgte seine Reinigung.“
+      - type: single-choice
+        id: einstieg-raten
+        text: Wie hätte jemand das beim Erzählen eher gesagt?
+        options:
+          - text: Nachdem der Zug angekommen war, wurde er gereinigt.
+            correct: true
+            info: "Hier tragen Verben die Handlung: „angekommen“ und „gereinigt“."
+          - text: Nach der Ankunft erfolgte am Zug die Reinigung.
+            correct: false
+            info: "Das sind immer noch Nomen (Ankunft, Reinigung), die die Handlung tragen."
+          - text: Der Zug war bei der Ankunft schon sauber.
+            correct: false
+            info: "Das ändert den Sinn: Die Reinigung geschieht erst danach."
+        explanation: "Beim Erzählen tragen meist Verben die Handlung. Der Bericht macht daraus Nomen."
+  - type: section
+    id: regel
+    title: Zwei Stile
+    blocks:
+      - type: definition
+        term: Verbalstil
+        explanation: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
+      - type: definition
+        term: Nominalstil
+        explanation: Ein Stil, in dem Nomen die Handlung tragen, oft mit Genitiv und Präposition. Er ist kurz, aber oft schwerer zu lesen.
+      - type: table
+        caption: Wie wird aus dem Verbalstil der Nominalstil?
+        header: [Verbalstil, Nominalstil]
+        rows:
+          - ["das Flugzeug **landet**", "die **Landung** des Flugzeugs"]
+          - ["**nachdem** es gelandet war", "**nach** der Landung"]
+          - ["der Techniker **prüft** es", "seine **Prüfung** durch den Techniker"]
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              Verbalstil: „Nachdem die Klasse aus Berlin zurückgekehrt war, begrüßte sie der Schulleiter.“
+
+              Nominalstil: „Nach der Rückkehr der Klasse aus Berlin erfolgte ihre Begrüßung durch den Schulleiter.“
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Nach der Rückkehr **die Klasse** …“ ist falsch: Wer etwas tut, steht beim Nomen im **Genitiv** (**der
+              Klasse**). Prüfe mit der Frage „Wessen Rückkehr?“.
+
+              Auch die Zeit darf sich nicht ändern: „**Während** der Rückkehr“ sagt etwas anderes als „**Nach** der
+              Rückkehr“.
+      - type: note
+        title: "Merke: die Umformprobe"
+        blocks:
+          - type: text
+            text: |
+              1. Welches Verb wird zu welchem Nomen (oder umgekehrt)?
+              2. Wer tut es? Genitiv oder „durch“.
+              3. Welche Zeit: davor, danach, gleichzeitig?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: nomen-finden
+        text: "„Die Überwachung der Rakete erfolgt durch die Bodenstation.“ Welches Verb steckt in „Überwachung“?"
+        options:
+          - text: überwachen
+            correct: true
+            info: "Die Bodenstation überwacht die Rakete."
+          - text: erfolgen
+            correct: false
+            info: "„erfolgen“ steht nur da, damit der Satz ein Verb hat. Es sagt nicht, was geschieht."
+          - text: wachen
+            correct: false
+            info: "„Überwachung“ kommt von „über|wachen“. Die Vorsilbe gehört dazu."
+        explanation: "Im Nominalstil steckt die eigentliche Handlung im Nomen. „erfolgen“ ist nur ein Träger."
+      - type: vue-component
+        id: umformen-wahl-nominal
+        component: Stil
+        props: { modus: wahl, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { werte: [0] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+      - type: vue-component
+        id: umformen-wahl-verbal
+        component: Stil
+        props: { modus: wahl, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { werte: [0] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+      - type: text
+        text: "Jetzt ohne Angebote. Baue den Satz selbst aus Karten."
+      - type: vue-component
+        id: umformen-ordnen-verbal
+        component: Stil
+        props: { modus: ordnen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { werte: [1, 6, 3, 5, 4, 0, 2] }, seed: 1 }]
+          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6] }, seed: 1 }]
+      - type: vue-component
+        id: umformen-ordnen-nominal
+        component: Stil
+        props: { modus: ordnen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { werte: [1, 6, 3, 5, 4, 0, 2] }, seed: 1 }]
+          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6] }, seed: 1 }]
+  - type: section
+    id: selbst
+    title: Deine Sätze
+    blocks:
+      - type: open-task
+        id: eigener-satz
+        task: |
+          1. Schreib einen eigenen Satz im Verbalstil mit „nachdem“, „bevor“ oder „während“.
+          2. Forme ihn in den Nominalstil um.
+          3. Schreib dazu, welchen Stil du hier besser findest, und warum.
+        points:
+          - text: In meinem ersten Satz tragen Verben die Handlung.
+            source: /stil/umformen/#regel
+          - text: Im zweiten Satz ist aus dem Verb ein Nomen geworden, und der Genitiv oder „durch“ zeigt, wer handelt.
+            source: /stil/umformen/#regel
+          - text: Zeit und Rollen sind in beiden Sätzen gleich.
+            source: /stil/umformen/#regel
+          - text: Ich habe mit einem Grund gesagt, welcher Stil hier besser passt.
+            kind: form
+        solution: |
+          Zum Beispiel: „Bevor die Gäste eintrafen, deckte Lina den Tisch.“ Nominalstil: „Vor dem Eintreffen der Gäste
+          erfolgte das Decken des Tisches durch Lina.“ Besser ist hier der Verbalstil: Er ist leichter zu lesen und sagt
+          gleich, wer was tut.

@@ -1,0 +1,253 @@
+# Baupläne für Satzpaare im Verbal- und im Nominalstil. Aus jedem Bauplan baut Stil.ts beide Sätze und die falschen
+# Angebote. Alles erfunden; „absurd: true“ etwa einer von sieben. Die Handlung von nomenB (-ung) ist feminin.
+# zeiten: welche Zeitverhältnisse bei diesem Bauplan Sinn ergeben. nomenDat steht nach „nach“ und „vor“,
+# nomenGen nach „während“.
+- id: kuehlschrank
+  absurd: true
+  zeiten: nach
+  genus: m
+  subjekt: der Kühlschrank
+  subjektGen: des Kühlschranks
+  subjektAkk: den Kühlschrank
+  ort: auf dem Dach
+  praet: landete
+  pqp: gelandet war
+  nomen: Landung
+  nomenDat: der Landung
+  nomenGen: der Landung
+  agent: die Möwen
+  agentGen: der Möwen
+  agentAkk: die Möwen
+  verbB: begrüßen
+  praetB: begrüßten
+  praetBSg: begrüßte
+  nomenB: Begrüßung
+- id: zug
+  zeiten: nach
+  genus: m
+  subjekt: der Zug
+  subjektGen: des Zuges
+  subjektAkk: den Zug
+  ort: im Bahnhof
+  praet: ankam
+  pqp: angekommen war
+  nomen: Ankunft
+  nomenDat: der Ankunft
+  nomenGen: der Ankunft
+  agent: die Reinigungskräfte
+  agentGen: der Reinigungskräfte
+  agentAkk: die Reinigungskräfte
+  verbB: reinigen
+  praetB: reinigten
+  praetBSg: reinigte
+  nomenB: Reinigung
+- id: delegation
+  zeiten: nach
+  genus: f
+  subjekt: die Delegation
+  subjektGen: der Delegation
+  subjektAkk: die Delegation
+  ort: im Rathaus
+  praet: eintraf
+  pqp: eingetroffen war
+  nomen: Eintreffen
+  nomenDat: dem Eintreffen
+  nomenGen: des Eintreffens
+  agent: der Bürgermeister
+  agentGen: des Bürgermeisters
+  agentAkk: den Bürgermeister
+  verbB: begrüßen
+  praetB: begrüßte
+  praetBSg: begrüßte
+  nomenB: Begrüßung
+- id: rakete
+  zeiten: nach waehrend
+  genus: f
+  subjekt: die Rakete
+  subjektGen: der Rakete
+  subjektAkk: die Rakete
+  ort: in Richtung Mars
+  praet: startete
+  pqp: gestartet war
+  nomen: Start
+  nomenDat: dem Start
+  nomenGen: des Starts
+  agent: die Techniker
+  agentGen: der Techniker
+  agentAkk: die Techniker
+  verbB: überwachen
+  praetB: überwachten
+  praetBSg: überwachte
+  nomenB: Überwachung
+- id: flugzeug
+  zeiten: nach
+  genus: n
+  subjekt: das Flugzeug
+  subjektGen: des Flugzeugs
+  subjektAkk: das Flugzeug
+  ort: in Hamburg
+  praet: landete
+  pqp: gelandet war
+  nomen: Landung
+  nomenDat: der Landung
+  nomenGen: der Landung
+  agent: der Techniker
+  agentGen: des Technikers
+  agentAkk: den Techniker
+  verbB: prüfen
+  praetB: prüfte
+  praetBSg: prüfte
+  nomenB: Prüfung
+- id: patient
+  zeiten: nach vor
+  genus: m
+  subjekt: der Patient
+  subjektGen: des Patienten
+  subjektAkk: den Patienten
+  ort: im Krankenhaus
+  praet: aufwachte
+  pqp: aufgewacht war
+  nomen: Aufwachen
+  nomenDat: dem Aufwachen
+  nomenGen: des Aufwachens
+  agent: die Ärztin
+  agentGen: der Ärztin
+  agentAkk: die Ärztin
+  verbB: untersuchen
+  praetB: untersuchte
+  praetBSg: untersuchte
+  nomenB: Untersuchung
+- id: gruppe
+  zeiten: nach
+  genus: f
+  subjekt: die Wandergruppe
+  subjektGen: der Wandergruppe
+  subjektAkk: die Wandergruppe
+  ort: in der Jugendherberge
+  praet: ankam
+  pqp: angekommen war
+  nomen: Ankunft
+  nomenDat: der Ankunft
+  nomenGen: der Ankunft
+  agent: die Herbergsleute
+  agentGen: der Herbergsleute
+  agentAkk: die Herbergsleute
+  verbB: begrüßen
+  praetB: begrüßten
+  praetBSg: begrüßte
+  nomenB: Begrüßung
+- id: zeuge
+  zeiten: nach
+  genus: m
+  subjekt: der Zeuge
+  subjektGen: des Zeugen
+  subjektAkk: den Zeugen
+  ort: vor Gericht
+  praet: erschien
+  pqp: erschienen war
+  nomen: Erscheinen
+  nomenDat: dem Erscheinen
+  nomenGen: des Erscheinens
+  agent: die Richterin
+  agentGen: der Richterin
+  agentAkk: die Richterin
+  verbB: befragen
+  praetB: befragte
+  praetBSg: befragte
+  nomenB: Befragung
+- id: klasse
+  zeiten: nach
+  genus: f
+  subjekt: die Klasse
+  subjektGen: der Klasse
+  subjektAkk: die Klasse
+  ort: aus Berlin
+  praet: zurückkehrte
+  pqp: zurückgekehrt war
+  nomen: Rückkehr
+  nomenDat: der Rückkehr
+  nomenGen: der Rückkehr
+  agent: der Schulleiter
+  agentGen: des Schulleiters
+  agentAkk: den Schulleiter
+  verbB: begrüßen
+  praetB: begrüßte
+  praetBSg: begrüßte
+  nomenB: Begrüßung
+- id: expedition
+  zeiten: nach vor
+  genus: f
+  subjekt: die Expedition
+  subjektGen: der Expedition
+  subjektAkk: die Expedition
+  ort: in die Antarktis
+  praet: aufbrach
+  pqp: aufgebrochen war
+  nomen: Aufbruch
+  nomenDat: dem Aufbruch
+  nomenGen: des Aufbruchs
+  agent: die Reporter
+  agentGen: der Reporter
+  agentAkk: die Reporter
+  verbB: beobachten
+  praetB: beobachteten
+  praetBSg: beobachtete
+  nomenB: Beobachtung
+- id: roboter
+  zeiten: nach waehrend
+  genus: m
+  subjekt: der Roboter
+  subjektGen: des Roboters
+  subjektAkk: den Roboter
+  ort: im Labor
+  praet: erwachte
+  pqp: erwacht war
+  nomen: Erwachen
+  nomenDat: dem Erwachen
+  nomenGen: des Erwachens
+  agent: die Forscher
+  agentGen: der Forscher
+  agentAkk: die Forscher
+  verbB: beobachten
+  praetB: beobachteten
+  praetBSg: beobachtete
+  nomenB: Beobachtung
+- id: toaster
+  absurd: true
+  zeiten: nach
+  genus: m
+  subjekt: der Toaster
+  subjektGen: des Toasters
+  subjektAkk: den Toaster
+  ort: in die Mondstation
+  praet: umzog
+  pqp: umgezogen war
+  nomen: Umzug
+  nomenDat: dem Umzug
+  nomenGen: des Umzugs
+  agent: die Nachbarn
+  agentGen: der Nachbarn
+  agentAkk: die Nachbarn
+  verbB: besichtigen
+  praetB: besichtigten
+  praetBSg: besichtigte
+  nomenB: Besichtigung
+- id: schiff
+  zeiten: nach
+  genus: n
+  subjekt: das Schiff
+  subjektGen: des Schiffes
+  subjektAkk: das Schiff
+  ort: im Hafen
+  praet: eintraf
+  pqp: eingetroffen war
+  nomen: Eintreffen
+  nomenDat: dem Eintreffen
+  nomenGen: des Eintreffens
+  agent: der Hafenmeister
+  agentGen: des Hafenmeisters
+  agentAkk: den Hafenmeister
+  verbB: kontrollieren
+  praetB: kontrollierte
+  praetBSg: kontrollierte
+  nomenB: Kontrolle

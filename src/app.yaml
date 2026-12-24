@@ -1,10 +1,25 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/sprache
+title: Sprache und Wirkung
+intro: |
+  Sprache verändert sich, klingt je nach Region und Fach verschieden und wirkt: sachlich, verletzend oder
+  beeinflussend. Hier lernst du, das zu erkennen und selbst zu steuern. Du ordnest ein, formst Sätze um, begründest
+  Wirkungen und schreibst verletzende oder manipulierende Äußerungen sachlich.
 languages: [de]
-chapters: [thema]
+chapters: [stil]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+scope:
+  text: |
+    Die App übt sechs Themen zur Wirkung von Sprache: Gründe für Sprachwandel, Merkmale eines Dialekts, Nominal- und
+    Verbalstil mit Fachsprache, Sach- und Beziehungsebene, sprachliche Mittel der Beeinflussung und diskriminierende
+    Sprache. Die Beispiele sind erfunden und dienen nur zum Üben.
+  out:
+    - Rhetorische Figuren als eigener Stoff
+    - Werbung als Textsorte und Falschmeldungen
+    - Sachlich schreiben als Schreibform
+tutor:
+  rules: |
+    Hilf dem Kind, die Probe selbst zu machen, statt die Antwort zu nennen. Nimm keine abwertenden Wörter in den Mund.
