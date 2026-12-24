@@ -36,7 +36,10 @@ describe("Wortnetz Steckbrief ursache", () => {
       for (const o of task.felder?.[0]?.optionen ?? []) {
         const gilt = o.id === u?.art || !!u?.auch?.includes(o.id as never);
         expect(check(task, [o.id])).toBe(gilt);
-        if (!gilt) expect(reason(task, [o.id], p) ?? "").not.toMatch(/\{|^netz\./);
+        if (!gilt) {
+          expect(reason(task, [o.id], p) ?? "").not.toMatch(/\{|^netz\./);
+          expect(reason(task, [o.id], p)).not.toContain(u?.merkmal);
+        }
       }
       expect(check(task, solution(task))).toBe(true);
       expect(check(task, wrong(task))).toBe(false);

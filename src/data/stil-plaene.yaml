@@ -18,6 +18,7 @@
   agent: die Möwen
   agentGen: der Möwen
   agentAkk: die Möwen
+  agentDat: den Möwen
   verbB: begrüßen
   praetB: begrüßten
   praetBSg: begrüßte
@@ -37,6 +38,7 @@
   agent: die Reinigungskräfte
   agentGen: der Reinigungskräfte
   agentAkk: die Reinigungskräfte
+  agentDat: den Reinigungskräften
   verbB: reinigen
   praetB: reinigten
   praetBSg: reinigte
@@ -56,6 +58,7 @@
   agent: der Bürgermeister
   agentGen: des Bürgermeisters
   agentAkk: den Bürgermeister
+  agentDat: dem Bürgermeister
   verbB: begrüßen
   praetB: begrüßte
   praetBSg: begrüßte
@@ -76,6 +79,7 @@
   agent: der Funker
   agentGen: des Funkers
   agentAkk: den Funker
+  agentDat: dem Funker
   verbB: überwachen
   praetB: überwachte
   praetBSg: überwachte
@@ -95,6 +99,7 @@
   agent: der Techniker
   agentGen: des Technikers
   agentAkk: den Techniker
+  agentDat: dem Techniker
   verbB: prüfen
   praetB: prüfte
   praetBSg: prüfte
@@ -114,6 +119,7 @@
   agent: die Ärztin
   agentGen: der Ärztin
   agentAkk: die Ärztin
+  agentDat: der Ärztin
   verbB: untersuchen
   praetB: untersuchte
   praetBSg: untersuchte
@@ -133,6 +139,7 @@
   agent: der Herbergsvater
   agentGen: des Herbergsvaters
   agentAkk: den Herbergsvater
+  agentDat: dem Herbergsvater
   verbB: begrüßen
   praetB: begrüßte
   praetBSg: begrüßte
@@ -152,6 +159,7 @@
   agent: die Richterin
   agentGen: der Richterin
   agentAkk: die Richterin
+  agentDat: der Richterin
   verbB: befragen
   praetB: befragte
   praetBSg: befragte
@@ -172,6 +180,7 @@
   agent: der Schulleiter
   agentGen: des Schulleiters
   agentAkk: den Schulleiter
+  agentDat: dem Schulleiter
   verbB: begrüßen
   praetB: begrüßte
   praetBSg: begrüßte
@@ -192,6 +201,7 @@
   agent: der Reporter
   agentGen: des Reporters
   agentAkk: den Reporter
+  agentDat: dem Reporter
   verbB: beobachten
   praetB: beobachtete
   praetBSg: beobachtete
@@ -211,6 +221,7 @@
   agent: die Forscher
   agentGen: der Forscher
   agentAkk: die Forscher
+  agentDat: den Forschern
   verbB: beobachten
   praetB: beobachteten
   praetBSg: beobachtete
@@ -232,6 +243,7 @@
   agent: die Nachbarn
   agentGen: der Nachbarn
   agentAkk: die Nachbarn
+  agentDat: den Nachbarn
   verbB: besichtigen
   praetB: besichtigten
   praetBSg: besichtigte
@@ -251,6 +263,7 @@
   agent: der Hafenmeister
   agentGen: des Hafenmeisters
   agentAkk: den Hafenmeister
+  agentDat: dem Hafenmeister
   verbB: kontrollieren
   praetB: kontrollierte
   praetBSg: kontrollierte
@@ -271,6 +284,7 @@
   agent: der Fahrer
   agentGen: des Fahrers
   agentAkk: den Fahrer
+  agentDat: dem Fahrer
   verbB: kontrollieren
   praetB: kontrollierte
   praetBSg: kontrollierte
@@ -290,6 +304,7 @@
   agent: der Lehrer
   agentGen: des Lehrers
   agentAkk: den Lehrer
+  agentDat: dem Lehrer
   verbB: beobachten
   praetB: beobachtete
   praetBSg: beobachtete
@@ -309,6 +324,7 @@
   agent: der Reporter
   agentGen: des Reporters
   agentAkk: den Reporter
+  agentDat: dem Reporter
   verbB: beobachten
   praetB: beobachtete
   praetBSg: beobachtete
@@ -328,6 +344,7 @@
   agent: der Tierarzt
   agentGen: des Tierarztes
   agentAkk: den Tierarzt
+  agentDat: dem Tierarzt
   verbB: untersuchen
   praetB: untersuchte
   praetBSg: untersuchte

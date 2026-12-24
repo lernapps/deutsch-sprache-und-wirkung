@@ -34,6 +34,7 @@ export interface Plan {
   agent: string;
   agentGen: string;
   agentAkk: string;
+  agentDat: string;
   verbB: string;
   praetB: string;
   praetBSg: string;
@@ -84,7 +85,6 @@ const KONJ: Record<Zeit, string> = { nach: "Nachdem", vor: "Bevor", waehrend: "W
 const PRAEP: Record<Zeit, string> = { nach: "Nach", vor: "Vor", waehrend: "Während" };
 const PRON_AKK = { m: "ihn", f: "sie", n: "es" } as const;
 const PRON_DAT = { m: "ihm", f: "ihr", n: "ihm" } as const;
-const PRON_NOM = { m: "er", f: "sie", n: "es" } as const;
 const POSS = { m: "seine", f: "ihre", n: "seine" } as const;
 const ZEITEN: Zeit[] = ["nach", "vor", "waehrend"];
 
@@ -118,61 +118,47 @@ export function nominal(p: Plan, z: Zeit): string {
 
 export const satz = (p: Plan, z: Zeit, s: Stilname) => (s === "verbal" ? verbal(p, z) : nominal(p, z));
 
-export type Achse = "kasus" | "zeit" | "rolle" | "grund";
+export type Achse = "kasus" | "zeit" | "grund" | "fehlt";
 
 /**
- * Ein Zielsatz mit den genannten Fehlern: falscher Fall, verschobene Zeit (`andere`), vertauschte Rollen oder ein
- * Grund statt der Zeit („wegen“, „weil“): grammatisch richtig, aber ein anderer Sinn.
+ * Ein Zielsatz mit den genannten Fehlern: falscher Fall der handelnden Person (Dativ), verschobene Zeit (`andere`),
+ * ein Grund statt der Zeit („wegen“, „weil“) oder eine fehlende Angabe: „jemand“ statt der handelnden Person.
  */
 export function mitFehlern(p: Plan, z: Zeit, ziel: Stilname, fehler: Achse[], andere: Zeit): string {
   const zeit = fehler.includes("zeit") ? andere : z;
   const kasus = fehler.includes("kasus");
-  const rolle = fehler.includes("rolle");
   const grund = fehler.includes("grund");
-  const g = genus(p);
+  const fehlt = fehler.includes("fehlt");
   if (ziel === "nominal") {
-    const vorn = [
+    const wer = fehlt ? "jemanden" : kasus ? p.agentDat : p.agentAkk;
+    const teile = [
       grund ? "Wegen" : PRAEP[zeit],
       grund ? p.nomenGen : nomenForm(p, zeit),
-      kasus ? p.subjektAkk : p.subjektGen,
+      p.subjektGen,
       p.ort,
+      "erfolgte",
+      POSS[genus(p)],
+      p.nomenB,
+      "durch",
+      wer,
     ];
-    const hinten = rolle
-      ? ["erfolgte die", p.nomenB, p.agentGen, "durch", p.subjektAkk]
-      : ["erfolgte", POSS[g], p.nomenB, "durch", p.agentAkk];
-    return `${teil([...vorn, ...hinten])}.`;
+    return `${teil(teile)}.`;
   }
   const t = verbalTeile(p, zeit);
-  const hinten = rolle ? [p.praetBSg, PRON_NOM[g], p.agentAkk] : [t.verb, kasus ? PRON_DAT[g] : t.pron, t.agent];
-  return `${teil([grund ? "Weil" : t.konj, t.subjekt, t.ort, t.ende, ...hinten])}.`;
+  const wer = fehlt ? "jemand" : kasus ? p.agentDat : t.agent;
+  return `${teil([grund ? "Weil" : t.konj, t.subjekt, t.ort, t.ende, t.verb, t.pron, wer])}.`;
 }
 
-/**
- * Die Fehlerpaare je Ziel. Immer zwei Achsen, alle vier Kombinationen: So lässt sich die richtige Antwort nicht durch
- * Vergleichen der Angebote (Mehrheit) finden. Im Verbalstil vertragen sich Kasus- und Rollenfehler nicht.
- */
-export const ACHSEN: Record<Stilname, [Achse, Achse][]> = {
-  nominal: [
-    ["kasus", "zeit"],
-    ["zeit", "rolle"],
-    ["kasus", "rolle"],
-    ["kasus", "grund"],
-    ["grund", "rolle"],
-  ],
-  verbal: [
-    ["kasus", "zeit"],
-    ["zeit", "rolle"],
-    ["kasus", "grund"],
-    ["grund", "rolle"],
-  ],
-};
+/** Die Arten, den Sinn zu verschieben. */
+export const SINN = ["zeit", "grund"] as const;
 
-/** Vier Angebote: richtig, je ein Fehler, beide Fehler. */
-export function angeboteFuer(p: Plan, z: Zeit, ziel: Stilname, [a, b]: [Achse, Achse], andere: Zeit) {
-  return [[], [a], [b], [a, b]].map((f) => ({
-    fehler: f as Achse[],
-    satz: mitFehlern(p, z, ziel, f as Achse[], andere),
-  }));
+/**
+ * Vier Angebote: richtig und drei mit je genau einem typischen Fehler (falscher Fall, verschobener Sinn, fehlende
+ * Angabe), alle etwa gleich lang.
+ */
+export function angeboteFuer(p: Plan, z: Zeit, ziel: Stilname, sinn: (typeof SINN)[number], andere: Zeit) {
+  const fehler: Achse[][] = [[], ["kasus"], [sinn], ["fehlt"]];
+  return fehler.map((f) => ({ fehler: f, satz: mitFehlern(p, z, ziel, f, andere) }));
 }
 
 /** Die Karten eines Zielsatzes in der Standardfolge und alle zulässigen Folgen. Ohne Komma, Anfang klein. */
@@ -283,7 +269,7 @@ export function generate(seed: number, props: StilProps): Task {
     };
   }
   const andere = z.wahl(ZEITEN.filter((x) => x !== zeit));
-  const angebote = z.mische(angeboteFuer(plan, zeit, ziel, z.wahl(ACHSEN[ziel]), andere));
+  const angebote = z.mische(angeboteFuer(plan, zeit, ziel, z.wahl(SINN), andere));
   return {
     ...basis,
     ausgang,

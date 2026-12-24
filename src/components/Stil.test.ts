@@ -5,7 +5,6 @@ import planRoh from "../data/stil-plaene.yaml?raw";
 import texteRoh from "../data/meldungen.yaml?raw";
 import {
   check,
-  ACHSEN,
   alsSatz,
   angeboteFuer,
   fallen,
@@ -14,6 +13,7 @@ import {
   nominal,
   reason,
   satz,
+  SINN,
   solution,
   verbal,
   wrong,
@@ -49,15 +49,19 @@ describe("Stil", () => {
     for (const p of plaene.filter((x) => x.genus !== "m")) expect(p.agentAkk.startsWith("den "), p.id).toBe(true);
   });
 
-  it("jedes falsche Angebot ist anders als das richtige, auch als jede zulässige Variante", () => {
+  it("jedes falsche Angebot hat genau einen Fehler, ist etwa gleich lang und keine zulässige Variante", () => {
     for (const [p, z, s] of faelle) {
-      const zulaessig = kartenFuer(p, z, s).folgen.map((f) => `${f.join(" ")}.`);
+      const zulaessig = kartenFuer(p, z, s).folgen.map((f) => alsSatz(f, p, z, s));
       for (const andere of alleZeiten.filter((x) => x !== z)) {
-        for (const paar of ACHSEN[s]) {
-          const angebote = angeboteFuer(p, z, s, paar, andere);
+        for (const sinn of SINN) {
+          const angebote = angeboteFuer(p, z, s, sinn, andere);
           expect(angebote[0]?.satz).toBe(satz(p, z, s));
           expect(new Set(angebote.map((a) => a.satz)).size).toBe(4);
-          for (const a of angebote.slice(1)) expect(zulaessig).not.toContain(a.satz);
+          for (const a of angebote.slice(1)) {
+            expect(a.fehler).toHaveLength(1);
+            expect(zulaessig).not.toContain(a.satz);
+            expect(Math.abs(a.satz.length - satz(p, z, s).length)).toBeLessThanOrEqual(14);
+          }
         }
       }
     }

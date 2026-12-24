@@ -83,9 +83,11 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` unter `
 - Regeln des Epics (Nachtrag 5): richtige Option nicht immer an derselben Stelle; gleich viele Optionen; Generator
   nimmt jede richtige Variante an; nichts vormarkiert.
 - Beispiele, die eine Regel erklären, sind alltäglich; Absurdes nur in generierten Übungen (etwa 1 von 7).
-- Umformen: Angebote mit zwei Fehlerachsen (2×2), damit keine Mehrheit die Lösung verrät. Die Kartenaufgabe hat
+- Umformen: jedes falsche Angebot trägt genau einen typischen Fehler (Fall, Sinn, fehlende Angabe) und ist etwa gleich
+  lang wie das richtige. Die Kartenaufgabe hat
   zwei Zusatzkarten mit falscher Form, sonst ist sie bloßes Sortieren.
-- Generierte Sätze eindeutig halten: handelnde Person männlich Singular, damit „ihn/ihr/sie“ nur eine Lesart hat.
+- Generierte Sätze eindeutig halten: Ist das Subjekt nicht männlich, ist die handelnde Person männlich Singular, damit
+  „sie“ und „es“ nur eine Lesart haben.
 - Keine Schimpfwörter oder abwertenden Bezeichnungen, auch nicht als Beispiel; erfundene Gruppen.
 - Kein Wort darf allein die Lösung verraten (früher: „erfolgte“ nur im richtigen Satz). Richtige Option nicht als
   einzige lang; „Schwer“ heißt neuer Fall, nicht Wortlaut der Regel.
