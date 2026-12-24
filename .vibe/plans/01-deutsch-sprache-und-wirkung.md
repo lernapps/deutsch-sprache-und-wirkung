@@ -216,7 +216,7 @@ page, which a link. -->
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
@@ -238,16 +238,17 @@ page, which a link. -->
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit bis zur Vorschau; Checkpoints Recherche, Plan und Musterseite bestätigt (durch den Orchestrator), Veröffentlichen offen.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht eines Menschen nach der Bestätigung. Eine Antwort des Orchestrators zur Musterseite.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Hürden der Lernenden (außer den im Auftrag genannten) und Suchwörter der App.
+- Reihen statt Einordnen bei fünf Reglern, weil Einordnen mit ±1 ohne Nachdenken lösbar war.
+- Selbsteinschätzung mit 25 Aufgaben (Skill nennt etwa 15 bis 20), damit jede Seite mindestens zwei hat.
+- Zweite Person für die Beispiele in Kapitel 6: noch offen, im PR vermerkt.
