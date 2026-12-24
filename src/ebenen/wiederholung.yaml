@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/kommunikationsmodell
+scope: |
+  Im Kommunikationsmodell schickt ein Sender eine Nachricht an einen Empfänger. Ein Missverständnis entsteht, wenn der
+  Empfänger etwas anderes versteht, als der Sender meint.
+blocks:
+  - type: text
+    text: |
+      **Kommunikationsmodell:** Ich kann mit einem einfachen Kommunikationsmodell (Sender, Nachricht, Empfänger) erklären,
+      wie Missverständnisse entstehen.
+
+      Der **Sender** sagt etwas, die **Nachricht** kommt beim **Empfänger** an. Versteht er etwas anderes, als gemeint war,
+      entsteht ein **Missverständnis**.

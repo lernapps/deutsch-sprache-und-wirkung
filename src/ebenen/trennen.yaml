@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwei Ebenen in einem Satz
+description: In einer Äußerung Sachebene und Beziehungsebene unterscheiden und Signale benennen.
+competencies: [sach-und-beziehungsebene]
+scope: |
+  Jede Äußerung hat eine Sachebene (was gesagt wird) und eine Beziehungsebene (was sie über das Verhältnis zeigt: Ärger,
+  Sorge, Nähe, Abstand). Die Beziehungsebene erkennt man an Wörtern wie „schon wieder“, an Ton, Anrede und
+  Körpersprache. Dieselben Wörter können je nach Signal etwas anderes zeigen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Licht
+    blocks:
+      - type: single-choice
+        id: einstieg-licht
+        text: "Dein Vater sagt genervt: „Du hast schon wieder das Licht angelassen.“ Was kommt bei dir an?"
+        options:
+          - text: Dass das Licht an ist und dass er sich ärgert.
+            correct: true
+            info: "Ein Satz sagt etwas über die Sache und etwas über euch."
+          - text: Nur, dass das Licht an ist.
+            correct: false
+            info: "Der Ärger steckt in „schon wieder“ und im Ton."
+          - text: Nur, dass er sich ärgert, die Sache ist egal.
+            correct: false
+            info: "Die Sache (das Licht) wird auch gesagt."
+        explanation: "Beides steckt in einem Satz."
+  - type: section
+    id: regel
+    title: Sache und Beziehung
+    blocks:
+      - type: definition
+        term: Sachebene
+        explanation: Das, was über die Sache gesagt wird.
+      - type: definition
+        term: Beziehungsebene
+        explanation: Das, was die Äußerung darüber zeigt, wie jemand zum anderen steht.
+      - type: note
+        title: "Merke: Signale der Beziehungsebene"
+        blocks:
+          - type: text
+            text: |
+              - **Wörter** wie „schon wieder“, „etwa“, „immer“, „typisch“
+              - **Ton** und Lautstärke
+              - **Anrede** (plötzlich „Herr …“)
+              - **Körpersprache** (Augen verdrehen, Arme verschränken, Hand auflegen)
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Die Beziehungsebene ist immer Ärger.“ Nein. Sie kann auch Sorge oder ein freundliches Necken zeigen. Schau
+              auf die Signale.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ebenen-trennen
+        component: ZweiEbenen
+        props:
+          faelle: { data: ebenen-faelle }
+          texte: { data: meldungen }
+        examples:
+          accepted: [{ answer: { werte: [1, 0] }, seed: 1 }]
+          rejected: [{ answer: { werte: [2, 1] }, seed: 1 }]
+      - type: multiple-choice
+        id: signale-finden
+        text: "Schwerer: Welche Signale der Beziehungsebene stecken hier? Anna guckt weg und sagt leise: „Ach so. Du hast also ohne mich angefangen.“"
+        options:
+          - text: Das Wort „also“
+            correct: true
+            info: "„also“ zeigt: Sie hat etwas daraus geschlossen, was sie trifft."
+          - text: Die leise Stimme und das Wegsehen
+            correct: true
+            info: "Körpersprache und Ton zeigen Enttäuschung."
+          - text: Das Wort „angefangen“
+            correct: false
+            info: "Das ist die Sache: Man hat etwas begonnen."
+          - text: Die Uhrzeit
+            correct: false
+            info: "Eine Uhrzeit wird nicht genannt."
+        explanation: "Sache: Ihr habt begonnen. Beziehung: Anna fühlt sich ausgeschlossen."
+      - type: matching
+        id: signal-wirkung
+        text: "Dieselbe Sache, anderes Signal: Was kommt an? „Du hast das Fenster offen gelassen.“"
+        pairs:
+          - { left: "besorgte Stimme, du bist erkältet", right: "Ich mache mir Sorgen, dass dir kalt wird." }
+          - { left: "Augen verdrehen, „schon wieder“", right: "Ich ärgere mich über dich." }
+          - { left: "Lachen und Zwinkern", right: "Ich necke dich ein bisschen." }
+        explanation: "Die Wörter bleiben gleich, die Signale ändern die Beziehungsebene."

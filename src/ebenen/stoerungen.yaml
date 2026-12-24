@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wenn es knirscht
+description: Störungen mit den zwei Ebenen erklären und eine Äußerung so umschreiben, dass sie die Beziehung schont.
+competencies: [sach-und-beziehungsebene]
+scope: |
+  Eine Störung entsteht, wenn der Empfänger vor allem die Beziehungsebene hört, obwohl die Sache gemeint war, oder
+  umgekehrt. Dann streitet man über Ärger statt über die Sache. Helfen: die Sache nennen, ohne Vorwurf („schon wieder“,
+  „immer“, „typisch“), eine Ich-Botschaft und eine Bitte.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Streit um nichts
+    blocks:
+      - type: single-choice
+        id: einstieg-streit
+        text: "Sie: „Der Müll steht noch da.“ Er: „Ja, ich bin ja nicht dein Diener!“ Warum streiten sie?"
+        options:
+          - text: Er hört einen Vorwurf auf der Beziehungsebene, obwohl sie vielleicht nur die Sache meinte.
+            correct: true
+            info: "Er antwortet auf das, was er über das Verhältnis herausgehört hat."
+          - text: Er hat die Sache nicht verstanden.
+            correct: false
+            info: "Er weiß, dass es um den Müll geht."
+          - text: Der Müll ist zu schwer.
+            correct: false
+            info: "Davon ist nicht die Rede."
+        explanation: "Störungen entstehen, wenn die Ebenen verwechselt werden."
+  - type: section
+    id: regel
+    title: Sache sagen, ohne zu verletzen
+    blocks:
+      - type: text
+        text: |
+          So wird ein Vorwurf zur Bitte:
+
+          1. Nenne die **Sache** ohne „immer“, „schon wieder“, „typisch“.
+          2. Sag, wie es **dir** geht („Ich …“).
+          3. Äußere eine **Bitte**.
+
+          Statt „Du hast schon wieder das Licht angelassen!“: „Das Licht in der Küche ist noch an. Ich möchte Strom sparen.
+          Machst du es aus?“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ebenen-regler
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: sache-beziehung
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-ebenen }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
+          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
+      - type: single-choice
+        id: beste-umformung
+        text: "Welche Fassung behält die Sache und schont die Beziehung? Ausgangssatz: „Du kommst ja immer zu spät!“"
+        options:
+          - text: "„Wir wollten um vier beginnen. Ich warte ungern. Kommst du nächstes Mal pünktlich?“"
+            correct: true
+            info: "Sache, Ich-Botschaft und Bitte, ohne „immer“."
+          - text: "„Schön, dass du auch mal da bist.“"
+            correct: false
+            info: "Ironie verletzt: „auch mal“ ist ein Vorwurf."
+          - text: "„Vielleicht kommst du irgendwann.“"
+            correct: false
+            info: "Die Sache (wann beginnen wir?) geht verloren."
+        explanation: "Gute Umformungen verschweigen die Sache nicht."
+  - type: section
+    id: selbst
+    title: Dein Satz
+    blocks:
+      - type: open-task
+        id: umschreiben
+        task: |
+          Schreib diese Äußerungen so, dass die Sache bleibt und die Beziehung nicht verletzt wird:
+          1. „Hast du etwa schon wieder dein Heft vergessen?“
+          2. „Immer lässt du deine Jacke liegen!“
+          Erkläre bei einer, was vorher auf der Beziehungsebene ankam.
+        points:
+          - text: Beide neuen Sätze nennen die Sache.
+            source: /ebenen/stoerungen/#regel
+          - text: Ich habe „schon wieder“, „immer“ und „etwa“ weggelassen oder ersetzt.
+            source: /ebenen/stoerungen/#regel
+          - text: Mindestens ein Satz hat eine Bitte oder eine Ich-Botschaft.
+            source: /ebenen/stoerungen/#regel
+          - text: Ich habe erklärt, was vorher auf der Beziehungsebene ankam.
+            source: /ebenen/trennen/#regel
+        solution: |
+          1. „Du brauchst heute dein Heft. Hast du es dabei? Ich kann dir sonst ein Blatt geben.“ 2. „Deine Jacke liegt noch
+          hier. Ich möchte Platz haben. Hängst du sie auf?“ Vorher kam bei 1 an: „Ich traue dir nichts zu“ („etwa schon
+          wieder“).

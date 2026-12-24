@@ -128,3 +128,12 @@
 - { id: netz.steckbrief.falsch.wertung.abwertend, text: "Prüfe: Macht das Wort die Sache schlecht? {merkmal}" }
 - { id: netz.steckbrief.fehlt, text: "Wähle zuerst eine Antwort." }
 - { id: netz.steckbrief.fehlt.eins, text: "Wähle zuerst eine Antwort." }
+# ZweiEbenen
+- { id: ebenen.sachebene, text: "Sachebene" }
+- { id: ebenen.beziehungsebene, text: "Beziehungsebene" }
+- {
+    id: ebenen.sach,
+    text: "Sachebene: Nimm nur, was im Satz über die Sache gesagt wird, ohne zu bewerten oder dazuzudichten.",
+  }
+- { id: ebenen.beziehung, text: "Beziehungsebene: Frage, was die Person über euch beide zeigt. Achte auf {signal}." }
+- { id: ebenen.fehlt, text: "Wähle zu beiden Ebenen eine Deutung." }

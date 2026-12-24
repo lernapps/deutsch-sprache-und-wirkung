@@ -187,7 +187,7 @@ page, which a link. -->
 - [x] Kapitel stil: Wiederholung, erkennen, fachsprache (Regler aus E25, zwei Instanzen)
 - [x] Kapitel wandel: Wiederholung, ursachen (Wortnetz mit Feld ursache), formen
 - [x] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
-- [ ] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen
+- [x] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen
 - [ ] Kapitel beeinflussen: Wiederholung, woerter (Feld wertung), saetze (Regler mit Bauplan, zuletzt)
 - [ ] Kapitel abwertung: muster, vermeiden
 - [ ] Vorschau, Prüfer Kind und Fach, Korrekturen, dann Fable-Prüfer und Nachprüfung

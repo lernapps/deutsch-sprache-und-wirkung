@@ -14,3 +14,8 @@
   rechts: "Standardsprache"
   linksSatz: "Mit Wörtern, Lauten und Grammatik einer Region."
   rechtsSatz: "Überall verständlich."
+- id: "sache-beziehung"
+  links: "Sachebene"
+  rechts: "Beziehungsebene"
+  linksSatz: "Es geht fast nur um die Sache."
+  rechtsSatz: "Es geht vor allem um euch beide."
