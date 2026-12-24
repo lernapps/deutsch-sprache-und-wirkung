@@ -69,6 +69,25 @@
       "competencies": [
         "fachsprache"
       ]
+    },
+    {
+      "path": "ebenen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kommunikationsmodell"
+    },
+    {
+      "path": "ebenen/trennen/",
+      "title": "Zwei Ebenen in einem Satz",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "ebenen/stoerungen/",
+      "title": "Wenn es knirscht",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
     }
   ]
 }
