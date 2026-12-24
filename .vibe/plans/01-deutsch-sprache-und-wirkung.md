@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -127,10 +127,11 @@ Lernende erkennen, wie Sprache sich wandelt, wie sie sich nach Region und Fach u
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zum Plan E26, auch zur Kopie des Reglers von E25 (cd0ee6d). Kapitel 6 ohne echte Schimpfwörter, nur ausgedachte Muster an erfundenen Gruppen. Stil umformen: jede zulässige Verbalfassung gilt, ein Test prüft alle Baupläne.
 
 ### Content method
 
