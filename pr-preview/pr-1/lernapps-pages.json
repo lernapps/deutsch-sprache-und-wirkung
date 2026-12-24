@@ -4,6 +4,28 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "wandel/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/bedeutungswandel",
+        "deutsch/erbwort-lehnwort-fremdwort"
+      ]
+    },
+    {
+      "path": "wandel/ursachen/",
+      "title": "Warum ändert sich Sprache?",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "wandel/formen/",
+      "title": "Auch Grammatik wandelt sich",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
       "path": "stil/wiederholung/",
       "title": "Das brauchst du hier",
       "recap": "deutsch/nominalisierung-grossschreiben"

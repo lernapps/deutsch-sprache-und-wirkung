@@ -67,6 +67,8 @@ Merkmale einer Fachsprache in Wortschatz und Satzbau erkennen und beschreiben.
 - **unpersönlich**: „Man misst …“, „Es kommt zu …“
 - **Nominalstil**: „Nach Erwärmung der Probe …“
 
+- Aufgabe `merkmale-bericht` (unten)
+
 **Beispiel: Beispiel**
 
 „Nach der **Entnahme** der **Blutprobe** wird die **Einstichstelle** mit einem **Tupfer** abgedrückt.“
@@ -86,8 +88,6 @@ im Satzbau.
    Erklärung.
 
 ### Übung
-
-- Aufgabe `merkmale-bericht` (unten)
 
 - Aufgabe `merkmale-labor` (unten)
 
@@ -242,8 +242,7 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
   - Nr. 54: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „Alltagssprache“, Stufe 5 ist „Fachsprache“. 1. „Mein Rechner spinnt schon wieder total.“ 2. „Heute regnet es stark.“ 3. „Ich habe Schnupfen und Halsschmerzen.“ 4. „Durch die Kontraktion der Herzmuskulatur wird das Blut in den Kreislauf befördert.“ → Lösung: 1. „Mein Rechner spinnt schon wieder total.“: Stufe 1 von 5, ganz bei „Alltagssprache“ 2. „Heute regnet es stark.“: Stufe 3 von 5, in der Mitte 3. „Ich habe Schnupfen und Halsschmerzen.“: Stufe 3 von 5, in der Mitte 4. „Durch die Kontraktion der Herzmuskulatur wird das Blut in den Kreislauf befördert.“: Stufe 5 von 5, ganz bei „Fachsprache“
   - Nr. 55: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „Alltagssprache“, Stufe 5 ist „Fachsprache“. 1. „Heute schüttet es wie aus Eimern.“ 2. „Mein Goldfisch will sein Frühstück nicht fressen.“ 3. „Es kommt wiederholt zu einem Systemabsturz aufgrund eines Speicherüberlaufs.“ 4. „Ich habe Schnupfen und Halsschmerzen.“ → Lösung: 1. „Heute schüttet es wie aus Eimern.“: Stufe 1 von 5, ganz bei „Alltagssprache“ 2. „Mein Goldfisch will sein Frühstück nicht fressen.“: Stufe 3 von 5, in der Mitte 3. „Es kommt wiederholt zu einem Systemabsturz aufgrund eines Speicherüberlaufs.“: Stufe 5 von 5, ganz bei „Fachsprache“ 4. „Ich habe Schnupfen und Halsschmerzen.“: Stufe 3 von 5, in der Mitte
   - Nr. 56: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „Alltagssprache“, Stufe 5 ist „Fachsprache“. 1. „Es kommt wiederholt zu einem Systemabsturz aufgrund eines Speicherüberlaufs.“ 2. „Das Herz pumpt das Blut durch den Körper.“ 3. „Ich hab voll den Schnupfen, und mein Hals tut tierisch weh.“ 4. „Heute regnet es stark.“ → Lösung: 1. „Es kommt wiederholt zu einem Systemabsturz aufgrund eines Speicherüberlaufs.“: Stufe 5 von 5, ganz bei „Fachsprache“ 2. „Das Herz pumpt das Blut durch den Körper.“: Stufe 3 von 5, in der Mitte 3. „Ich hab voll den Schnupfen, und mein Hals tut tierisch weh.“: Stufe 1 von 5, ganz bei „Alltagssprache“ 4. „Heute regnet es stark.“: Stufe 3 von 5, in der Mitte
-  - Nr. 57: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „Alltagssprache“, Stufe 5 ist „Fachsprache“. 1. „Mein Goldfisch will sein Frühstück nicht fressen.“ 2. „Durch die Kontraktion der Herzmuskulatur wird das Blut in den Kreislauf befördert.“ 3. „Ich hab voll den Schnupfen, und mein Hals tut tierisch weh.“ 4. „Mein Computer reagiert oft nicht mehr.“ → Lösung: 1. „Mein Goldfisch will sein Frühstück nicht fressen.“: Stufe 3 von 5, in der Mitte 2. „Durch die Kontraktion der Herzmuskulatur wird das Blut in den Kreislauf befördert.“: Stufe 5 von 5, ganz bei „Fachsprache“ 3. „Ich hab voll den Schnupfen, und mein Hals tut tierisch weh.“: Stufe 1 von 5, ganz bei „Alltagssprache“ 4. „Mein Computer reagiert oft nicht mehr.“: Stufe 3 von 5, in der Mitte
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe erklaeren
 
