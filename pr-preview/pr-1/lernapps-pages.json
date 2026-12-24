@@ -4,10 +4,29 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "stil/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/nominalisierung-grossschreiben"
+    },
+    {
+      "path": "stil/erkennen/",
+      "title": "Stil erkennen",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
       "path": "stil/umformen/",
       "title": "Sätze umformen",
       "competencies": [
         "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/fachsprache/",
+      "title": "Fachsprache",
+      "competencies": [
+        "fachsprache"
       ]
     }
   ]

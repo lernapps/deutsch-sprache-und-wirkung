@@ -58,9 +58,8 @@ Du liest in einem Bericht: „Nach der Ankunft des Zuges erfolgte seine Reinigun
 Ein Wort **trägt die Handlung**, wenn es sagt, was geschieht. Das kann ein Verb sein („der Zug **kommt an**“)
 oder ein Nomen („die **Ankunft** des Zuges“).
 
-- **Verbalstil**: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
-
-- **Nominalstil**: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt sachlich, ist aber oft schwerer zu lesen.
+Im **Verbalstil** tragen Verben die Handlung, im **Nominalstil** Nomen. Hier formst du von einem in den anderen
+um.
 
 Wie wird aus dem Verbalstil der Nominalstil?:
 - Verbalstil | Nominalstil
@@ -201,7 +200,8 @@ Jetzt ohne Angebote. Baue den Satz selbst aus Karten.
   - Nr. 19: „Während des Schlafs des Hamsters im Käfig erfolgte seine Untersuchung durch den Tierarzt.“ Welcher Satz sagt dasselbe im Verbalstil? 1. Während der Hamster im Käfig schlief, untersuchte er den Tierarzt. 2. Während der Hamster im Käfig schlief, untersuchte ihn der Tierarzt. 3. Nachdem der Hamster im Käfig geschlafen hatte, untersuchte er den Tierarzt. 4. Nachdem der Hamster im Käfig geschlafen hatte, untersuchte ihn der Tierarzt. → Lösung: Während der Hamster im Käfig schlief, untersuchte ihn der Tierarzt.
   - Nr. 20: „Nach der Landung des Flugzeugs in Hamburg erfolgte seine Prüfung durch den Techniker.“ Welcher Satz sagt dasselbe im Verbalstil? 1. Nachdem das Flugzeug in Hamburg gelandet war, prüfte es den Techniker. 2. Während das Flugzeug in Hamburg landete, prüfte es der Techniker. 3. Nachdem das Flugzeug in Hamburg gelandet war, prüfte es der Techniker. 4. Während das Flugzeug in Hamburg landete, prüfte es den Techniker. → Lösung: Nachdem das Flugzeug in Hamburg gelandet war, prüfte es der Techniker.
   - Nr. 21: „Nach dem Start der Rakete in Richtung Mars erfolgte ihre Überwachung durch den Funker.“ Welcher Satz sagt dasselbe im Verbalstil? 1. Während die Rakete in Richtung Mars startete, überwachte sie den Funker. 2. Während die Rakete in Richtung Mars startete, überwachte sie der Funker. 3. Nachdem die Rakete in Richtung Mars gestartet war, überwachte sie der Funker. 4. Nachdem die Rakete in Richtung Mars gestartet war, überwachte sie den Funker. → Lösung: Nachdem die Rakete in Richtung Mars gestartet war, überwachte sie der Funker.
-- Hier stehen die Nummern 1 bis 21 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 22: „Nach dem Eintreffen des Schiffes im Hafen erfolgte seine Kontrolle durch den Hafenmeister.“ Welcher Satz sagt dasselbe im Verbalstil? 1. Während das Schiff im Hafen eintraf, kontrollierte es der Hafenmeister. 2. Nachdem das Schiff im Hafen eingetroffen war, kontrollierte es den Hafenmeister. 3. Nachdem das Schiff im Hafen eingetroffen war, kontrollierte es der Hafenmeister. 4. Während das Schiff im Hafen eintraf, kontrollierte es den Hafenmeister. → Lösung: Nachdem das Schiff im Hafen eingetroffen war, kontrollierte es der Hafenmeister.
+- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe umformen-ordnen-verbal
 
@@ -235,8 +235,7 @@ Jetzt ohne Angebote. Baue den Satz selbst aus Karten.
   - Nr. 19: „Während des Schlafs des Hamsters im Käfig erfolgte seine Untersuchung durch den Tierarzt.“ Baue daraus den Satz im Verbalstil. Tippe die Karten der Reihe nach an. Zwei Karten passen nicht. [ihn] [untersuchte] [der Tierarzt] [der Hamster] [während] [ihm] [schlief] [im Käfig] [nachdem] → Lösung: Während der Hamster im Käfig schlief, untersuchte ihn der Tierarzt.
   - Nr. 20: „Nach der Landung des Flugzeugs in Hamburg erfolgte seine Prüfung durch den Techniker.“ Baue daraus den Satz im Verbalstil. Tippe die Karten der Reihe nach an. Zwei Karten passen nicht. [in Hamburg] [es] [nachdem] [gelandet war] [der Techniker] [während] [das Flugzeug] [ihm] [prüfte] → Lösung: Nachdem das Flugzeug in Hamburg gelandet war, prüfte es der Techniker.
   - Nr. 21: „Nach dem Start der Rakete in Richtung Mars erfolgte ihre Überwachung durch den Funker.“ Baue daraus den Satz im Verbalstil. Tippe die Karten der Reihe nach an. Zwei Karten passen nicht. [in Richtung Mars] [sie] [ihr] [nachdem] [der Funker] [gestartet war] [die Rakete] [überwachte] [während] → Lösung: Nachdem die Rakete in Richtung Mars gestartet war, überwachte sie der Funker.
-  - Nr. 22: „Nach dem Eintreffen des Schiffes im Hafen erfolgte seine Kontrolle durch den Hafenmeister.“ Baue daraus den Satz im Verbalstil. Tippe die Karten der Reihe nach an. Zwei Karten passen nicht. [es] [der Hafenmeister] [kontrollierte] [im Hafen] [eingetroffen war] [das Schiff] [nachdem] [während] [ihm] → Lösung: Nachdem das Schiff im Hafen eingetroffen war, kontrollierte es der Hafenmeister.
-- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 21 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe umformen-ordnen-nominal
 
