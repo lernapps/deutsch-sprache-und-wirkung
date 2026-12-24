@@ -1,0 +1,134 @@
+# K-14, Steckbrief „ursache“. Herkunft geprüft am DWDS (Stand 12/2026), Quellen im Content-Guide.
+- id: fenster
+  kern: { wort: Fenster, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: kontakt
+      spur: "Die Römer bauten Häuser aus Stein. Ihr Wort „fenestra“ für die Öffnung in der Wand wurde zu „Fenster“."
+      merkmal: "Ein Wort aus dem Lateinischen wurde übernommen."
+- id: joghurt
+  kern: { wort: Joghurt, art: nomen, artikel: der }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: kontakt
+      spur: "Das Wort kommt aus dem Türkischen, wo „yoğurt“ gegorene Milch heißt."
+      merkmal: "Das Wort kam mit dem Lebensmittel aus einer anderen Sprache."
+      auch: [neu]
+- id: balkon
+  kern: { wort: Balkon, art: nomen, artikel: der }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: kontakt
+      spur: "Ende des 17. Jahrhunderts übernahm man das französische „balcon“."
+      merkmal: "Ein französisches Wort wurde übernommen."
+- id: chillen
+  kern: { wort: chillen, art: verb }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: kontakt
+      spur: "Aus dem englischen „to chill out“ wurde „chillen“."
+      merkmal: "Das Wort kommt aus dem Englischen. Entspannen konnte man auch vorher."
+- id: smartphone
+  kern: { wort: Smartphone, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: neu
+      spur: "Ein Telefon mit Internet und Apps gab es vorher nicht. Man brauchte einen Namen dafür."
+      merkmal: "Das Gerät selbst war neu."
+      auch: [kontakt]
+- id: drohne
+  kern: { wort: Drohne, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: neu
+      spur: "Früher hieß so vor allem die männliche Biene. Seit es ferngesteuerte Flugzeuge ohne Pilot gibt, heißen auch diese so."
+      merkmal: "Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung."
+- id: kita
+  kern: { wort: Kita, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: oekonomie
+      spur: "„Kindertagesstätte“ hat sechs Silben, „Kita“ nur zwei."
+      merkmal: "Das Wort ist kürzer geworden, die Sache blieb gleich."
+- id: akku
+  kern: { wort: Akku, art: nomen, artikel: der }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: oekonomie
+      spur: "„Akkumulator“ sagt kaum jemand, wenn er das Handy lädt."
+      merkmal: "Aus einem langen Wort wurde ein kurzes."
+- id: uni
+  kern: { wort: Uni, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: oekonomie
+      spur: "Im 20. Jahrhundert taucht „Uni“ neben „Universität“ auf."
+      merkmal: "Die Kurzform spart Silben."
+- id: bus
+  kern: { wort: Bus, art: nomen, artikel: der }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: oekonomie
+      spur: "„Omnibus“ wurde auf die letzte Silbe gekürzt."
+      merkmal: "Das Wort ist kürzer geworden."
+- id: googeln
+  kern: { wort: googeln, art: verb }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: digital
+      spur: "Wer im Netz mit einer Suchmaschine sucht, sagt oft so. Das Wort ist nach einer Suchmaschine gebildet."
+      merkmal: "Es entstand durch das Suchen im Internet."
+      auch: [neu]
+- id: liken
+  kern: { wort: liken, art: verb }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: digital
+      spur: "In sozialen Netzwerken drückst du auf ein Herz oder einen Daumen."
+      merkmal: "Es entstand durch die Kommunikation in sozialen Netzwerken."
+      auch: [kontakt, neu]
+- id: posten
+  kern: { wort: posten, art: verb }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: digital
+      spur: "Jemand stellt ein Foto oder eine Nachricht in ein soziales Netzwerk."
+      merkmal: "Es beschreibt etwas, das man im Netz tut."
+      auch: [kontakt, neu]
+- id: fraeulein
+  kern: { wort: Fräulein, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: norm
+      spur: "Früher sprach man unverheiratete Frauen so an. Heute gilt das als veraltet."
+      merkmal: "Die Gesellschaft findet die Unterscheidung nach Heirat nicht mehr richtig."
+- id: dass
+  kern: { wort: dass, art: konjunktion }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: norm
+      spur: "Bis 1996 schrieb man „daß“. Seit der Rechtschreibreform schreibt man „dass“."
+      merkmal: "Eine Regel wurde neu festgelegt."
+- id: azubi
+  kern: { wort: Auszubildende, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    ursache:
+      art: norm
+      spur: "Seit dem Berufsbildungsgesetz steht in Verträgen „Auszubildende“ statt „Lehrling“."
+      merkmal: "Ein Gesetz legte eine neue Bezeichnung fest."

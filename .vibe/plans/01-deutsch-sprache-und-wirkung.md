@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-sprache-und-wirkung, first version
@@ -185,7 +185,7 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Orchestrator (an Stelle des Creators): Ja, die anderen Seiten folgen diesem Muster. Die korrigierte Fassung bei der Gesamtprüfung von beiden Prüfern noch einmal sehen lassen.
 - [x] Kapitel stil: Wiederholung, erkennen, fachsprache (Regler aus E25, zwei Instanzen)
-- [ ] Kapitel wandel: Wiederholung, ursachen (Wortnetz mit Feld ursache), formen
+- [x] Kapitel wandel: Wiederholung, ursachen (Wortnetz mit Feld ursache), formen
 - [ ] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
 - [ ] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen
 - [ ] Kapitel beeinflussen: Wiederholung, woerter (Feld wertung), saetze (Regler mit Bauplan, zuletzt)

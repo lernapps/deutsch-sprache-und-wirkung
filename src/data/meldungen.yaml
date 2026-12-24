@@ -93,3 +93,38 @@
 - { id: netz.einsetzen.fehlt, text: "Wähl zuerst ein Wort." }
 - { id: netz.kandidaten, text: "Wörter" }
 - { id: netz.fehlt, text: "Wähl zuerst ein Wort." }
+- { id: netz.steckbrief.auftrag.ursache, text: "Warum gibt es das Wort „{wort}“ so?" }
+- { id: netz.steckbrief.auftrag.wertung, text: "Wie bewertet das Wort „{wort}“ die Sache?" }
+- { id: netz.steckbrief.spur, text: "Spur:" }
+- { id: netz.steckbrief.feld.ursache, text: "Ursache" }
+- { id: netz.steckbrief.feld.wertung, text: "Wertung" }
+- { id: netz.steckbrief.wahl.kontakt, text: "Kontakt mit einer anderen Sprache" }
+- { id: netz.steckbrief.wahl.neu, text: "neue Sache oder Technik" }
+- { id: netz.steckbrief.wahl.oekonomie, text: "Sprachökonomie (kürzer)" }
+- { id: netz.steckbrief.wahl.digital, text: "digitale Kommunikation" }
+- { id: netz.steckbrief.wahl.norm, text: "Wandel der Norm" }
+- { id: netz.steckbrief.wahl.aufwertend, text: "aufwertend" }
+- { id: netz.steckbrief.wahl.neutral, text: "neutral" }
+- { id: netz.steckbrief.wahl.abwertend, text: "abwertend" }
+- {
+    id: netz.steckbrief.falsch.ursache.kontakt,
+    text: "Prüfe: Kam das Wort von außen, und ist das der Hauptgrund? {merkmal}",
+  }
+- { id: netz.steckbrief.falsch.ursache.neu, text: "Prüfe: Gab es die Sache vorher wirklich nicht? {merkmal}" }
+- { id: netz.steckbrief.falsch.ursache.oekonomie, text: "Prüfe: Ist das Wort kürzer geworden? {merkmal}" }
+- { id: netz.steckbrief.falsch.ursache.digital, text: "Prüfe: Entstand es durch Internet oder Handy? {merkmal}" }
+- {
+    id: netz.steckbrief.falsch.ursache.norm,
+    text: "Prüfe: Wurde eine Regel oder Bezeichnung neu festgelegt oder gilt sie nicht mehr? {merkmal}",
+  }
+- {
+    id: netz.steckbrief.falsch.wertung.aufwertend,
+    text: "Prüfe: Klingt das Wort besser als die nüchterne Bezeichnung? {merkmal}",
+  }
+- {
+    id: netz.steckbrief.falsch.wertung.neutral,
+    text: "Prüfe: Nennt das Wort nur die Sache, oder färbt es sie? {merkmal}",
+  }
+- { id: netz.steckbrief.falsch.wertung.abwertend, text: "Prüfe: Macht das Wort die Sache schlecht? {merkmal}" }
+- { id: netz.steckbrief.fehlt, text: "Wähle zuerst eine Antwort." }
+- { id: netz.steckbrief.fehlt.eins, text: "Wähle zuerst eine Antwort." }

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sprache wandelt sich
+summary: Warum Wörter kommen und gehen und wie sich Grammatik ändert.
+pages: [wiederholung, ursachen, formen]

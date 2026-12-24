@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Auch Grammatik wandelt sich
+description: Wandel in Formen und Satzbau erkennen und einen alten Text mit heute vergleichen.
+competencies: [sprachwandel]
+scope: |
+  Nicht nur Wörter, auch Formen und Satzbau ändern sich. Starke Verbformen werden schwach („buk“ wird „backte“, beides
+  gibt es). Umgangssprachlich steht nach „wegen“ oft der Dativ („wegen dem Regen“), in der Standardsprache der Genitiv
+  („wegen des Regens“). Alte Texte zeigen weitere Unterschiede in Rechtschreibung („daß“, „fieng“) und Formen („in dem
+  Walde“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Buk oder backte?
+    blocks:
+      - type: single-choice
+        id: einstieg-buk
+        text: "In einem alten Kochbuch steht: „Die Mutter buk einen Kuchen.“ Heute sagen viele …"
+        options:
+          - text: "„Die Mutter backte einen Kuchen.“"
+            correct: true
+            info: "Aus der starken Form „buk“ wird die schwache „backte“. Das Wörterbuch nennt beide."
+          - text: "„Die Mutter backt einen Kuchen.“"
+            correct: false
+            info: "Das ist Präsens. „buk“ ist Vergangenheit."
+          - text: "„Die Mutter gebacken einen Kuchen.“"
+            correct: false
+            info: "Hier fehlt „hat“: „hat gebacken“."
+        explanation: "Viele Verben wechseln im Lauf der Zeit von starken zu schwachen Formen."
+  - type: section
+    id: regel
+    title: Formen ändern sich
+    blocks:
+      - type: text
+        text: |
+          **Starke Verben** ändern den Stamm (singen, sang). **Schwache** hängen **-te** an (lachen, lachte). Manche Verben
+          wechseln: **buk → backte**. Das Wörterbuch führt beide Formen.
+
+          **Nach „wegen“** steht in der Standardsprache der Genitiv: „wegen **des Regens**“. Umgangssprachlich und im Süden
+          oft der Dativ: „wegen **dem Regen**“. In einem Bewerbungsschreiben nimmst du den Genitiv.
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Sprache wird immer schlechter.“ Wandel ist nicht Verfall. Sprache ändert sich, weil Menschen sie benutzen.
+              Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
+      - type: quote
+        text: "In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien."
+        origin: { author: Brüder Grimm, work: "Der Froschkönig oder der eiserne Heinrich", year: 1857 }
+        source: https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
+        licence: gemeinfrei
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: alt-merkmale
+        text: "Was ist im Märchensatz anders, als man es heute schriebe?"
+        options:
+          - text: "„daß“ mit ß"
+            correct: true
+            info: "Seit 1996 schreibt man „dass“."
+          - text: "„dessen Töchter waren alle schön“ als Wortstellung"
+            correct: true
+            info: "Heute stünde das Verb am Ende: „dessen Töchter alle schön waren“."
+          - text: "„die Sonne selber“"
+            correct: false
+            info: "„selber“ sagt man auch heute, vor allem im Gespräch."
+          - text: "„schön“"
+            correct: false
+            info: "Das Wort sieht heute genauso aus."
+        explanation: "Alte Texte unterscheiden sich in Schreibung, Satzbau und Formen."
+      - type: matching
+        id: formen-zuordnen
+        text: "Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu."
+        pairs:
+          - { left: "er buk", right: "er backte" }
+          - { left: "wegen dem Sturm", right: "wegen des Sturms" }
+          - { left: "sie fieng den Ball", right: "sie fing den Ball" }
+          - { left: "in dem Walde", right: "im Wald" }
+        explanation: "Manche Formen sind nur alt, andere nur umgangssprachlich."
+      - type: single-choice
+        id: standard-wahl
+        text: "Du schreibst an die Stadtverwaltung, warum euer Straßenfest ausgefallen ist. Welcher Satz passt?"
+        options:
+          - text: "Wegen des Regens musste das Fest ausfallen."
+            correct: true
+            info: "„wegen des Regens“ ist Genitiv, das gilt in der Standardsprache."
+          - text: "Wegen dem Regen musste das Fest ausfallen."
+            correct: false
+            info: "Der Dativ ist umgangssprachlich. In einem Brief an ein Amt nimmst du den Genitiv."
+          - text: "Wegen den Regen musste das Fest ausfallen."
+            correct: false
+            info: "Nach „wegen“ steht kein Akkusativ."
+        explanation: "Im Gespräch hörst du „wegen dem“ oft. In offiziellen Schreiben gilt der Genitiv."
+  - type: section
+    id: selbst
+    title: Früher und heute
+    blocks:
+      - type: open-task
+        id: maerchen-vergleich
+        task: |
+          Lies den Märchensatz oben noch einmal und den folgenden aus demselben Märchen: „Wenn nun der Tag recht heiß war,
+          so ging das Königskind hinaus in den Wald und setzte sich an den Rand des kühlen Brunnens.“
+          Schreib beide Sätze so, wie man sie heute schreiben würde. Nenne drei Unterschiede und begründe jeden.
+        points:
+          - text: Ich habe drei Unterschiede genannt, nicht nur die Länge oder den Inhalt.
+            source: /wandel/formen/#regel
+          - text: Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau oder Form betrifft.
+            source: /wandel/formen/#regel
+          - text: Meine heutige Fassung sagt dasselbe wie das Original.
+            kind: form
+        solution: |
+          Zum Beispiel: „In alten Zeiten, als das Wünschen noch half, lebte ein König, dessen Töchter alle schön waren, aber
+          die jüngste war so schön, dass die Sonne selbst, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht
+          schien.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren
+          alle schön“ wird „alle schön waren“ (Satzbau).

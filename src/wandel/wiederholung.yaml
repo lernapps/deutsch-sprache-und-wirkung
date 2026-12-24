@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/bedeutungswandel, deutsch/erbwort-lehnwort-fremdwort]
+scope: |
+  Bedeutungswandel: Wörter ändern im Lauf der Zeit ihre Bedeutung. Erbwörter stammen aus der eigenen Sprachgeschichte,
+  Lehnwörter wurden übernommen und angepasst, Fremdwörter haben die fremde Form behalten.
+blocks:
+  - type: text
+    text: |
+      **Bedeutungswandel:** Ich kann an Beispielen zeigen, wie sich die Bedeutung von Wörtern im Lauf der Zeit verändert
+      hat. „geil“ hieß früher etwas anderes als heute.
+
+      **Erbwort, Lehnwort, Fremdwort:** Ich kann Erbwörter, Lehnwörter und Fremdwörter unterscheiden und Wörter aus
+      anderen Sprachen erkennen. Ein **Erbwort** ist alt und heimisch (Haus). Ein **Lehnwort** wurde übernommen und hat
+      sich angepasst (Fenster). Ein **Fremdwort** sieht noch fremd aus (Smartphone).

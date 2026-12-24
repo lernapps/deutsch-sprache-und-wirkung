@@ -1,4 +1,5 @@
 <script setup lang="ts">
+// Kopie aus lernapps/deutsch-sprache-in-gebrauch (main, Commit 8d83701); Props für `ursache` und `wertung` ergänzt.
 // K-14 Wortnetz. Zuerst gebaut in lernapps/deutsch-verwandte-woerter-grossschreibung. Kopien nennen diese Herkunft.
 // Stand: deutsch-woerter-und-sprachebenen (work 9c01a9a) mit den Korrekturen aus der E06-App (work 8f0ba70).
 // Ergänzt in deutsch-sprache-in-gebrauch: Modus `steckbrief` (Karte mit Feldern am Kernwort).
@@ -12,7 +13,7 @@ const props = defineProps<{
   modus: string;
   /** Die Verbindungen zur Wahl (ids aus den Arten). @verbatim */
   verbindungen?: string[];
-  /** Modus steckbrief: herkunft oder wandel. @verbatim */
+  /** Modus steckbrief: herkunft, wandel, ursache oder wertung. @verbatim */
   feld?: string;
   ohneSpur?: boolean;
   /** Nur diese Netze. @verbatim */
@@ -53,6 +54,18 @@ const props = defineProps<{
         heute: string;
         art: "erweiterung" | "verengung" | "verbesserung" | "verschlechterung" | "uebertragung";
         auch?: string[];
+      };
+      ursache?: {
+        art: "kontakt" | "neu" | "oekonomie" | "digital" | "norm";
+        spur: string;
+        merkmal: string;
+        auch?: ("kontakt" | "neu" | "oekonomie" | "digital" | "norm")[];
+      };
+      wertung?: {
+        art: "aufwertend" | "neutral" | "abwertend";
+        spur: string;
+        merkmal: string;
+        auch?: ("aufwertend" | "neutral" | "abwertend")[];
       };
     };
   }[];

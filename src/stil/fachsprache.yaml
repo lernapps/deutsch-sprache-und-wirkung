@@ -46,6 +46,23 @@ blocks:
           - **Passiv**: „Die Probe wird erwärmt.“
           - **unpersönlich**: „Man misst …“, „Es kommt zu …“
           - **Nominalstil**: „Nach Erwärmung der Probe …“
+      - type: multiple-choice
+        id: merkmale-bericht
+        text: "Welche Merkmale von Fachsprache hat dieser Satz? „Die Wundversorgung erfolgt unter Lokalanästhesie.“"
+        options:
+          - text: Ein Fachwort
+            correct: true
+            info: "„Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin."
+          - text: Nominalstil
+            correct: true
+            info: "Die Nomen „Wundversorgung“ tragen die Handlung, „erfolgt“ sagt wenig."
+          - text: Umgangssprache
+            correct: false
+            info: "Im Satz steht kein Wort wie „hab“ oder „rum“."
+          - text: Eine Frage an die Leser
+            correct: false
+            info: "Der Satz fragt nichts, er stellt fest."
+        explanation: "Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz."
       - type: example
         title: Beispiel
         blocks:
@@ -74,23 +91,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: multiple-choice
-        id: merkmale-bericht
-        text: "Welche Merkmale von Fachsprache hat dieser Satz? „Die Wundversorgung erfolgt unter Lokalanästhesie.“"
-        options:
-          - text: Ein Fachwort
-            correct: true
-            info: "„Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin."
-          - text: Nominalstil
-            correct: true
-            info: "Die Nomen „Wundversorgung“ tragen die Handlung, „erfolgt“ sagt wenig."
-          - text: Umgangssprache
-            correct: false
-            info: "Im Satz steht kein Wort wie „hab“ oder „rum“."
-          - text: Eine Frage an die Leser
-            correct: false
-            info: "Der Satz fragt nichts, er stellt fest."
-        explanation: "Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz."
       - type: multiple-choice
         id: merkmale-labor
         text: "Und dieser Text? „Die Proben werden bei vier Grad gelagert. Man entnimmt sie erst kurz vor der Messung.“"

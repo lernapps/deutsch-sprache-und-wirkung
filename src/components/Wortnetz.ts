@@ -10,6 +10,9 @@
 // deutsch-verwandte-woerter-grossschreibung, work 8f0ba70. Ergänzt in deutsch-sprache-in-gebrauch (lernapps/apps#1494):
 // Modus `steckbrief` mit den Feldern `herkunft` und `wandel` (Eintrag: `steckbrief` am Netz, Kandidaten leer).
 //
+// Kopie aus lernapps/deutsch-sprache-in-gebrauch (main, Commit 8d83701). Ergänzt in deutsch-sprache-und-wirkung
+// (lernapps/apps#1501): die Steckbrief-Felder `ursache` (warum sich die Sprache wandelt) und `wertung`.
+//
 // Offen für weitere Nutzer, ohne den Kern umzubauen:
 // - Arten der Verbindung sind Daten (prop `arten`): E07 ergänzt „synonym“, „wortfeld“ … als Datensätze.
 // - Netze sind Daten (prop `netze`): Kernwort und Nachbarn mit ihren Verbindungen; ohne Verbindung heißt „keine“.
@@ -61,6 +64,16 @@ export interface Steckbrief {
     /** Weitere vertretbare Arten, die ebenfalls zählen. */
     auch?: string[];
   };
+  ursache?: Merkmalfeld<"kontakt" | "neu" | "oekonomie" | "digital" | "norm">;
+  wertung?: Merkmalfeld<"aufwertend" | "neutral" | "abwertend">;
+}
+/** Ein Feld mit einer Wahl: die richtige Art, die Spur im Text und das Merkmal für die Meldung. */
+export interface Merkmalfeld<A extends string> {
+  art: A;
+  spur: string;
+  merkmal: string;
+  /** Weitere vertretbare Arten, die ebenfalls zählen. */
+  auch?: A[];
 }
 export interface Netz {
   id: string;
@@ -407,19 +420,24 @@ const HERKUNFT = ["erbwort", "lehnwort", "fremdwort"] as const;
 const SPRACHEN = ["keine", "latein", "franzoesisch", "englisch"];
 const WANDEL = ["erweiterung", "verengung", "verbesserung", "verschlechterung", "uebertragung"];
 
+const URSACHEN = ["kontakt", "neu", "oekonomie", "digital", "norm"];
+const WERTUNGEN = ["aufwertend", "neutral", "abwertend"];
+const EINFACH: Record<string, readonly string[]> = { ursache: URSACHEN, wertung: WERTUNGEN };
+
 /** Ein Wort, zwei Felder: `herkunft` (Gruppe und Sprache) oder `wandel` (frühere Bedeutung und Art). */
 /** Ob der Wert im Feld zählt; beim Wandel auch eine weitere vertretbare Art. */
 const passt = (task: Task, i: number, wert: string | undefined) =>
-  wert === task.richtig?.[i] || (task.felder?.[i]?.id === "art" && !!task.auch?.includes(wert ?? ""));
+  wert === task.richtig?.[i] ||
+  (["art", "ursache", "wertung"].includes(task.felder?.[i]?.id ?? "") && !!task.auch?.includes(wert ?? ""));
 
 const steckbrief: Modus = {
   generate(z, p) {
     const feld = p.feld ?? "herkunft";
-    const hat = (n: Netz) => (feld === "herkunft" ? !!n.steckbrief?.herkunft : !!n.steckbrief?.wandel);
+    const hat = (n: Netz) => !!n.steckbrief?.[feld as "herkunft" | "wandel" | "ursache" | "wertung"];
     let netze = netzeFuer(p, hat);
     if (p.ohneSpur) netze = netze.filter((n) => n.steckbrief?.herkunft?.art !== "erbwort");
     // erst die Gruppe ziehen, dann das Wort: sonst wäre die größte Gruppe am häufigsten richtig
-    const gruppe = (n: Netz) => (feld === "herkunft" ? n.steckbrief?.herkunft?.art : n.steckbrief?.wandel?.art);
+    const gruppe = (n: Netz) => n.steckbrief?.[feld as "herkunft" | "wandel" | "ursache" | "wertung"]?.art;
     const gruppen = [...new Set(netze.map(gruppe))];
     const g = z.wahl(gruppen);
     netze = netze.filter((n) => gruppe(n) === g);
@@ -460,6 +478,17 @@ const steckbrief: Modus = {
         richtig: [h.art, h.sprache],
       });
     }
+    if (EINFACH[feld]) {
+      const e = sb[feld as "ursache" | "wertung"] as Merkmalfeld<string>;
+      return leer({
+        ...grund,
+        spur: e.spur,
+        merkmal: e.merkmal,
+        auch: e.auch,
+        felder: [{ id: feld, name: text(p.texte, `netz.steckbrief.feld.${feld}`), optionen: liste(EINFACH[feld]) }],
+        richtig: [e.art],
+      });
+    }
     const w = sb.wandel as NonNullable<Steckbrief["wandel"]>;
     const frueher = z.mische([w.frueher, ...w.falsch]);
     return leer({
@@ -484,7 +513,7 @@ const steckbrief: Modus = {
   wrong(task) {
     const falsch = steckbrief.solution(task);
     const f = task.felder?.[0];
-    falsch[0] = f?.optionen.find((o) => o.id !== task.richtig?.[0])?.id ?? "";
+    falsch[0] = f?.optionen.find((o) => !passt(task, 0, o.id))?.id ?? "";
     return falsch;
   },
   reason(task, answer, p) {
@@ -499,6 +528,7 @@ const steckbrief: Modus = {
       const art = answer[i] === "erbwort" ? "erbwort" : task.richtig?.[i] === "erbwort" ? "verwandt" : answer[i];
       return text(p.texte, `netz.steckbrief.falsch.${art}`, werte);
     }
+    if (EINFACH[f.id]) return text(p.texte, `netz.steckbrief.falsch.${f.id}.${answer[i]}`, werte);
     const keine = f.id === "sprache" && task.richtig?.[i] === "keine";
     return text(p.texte, `netz.steckbrief.falsch.${keine ? "sprache-keine" : f.id}`, werte);
   },
