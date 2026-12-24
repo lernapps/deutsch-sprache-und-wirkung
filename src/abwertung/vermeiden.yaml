@@ -98,7 +98,7 @@ blocks:
           Schreib diese Sätze fair um und nenne bei jedem das Muster:
           1. „Die Zorkianer sind doch alle Angeber.“ (Anlass: Ein Gast aus Zork sagte beim Turnier, er sei der Beste.)
           2. „Die vom Chor Nebelhorn sind eine Herde Schafe.“ (Anlass: Alle im Chor haben gestern sofort zugestimmt.)
-          3. Schwerer: „Nett sind die Zorkianer ja, nur arbeiten können sie nicht.“ (Anlass: Beim Aufräumen blieb gestern ein Tisch liegen.)
+          3. Schwerer: „Nett sind die Zorkianer ja, nur singen können sie nicht.“ (Anlass: Ein Gast aus Zork traf beim Fest gestern den Ton nicht.)
         points:
           - text: In meinen Sätzen kommen kein „alle“, „immer“, „typisch“ und kein Tiervergleich vor.
             source: /abwertung/muster/#regel
@@ -111,5 +111,5 @@ blocks:
         solution: |
           Zum Beispiel: 1. (Verallgemeinerung) „Ein Gast aus Zork hat beim Turnier gesagt, er sei der Beste. Das hat mich
           gestört.“ 2. (Tiervergleich) „Gestern habt ihr im Chor sofort zugestimmt. Mich interessiert, was jeder selbst
-          meint.“ 3. (Klischee mit nettem Vorspann) „Beim Aufräumen ist gestern ein Tisch liegen geblieben. Können wir ihn
-          zusammen abräumen?“
+          meint.“ 3. (Klischee mit nettem Vorspann) „Gestern beim Fest hat ein Gast den
+          Ton nicht getroffen. Wollen wir vorher zusammen üben?“

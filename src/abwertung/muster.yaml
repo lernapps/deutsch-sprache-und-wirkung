@@ -20,7 +20,7 @@ blocks:
           benachteiligen.
       - type: single-choice
         id: einstieg-parallel
-        text: "Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse schummeln immer.“ Was ist das Problem?"
+        text: "Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse drängeln immer.“ Was ist das Problem?"
         options:
           - text: Aus einem Vorfall wird ein Urteil über alle.
             correct: true
@@ -64,7 +64,7 @@ blocks:
         text: "Neue Sätze: Welches Muster steckt darin? Einer ist keine Abwertung."
         pairs:
           - { left: "„Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“", right: "Verallgemeinerung" }
-          - { left: "„Zorkianer sind geizig, das liegt denen im Blut.“", right: "Klischee" }
+          - { left: "„Zorkianer können nicht tanzen, das wissen doch alle.“", right: "Klischee" }
           - {
               left: "„Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“",
               right: "abwertender Tiervergleich",
@@ -78,8 +78,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern bei der Verteilung geschummelt.“ ist Kritik an
-              einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung.
+              „Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern seinen Dienst vergessen.“ ist Kritik an
+              einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwertung.
       - type: multiple-choice
         id: person-oder-gruppe
         text: "Welche Sätze kritisieren nur eine Tat und werten keine Gruppe ab?"
@@ -93,7 +93,7 @@ blocks:
           - text: "„In der Gruppe B hat gestern niemand den Müll rausgebracht.“"
             correct: true
             info: "Es geht um eine Tat an einem Tag, die man prüfen kann."
-          - text: "„Typisch Zorkianer: nur an sich denken.“"
+          - text: "„Typisch Zorkianer: nie zuhören.“"
             correct: false
             info: "„Typisch“ macht aus einer Vermutung eine Eigenschaft der Gruppe."
         explanation: "Entscheidend sind Zeitbezug, Tat und ob eine Eigenschaft für alle behauptet wird."

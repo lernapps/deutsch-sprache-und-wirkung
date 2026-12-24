@@ -45,14 +45,14 @@
 - {
     botschaft: zork,
     stufe: 1,
-    text: "Der Gast vom Planeten Zork hat seinen Stuhl nicht zurückgestellt.",
+    text: "Der Gast vom Planeten Zork kam gestern zu spät.",
     zuLinks: "eine Person und eine Tat",
     zuRechts: "-",
   }
 - {
     botschaft: zork,
     stufe: 4,
-    text: "Zorkianer sind unordentlich.",
+    text: "Zorkianer sind unpünktlich.",
     zuLinks: "Worte ohne Schimpfwort",
     zuRechts: "die Behauptung über alle Zorkianer",
   }
@@ -101,7 +101,7 @@
 - {
     botschaft: zork,
     stufe: 3,
-    text: "Manche Gäste vom Planeten Zork räumen oft nicht auf.",
+    text: "Manche Gäste vom Planeten Zork kommen oft zu spät.",
     zuLinks: "„manche“ statt alle",
     zuRechts: "„oft“, keine einzelne Tat",
   }

@@ -88,7 +88,9 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` unter `
   zwei Zusatzkarten mit falscher Form, sonst ist sie bloßes Sortieren.
 - Generierte Sätze eindeutig halten: Ist das Subjekt nicht männlich, ist die handelnde Person männlich Singular, damit
   „sie“ und „es“ nur eine Lesart haben.
-- Keine Schimpfwörter oder abwertenden Bezeichnungen, auch nicht als Beispiel; erfundene Gruppen.
+- Keine Schimpfwörter oder abwertenden Bezeichnungen, auch nicht als Beispiel; erfundene Gruppen. Auch erfundene
+  Beispiele ohne Anklang an historische Hetze: nichts zu Biologie (Blut, Gene, Rasse), Geld, Betrug, Faulheit,
+  Schmutz oder Seuchen, keine Tierbilder wie Ratten oder Ungeziefer.
 - Kein Wort darf allein die Lösung verraten (früher: „erfolgte“ nur im richtigen Satz). Richtige Option nicht als
   einzige lang; „Schwer“ heißt neuer Fall, nicht Wortlaut der Regel.
 - Dialekt (Stufe 1) braucht eigene Laute; regionale Wörter und Vornamenartikel allein sind „regional gefärbt“.
