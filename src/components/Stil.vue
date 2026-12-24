@@ -22,8 +22,7 @@ const leeren = () => {
 watch(() => props.seed, leeren);
 
 const offen = computed(() => task.value.karten.map((_, i) => i).filter((i) => !folge.value.includes(i)));
-const melde = () =>
-  emit("answer", folge.value.length === task.value.karten.length ? { werte: [...folge.value] } : undefined);
+const melde = () => emit("answer", folge.value.length ? { werte: [...folge.value] } : undefined);
 const waehle = () => emit("answer", wahl.value === undefined ? undefined : { werte: [wahl.value] });
 const nimm = (i: number) => {
   folge.value = [...folge.value, i];

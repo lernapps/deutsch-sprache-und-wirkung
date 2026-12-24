@@ -6,7 +6,9 @@ import texteRoh from "../data/meldungen.yaml?raw";
 import {
   check,
   ACHSEN,
+  alsSatz,
   angeboteFuer,
+  fallen,
   generate,
   kartenFuer,
   nominal,
@@ -44,8 +46,7 @@ describe("Stil", () => {
   });
 
   it("wer handelt, ist am Fall oder an der Verbform erkennbar", () => {
-    for (const p of plaene.filter((x) => x.genus !== "m"))
-      expect(p.agentAkk.startsWith("den ") || p.praetB !== p.praetBSg, p.id).toBe(true);
+    for (const p of plaene.filter((x) => x.genus !== "m")) expect(p.agentAkk.startsWith("den "), p.id).toBe(true);
   });
 
   it("jedes falsche Angebot ist anders als das richtige, auch als jede zulässige Variante", () => {
@@ -62,16 +63,35 @@ describe("Stil", () => {
     }
   });
 
-  it("ordnen nimmt jede zulässige Wortstellung aller Baupläne an", () => {
+  it("ordnen nimmt jede zulässige Wortstellung an, die falschen Formen nicht", () => {
     for (const [p, z, s] of faelle) {
       const { karten, folgen } = kartenFuer(p, z, s);
-      const task = {
-        ...generate(1, { ...basis, modus: "ordnen", richtung: s }),
-        karten,
-        saetze: folgen.map((f) => `${f.join(" ")}.`),
-      };
-      for (const folge of folgen) expect(check(task, { werte: folge.map((k) => karten.indexOf(k)) })).toBe(true);
+      for (const andere of alleZeiten.filter((x) => x !== z)) {
+        const alle = [...karten, ...fallen(p, s, andere)];
+        expect(new Set(alle).size).toBe(alle.length);
+        const task = {
+          ...generate(1, { ...basis, modus: "ordnen", richtung: s }),
+          plan: p,
+          zeit: z,
+          ziel: s,
+          karten: alle,
+          folge: (folgen[0] as string[]).map((k) => alle.indexOf(k)),
+          saetze: folgen.map((f) => alsSatz(f, p, z, s)),
+        };
+        for (const folge of folgen) expect(check(task, { werte: folge.map((k) => alle.indexOf(k)) })).toBe(true);
+        for (const falle of fallen(p, s, andere)) {
+          const werte = (folgen[0] as string[]).map((k) => alle.indexOf(k));
+          werte[0] = alle.indexOf(falle);
+          expect(check(task, { werte })).toBe(false);
+          expect(reason(task, { werte }, { ...basis, modus: "ordnen" })).toBeTruthy();
+        }
+      }
     }
+  });
+
+  it("der gebaute Verbalsatz bekommt Komma und großen Anfang", () => {
+    const p = plaene.find((x) => x.id === "kuehlschrank") as Plan;
+    expect(alsSatz(kartenFuer(p, "nach", "verbal").karten, p, "nach", "verbal")).toBe(verbal(p, "nach"));
   });
 
   it("Lösung gilt, Gegenteil nicht, jede falsche Antwort hat eine Meldung", () => {

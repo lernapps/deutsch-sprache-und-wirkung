@@ -5,10 +5,11 @@ competencies: [nominalstil-und-verbalstil]
 scope: |
   Im Verbalstil tragen Verben die Handlung: „Nachdem das Flugzeug gelandet war, prüfte es der Techniker.“ Im
   Nominalstil tragen Nomen die Handlung: „Nach der Landung des Flugzeugs erfolgte seine Prüfung durch den
-  Techniker.“ Beim Umformen wird aus dem Verb ein Nomen (landen, Landung). Wer etwas tut, steht danach im Genitiv
-  (die Landung des Flugzeugs) oder nach „durch“ (die Prüfung durch den Techniker). Die Konjunktion (nachdem, bevor,
-  während) wird zur Präposition (nach, vor, während). Die Zeit und die Rollen bleiben gleich. Zurück geht es genau
-  umgekehrt.
+  Techniker.“ Beim Umformen wird aus dem Verb ein Nomen (landen, Landung). Bei Verben ohne Objekt steht im Genitiv,
+  wer etwas tut (die Landung des Flugzeugs). Bei Verben mit Objekt steht im Genitiv oder als „sein, ihr“, wen es
+  trifft, und wer handelt, steht nach „durch“ (die Prüfung des Flugzeugs durch den Techniker). Die Konjunktion
+  (nachdem, bevor, während) wird zur Präposition (nach, vor, während). Die Zeit und die Rollen bleiben gleich. Zurück
+  geht es genau umgekehrt.
 blocks:
   - type: section
     id: einstieg
@@ -19,79 +20,87 @@ blocks:
           Du liest in einem Bericht: „Nach der Ankunft des Zuges erfolgte seine Reinigung.“
       - type: single-choice
         id: einstieg-raten
-        text: Wie hätte jemand das beim Erzählen eher gesagt?
+        text: Welcher Satz sagt dasselbe, so wie man es eher erzählen würde?
         options:
+          - text: Bevor der Zug ankam, wurde er gereinigt.
+            correct: false
+            info: "„Bevor“ dreht die Reihenfolge um: Die Reinigung kommt erst nach der Ankunft."
           - text: Nachdem der Zug angekommen war, wurde er gereinigt.
             correct: true
-            info: "Hier tragen Verben die Handlung: „angekommen“ und „gereinigt“."
-          - text: Nach der Ankunft erfolgte am Zug die Reinigung.
+            info: "„angekommen“ und „gereinigt“ sind Verben. Die Reihenfolge bleibt."
+          - text: Nachdem man den Zug gereinigt hatte, kam er an.
             correct: false
-            info: "Das sind immer noch Nomen (Ankunft, Reinigung), die die Handlung tragen."
-          - text: Der Zug war bei der Ankunft schon sauber.
-            correct: false
-            info: "Das ändert den Sinn: Die Reinigung geschieht erst danach."
+            info: "Hier ist die Reihenfolge vertauscht: Die Reinigung liegt vor der Ankunft."
         explanation: "Beim Erzählen tragen meist Verben die Handlung. Der Bericht macht daraus Nomen."
   - type: section
     id: regel
     title: Zwei Stile
     blocks:
+      - type: text
+        text: |
+          Ein Wort **trägt die Handlung**, wenn es sagt, was geschieht. Das kann ein Verb sein („der Zug **kommt an**“)
+          oder ein Nomen („die **Ankunft** des Zuges“).
       - type: definition
         term: Verbalstil
         explanation: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
       - type: definition
         term: Nominalstil
-        explanation: Ein Stil, in dem Nomen die Handlung tragen, oft mit Genitiv und Präposition. Er ist kurz, aber oft schwerer zu lesen.
+        explanation: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt sachlich, ist aber oft schwerer zu lesen.
       - type: table
         caption: Wie wird aus dem Verbalstil der Nominalstil?
         header: [Verbalstil, Nominalstil]
         rows:
-          - ["das Flugzeug **landet**", "die **Landung** des Flugzeugs"]
-          - ["**nachdem** es gelandet war", "**nach** der Landung"]
+          - ["Verb: das Flugzeug **landet**", "Nomen: die **Landung** des Flugzeugs"]
+          - ["Konjunktion **nachdem**", "Präposition **nach** (nach **der** Landung)"]
+          - ["Konjunktion **bevor**", "Präposition **vor** (vor **der** Landung)"]
+          - ["Konjunktion **während**", "Präposition **während** (während **der** Landung, mit Genitiv)"]
           - ["der Techniker **prüft** es", "seine **Prüfung** durch den Techniker"]
+      - type: text
+        text: |
+          **Aus dem Verb wird ein Nomen:** oft mit **-ung** (prüfen, Prüfung), manchmal als das Verb selbst (eintreffen,
+          das Eintreffen) oder als ein anderes Wort (ankommen, Ankunft).
+
+          **Wer steht im Genitiv (wessen?)** Das hängt vom Verb ab:
+
+          - Ohne Objekt (landen, ankommen): Wer etwas tut, steht im Genitiv. „das Flugzeug landet“, „die Landung
+            **des Flugzeugs**“.
+          - Mit Objekt (prüfen wen oder was?): Im Genitiv oder als **sein, ihr** steht, wen es trifft. Wer handelt, steht
+            nach **durch**. „der Techniker prüft das Flugzeug“, „die Prüfung **des Flugzeugs durch den Techniker**“.
+
+          Im Nominalstil steht oft **erfolgte**. Das Wort sagt selbst nichts, es gibt dem Satz nur ein Verb.
+
+          **Zurück** geht es genauso rückwärts: Aus dem Nomen wird das Verb, aus der Präposition die Konjunktion, und wer
+          nach „durch“ stand, wird zum Subjekt.
       - type: example
         title: Beispiel
         blocks:
           - type: text
             text: |
-              Verbalstil: „Nachdem die Klasse aus Berlin zurückgekehrt war, begrüßte sie der Schulleiter.“
+              Verbalstil: „Nachdem der Chor aufgetreten war, befragte ihn eine Reporterin.“
 
-              Nominalstil: „Nach der Rückkehr der Klasse aus Berlin erfolgte ihre Begrüßung durch den Schulleiter.“
+              Nominalstil: „Nach dem Auftritt des Chors erfolgte seine Befragung durch eine Reporterin.“
       - type: example
         title: Vorsicht, typischer Fehler
         blocks:
           - type: text
             text: |
-              „Nach der Rückkehr **die Klasse** …“ ist falsch: Wer etwas tut, steht beim Nomen im **Genitiv** (**der
-              Klasse**). Prüfe mit der Frage „Wessen Rückkehr?“.
+              „Nach der Landung **das Flugzeug** …“ ist falsch: Hinter dem Nomen steht der **Genitiv** (**des
+              Flugzeugs**). Prüfe mit der Frage „Wessen Landung?“.
 
-              Auch die Zeit darf sich nicht ändern: „**Während** der Rückkehr“ sagt etwas anderes als „**Nach** der
-              Rückkehr“.
+              Auch die Zeit darf sich nicht ändern: „**Während** der Landung“ sagt etwas anderes als „**Nach** der
+              Landung“.
       - type: note
         title: "Merke: die Umformprobe"
         blocks:
           - type: text
             text: |
               1. Welches Verb wird zu welchem Nomen (oder umgekehrt)?
-              2. Wer tut es? Genitiv oder „durch“.
-              3. Welche Zeit: davor, danach, gleichzeitig?
+              2. Wer handelt, wen trifft es? Genitiv, „sein, ihr“ oder „durch“.
+              3. Welche Zeit: nach, vor oder während?
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: single-choice
-        id: nomen-finden
-        text: "„Die Überwachung der Rakete erfolgt durch die Bodenstation.“ Welches Verb steckt in „Überwachung“?"
-        options:
-          - text: überwachen
-            correct: true
-            info: "Die Bodenstation überwacht die Rakete."
-          - text: erfolgen
-            correct: false
-            info: "„erfolgen“ steht nur da, damit der Satz ein Verb hat. Es sagt nicht, was geschieht."
-          - text: wachen
-            correct: false
-            info: "„Überwachung“ kommt von „über|wachen“. Die Vorsilbe gehört dazu."
-        explanation: "Im Nominalstil steckt die eigentliche Handlung im Nomen. „erfolgen“ ist nur ein Träger."
       - type: vue-component
         id: umformen-wahl-nominal
         component: Stil
@@ -113,15 +122,29 @@ blocks:
         component: Stil
         props: { modus: ordnen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [1, 6, 3, 5, 4, 0, 2] }, seed: 1 }]
-          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6] }, seed: 1 }]
+          accepted: [{ answer: { werte: [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
+          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
       - type: vue-component
         id: umformen-ordnen-nominal
         component: Stil
         props: { modus: ordnen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
         examples:
-          accepted: [{ answer: { werte: [1, 6, 3, 5, 4, 0, 2] }, seed: 1 }]
-          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6] }, seed: 1 }]
+          accepted: [{ answer: { werte: [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
+          rejected: [{ answer: { werte: [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
+      - type: single-choice
+        id: wer-fragt
+        text: "Schwer: Im Protokoll steht nur „Die Befragung des Reporters dauerte lange.“ Wer hat gefragt?"
+        options:
+          - text: Der Reporter hat jemanden befragt.
+            correct: false
+            info: "Möglich ist das. Der Satz sagt es aber nicht: Der Genitiv kann auch den Befragten nennen."
+          - text: Das lässt der Satz offen.
+            correct: true
+            info: "„des Reporters“ kann heißen: Er fragt, oder er wird gefragt."
+          - text: Jemand hat den Reporter befragt.
+            correct: false
+            info: "Möglich ist das. Der Satz sagt es aber nicht: Der Genitiv kann auch den Fragenden nennen."
+        explanation: "Im Nominalstil kann unklar werden, wer handelt. Der Verbalstil sagt es: „Der Reporter befragte den Zeugen lange.“"
   - type: section
     id: selbst
     title: Deine Sätze
@@ -135,13 +158,13 @@ blocks:
         points:
           - text: In meinem ersten Satz tragen Verben die Handlung.
             source: /stil/umformen/#regel
-          - text: Im zweiten Satz ist aus dem Verb ein Nomen geworden, und der Genitiv oder „durch“ zeigt, wer handelt.
+          - text: Im zweiten Satz ist aus dem Verb ein Nomen geworden, und man erkennt, wer handelt.
             source: /stil/umformen/#regel
           - text: Zeit und Rollen sind in beiden Sätzen gleich.
             source: /stil/umformen/#regel
           - text: Ich habe mit einem Grund gesagt, welcher Stil hier besser passt.
             kind: form
         solution: |
-          Zum Beispiel: „Bevor die Gäste eintrafen, deckte Lina den Tisch.“ Nominalstil: „Vor dem Eintreffen der Gäste
-          erfolgte das Decken des Tisches durch Lina.“ Besser ist hier der Verbalstil: Er ist leichter zu lesen und sagt
-          gleich, wer was tut.
+          Zum Beispiel: „Bevor die Gäste eintrafen, prüfte Lina den Tisch.“ Nominalstil: „Vor dem Eintreffen der Gäste
+          erfolgte die Prüfung des Tisches durch Lina.“ Besser ist hier der Verbalstil: Er ist leichter zu lesen und
+          sagt gleich, wer was tut. In einem Protokoll kann der Nominalstil passen, weil er knapp und sachlich klingt.

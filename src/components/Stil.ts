@@ -67,6 +67,8 @@ export interface Task {
   richtig: number;
   /** `ordnen`: die Karten in gemischter Reihenfolge. */
   karten: string[];
+  /** `ordnen`: eine richtige Folge der Karten. */
+  folge: number[];
   /** `ordnen`: alle richtigen Folgen, als Sätze. */
   saetze: string[];
 }
@@ -158,10 +160,10 @@ export function angeboteFuer(p: Plan, z: Zeit, ziel: Stilname, [a, b]: [Achse, A
   }));
 }
 
-/** Die Karten eines Zielsatzes in der Standardfolge und alle zulässigen Folgen. */
+/** Die Karten eines Zielsatzes in der Standardfolge und alle zulässigen Folgen. Ohne Komma, Anfang klein. */
 export function kartenFuer(p: Plan, z: Zeit, ziel: Stilname): { karten: string[]; folgen: string[][] } {
   if (ziel === "nominal") {
-    const vorn = [PRAEP[z], nomenForm(p, z), p.subjektGen, p.ort, "erfolgte"].filter(Boolean);
+    const vorn = [PRAEP[z].toLowerCase(), nomenForm(p, z), p.subjektGen, p.ort, "erfolgte"].filter(Boolean);
     const b = `${POSS[genus(p)]} ${p.nomenB}`;
     const d = `durch ${p.agentAkk}`;
     return {
@@ -183,11 +185,23 @@ export function kartenFuer(p: Plan, z: Zeit, ziel: Stilname): { karten: string[]
     [t.pron, t.agent],
     [t.agent, t.pron],
   ];
-  const folgen = vorn.flatMap((v) => hinten.map((h) => [t.konj, ...v, t.ende, t.verb, ...h]));
+  const folgen = vorn.flatMap((v) => hinten.map((h) => [t.konj.toLowerCase(), ...v, verbEnde(p, z), t.verb, ...h]));
   return { karten: folgen[0] as string[], folgen };
 }
 
-const alsSatz = (k: string[]) => `${k.join(" ")}.`;
+/** Zwei Karten mit falscher Form (Fall und Zeit): Das Kind muss die richtige auswählen, nicht nur sortieren. */
+export function fallen(p: Plan, ziel: Stilname, andere: Zeit): string[] {
+  return ziel === "nominal"
+    ? [p.subjektAkk, PRAEP[andere].toLowerCase()]
+    : [PRON_DAT[genus(p)], KONJ[andere].toLowerCase()];
+}
+
+/** Der Satz zu gelegten Karten: erster Buchstabe groß, im Verbalstil Komma nach dem Verb des Nebensatzes. */
+export function alsSatz(karten: string[], p: Plan, z: Zeit, ziel: Stilname): string {
+  const teile = karten.map((k) => (ziel === "verbal" && k === verbEnde(p, z) ? `${k},` : k));
+  const t = teile.join(" ");
+  return `${t.charAt(0).toUpperCase()}${t.slice(1)}.`;
+}
 
 function zielVon(props: StilProps, z: Zufall): Stilname {
   return (props.richtung as Stilname | undefined) || z.wahl(["verbal", "nominal"] as const);
@@ -207,6 +221,7 @@ export function generate(seed: number, props: StilProps): Task {
     fehler: [] as string[],
     richtig: 0,
     karten: [] as string[],
+    folge: [] as number[],
     saetze: [] as string[],
   };
   if (props.modus === "erkennen") {
@@ -221,9 +236,16 @@ export function generate(seed: number, props: StilProps): Task {
   const ausgang = satz(plan, zeit, ziel === "verbal" ? "nominal" : "verbal");
   if (props.modus === "ordnen") {
     const { karten, folgen } = kartenFuer(plan, zeit, ziel);
-    let gemischt = z.mische(karten);
-    while (folgen.some((f) => alsSatz(f) === alsSatz(gemischt))) gemischt = z.mische(karten);
-    return { ...basis, ausgang, karten: gemischt, saetze: folgen.map(alsSatz) };
+    const andere = z.wahl(ZEITEN.filter((x) => x !== zeit));
+    const alle = [...karten, ...fallen(plan, ziel, andere)];
+    const gemischt = z.mische(alle);
+    return {
+      ...basis,
+      ausgang,
+      karten: gemischt,
+      folge: (folgen[0] as string[]).map((k) => gemischt.indexOf(k)),
+      saetze: folgen.map((f) => alsSatz(f, plan, zeit, ziel)),
+    };
   }
   const andere = z.wahl(ZEITEN.filter((x) => x !== zeit));
   const angebote = z.mische(angeboteFuer(plan, zeit, ziel, z.wahl(ACHSEN[ziel]), andere));
@@ -237,28 +259,21 @@ export function generate(seed: number, props: StilProps): Task {
 }
 
 export function gesteckt(task: Task, werte: number[]): string {
-  return alsSatz(werte.map((i) => task.karten[i] ?? ""));
+  return alsSatz(
+    werte.map((i) => task.karten[i] ?? ""),
+    task.plan,
+    task.zeit,
+    task.ziel,
+  );
 }
 
 export function check(task: Task, answer: Answer): boolean {
   if (task.modus !== "ordnen") return answer.werte[0] === task.richtig;
-  return answer.werte.length === task.karten.length && task.saetze.includes(gesteckt(task, answer.werte));
+  return task.saetze.includes(gesteckt(task, answer.werte));
 }
 
 export function solution(task: Task): Answer {
-  if (task.modus !== "ordnen") return { werte: [task.richtig] };
-  const rest = task.karten.map((k, i) => ({ k, i }));
-  const teile = (task.saetze[0] as string).slice(0, -1);
-  const werte: number[] = [];
-  let offen = teile;
-  while (offen) {
-    const t = rest.find((r) => offen === r.k || offen.startsWith(`${r.k} `));
-    if (!t) break;
-    werte.push(t.i);
-    rest.splice(rest.indexOf(t), 1);
-    offen = offen.slice(t.k.length + 1);
-  }
-  return { werte };
+  return { werte: task.modus === "ordnen" ? [...task.folge] : [task.richtig] };
 }
 
 export function wrong(task: Task): Answer {
@@ -274,7 +289,7 @@ const werteVon = (t: Task) => ({
   praet: t.plan.praet,
   nomen: t.plan.nomen,
   verb: t.plan.verbB,
-  nomenB: t.plan.nomenB,
+  nomenb: t.plan.nomenB,
   agent: t.plan.agent,
   subjekt: t.plan.subjekt,
   konj: KONJ[t.zeit],
@@ -293,8 +308,14 @@ export function reason(task: Task, answer: Answer, props: StilProps, _lang?: str
       .join(" ");
   }
   const folge = answer.werte.map((i) => task.karten[i] ?? "");
-  const erste = task.saetze[0] as string;
-  if (!erste.startsWith(`${folge[0]} `)) return meldung(props, `anfang-${task.ziel}`, w);
+  const richtig = task.folge.map((i) => task.karten[i] ?? "");
+  if (folge.length < richtig.length) return meldung(props, "kurz", w);
+  const falle = folge.find((k) => !richtig.includes(k));
+  if (falle) {
+    const zeit = ZEITEN.some((z) => falle === PRAEP[z].toLowerCase() || falle === KONJ[z].toLowerCase());
+    return meldung(props, `${zeit ? "zeit" : "kasus"}-${task.ziel}`, w);
+  }
+  if (folge[0] !== richtig[0]) return meldung(props, `anfang-${task.ziel}`, w);
   return meldung(props, `folge-${task.ziel}`, w);
 }
 
@@ -318,10 +339,10 @@ export function describe(task: Task, props: StilProps, _lang: string): { task: s
 }
 
 export const about = {
-  task: "Verbalstil und Nominalstil: Je nach Aufgabe wählt das Kind den Satz im gesuchten Stil, wählt die richtige Umformung eines Satzes aus vier Angeboten oder setzt die Umformung aus Karten zusammen, dann drückt es „Prüfen“.",
+  task: "Verbalstil und Nominalstil: Je nach Aufgabe wählt das Kind den Satz im gesuchten Stil, wählt die richtige Umformung eines Satzes aus vier Angeboten oder setzt die Umformung aus Karten zusammen (zwei Karten haben eine falsche Form und bleiben liegen), dann drückt es „Prüfen“.",
   answer: "Ein gewählter Satz oder die Karten in der Reihenfolge des Satzes.",
   correct:
-    "Im Nominalstil tragen Nomen die Handlung (nach der Landung des Flugzeugs erfolgte seine Prüfung), im Verbalstil Verben (nachdem das Flugzeug gelandet war, prüfte es der Techniker). Wer handelt, steht beim Nomen im Genitiv. Die Zeit (nach, vor, während) bleibt beim Umformen gleich.",
+    "Im Nominalstil tragen Nomen die Handlung (nach der Landung des Flugzeugs erfolgte seine Prüfung durch den Techniker), im Verbalstil Verben (nachdem das Flugzeug gelandet war, prüfte es der Techniker). Bei Verben ohne Akkusativobjekt steht die handelnde Person oder Sache beim Nomen im Genitiv. Trifft die Handlung jemanden, steht dieser im Genitiv oder als „sein/ihr“ und die handelnde Person nach „durch“. Die Zeit bleibt beim Umformen gleich.",
   mistakes: [
     "Beim Umformen den Genitiv vergessen oder den falschen Fall gewählt.",
     "Die Zeit verschoben (nach statt während).",

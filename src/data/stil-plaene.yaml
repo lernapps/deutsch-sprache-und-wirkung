@@ -72,11 +72,11 @@
   nomen: Start
   nomenDat: dem Start
   nomenGen: des Starts
-  agent: die Techniker
-  agentGen: der Techniker
-  agentAkk: die Techniker
+  agent: der Funker
+  agentGen: des Funkers
+  agentAkk: den Funker
   verbB: überwachen
-  praetB: überwachten
+  praetB: überwachte
   praetBSg: überwachte
   nomenB: Überwachung
 - id: flugzeug
@@ -129,11 +129,11 @@
   nomen: Ankunft
   nomenDat: der Ankunft
   nomenGen: der Ankunft
-  agent: die Herbergsleute
-  agentGen: der Herbergsleute
-  agentAkk: die Herbergsleute
+  agent: der Herbergsvater
+  agentGen: des Herbergsvaters
+  agentAkk: den Herbergsvater
   verbB: begrüßen
-  praetB: begrüßten
+  praetB: begrüßte
   praetBSg: begrüßte
   nomenB: Begrüßung
 - id: zeuge
@@ -186,11 +186,11 @@
   nomen: Aufbruch
   nomenDat: dem Aufbruch
   nomenGen: des Aufbruchs
-  agent: die Reporter
-  agentGen: der Reporter
-  agentAkk: die Reporter
+  agent: der Reporter
+  agentGen: des Reporters
+  agentAkk: den Reporter
   verbB: beobachten
-  praetB: beobachteten
+  praetB: beobachtete
   praetBSg: beobachtete
   nomenB: Beobachtung
 - id: roboter
@@ -251,3 +251,79 @@
   praetB: kontrollierte
   praetBSg: kontrollierte
   nomenB: Kontrolle
+- id: bus
+  zeiten: vor nach
+  genus: m
+  subjekt: der Bus
+  subjektGen: des Busses
+  subjektAkk: den Bus
+  ort: vom Hof
+  praet: abfuhr
+  pqp: abgefahren war
+  nomen: Abfahrt
+  nomenDat: der Abfahrt
+  nomenGen: der Abfahrt
+  agent: der Fahrer
+  agentGen: des Fahrers
+  agentAkk: den Fahrer
+  verbB: kontrollieren
+  praetB: kontrollierte
+  praetBSg: kontrollierte
+  nomenB: Kontrolle
+- id: schueler
+  zeiten: waehrend
+  genus: m
+  subjekt: der Schüler
+  subjektGen: des Schülers
+  subjektAkk: den Schüler
+  ort: am Tisch
+  praet: arbeitete
+  pqp: gearbeitet hatte
+  nomen: Arbeit
+  nomenDat: der Arbeit
+  nomenGen: der Arbeit
+  agent: der Lehrer
+  agentGen: des Lehrers
+  agentAkk: den Lehrer
+  verbB: beobachten
+  praetB: beobachtete
+  praetBSg: beobachtete
+  nomenB: Beobachtung
+- id: mannschaft
+  zeiten: waehrend
+  genus: f
+  subjekt: die Mannschaft
+  subjektGen: der Mannschaft
+  subjektAkk: die Mannschaft
+  ort: in der Halle
+  praet: trainierte
+  pqp: trainiert hatte
+  nomen: Training
+  nomenDat: dem Training
+  nomenGen: des Trainings
+  agent: der Reporter
+  agentGen: des Reporters
+  agentAkk: den Reporter
+  verbB: beobachten
+  praetB: beobachtete
+  praetBSg: beobachtete
+  nomenB: Beobachtung
+- id: hamster
+  zeiten: waehrend nach
+  genus: m
+  subjekt: der Hamster
+  subjektGen: des Hamsters
+  subjektAkk: den Hamster
+  ort: im Käfig
+  praet: schlief
+  pqp: geschlafen hatte
+  nomen: Schlaf
+  nomenDat: dem Schlaf
+  nomenGen: des Schlafs
+  agent: der Tierarzt
+  agentGen: des Tierarztes
+  agentAkk: den Tierarzt
+  verbB: untersuchen
+  praetB: untersuchte
+  praetBSg: untersuchte
+  nomenB: Untersuchung
