@@ -20,8 +20,8 @@
             grund: "Bei einer Vollnarkose schläft der ganze Mensch. Hier bleibt die Patientin wach.",
           }
         - {
-            wort: "Impfung",
-            grund: "Eine Impfung schützt vor einer Krankheit. Sie macht den Finger nicht unempfindlich.",
+            wort: "Anamnese",
+            grund: "Die Anamnese ist das Gespräch über Beschwerden und frühere Krankheiten. Sie betäubt nichts.",
           }
 - id: wasser
   kern: { wort: Pfütze, art: nomen }
