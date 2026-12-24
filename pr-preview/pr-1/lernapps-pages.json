@@ -88,6 +88,28 @@
       "competencies": [
         "sach-und-beziehungsebene"
       ]
+    },
+    {
+      "path": "beeinflussen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nachricht-und-kommentar",
+        "deutsch/rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "beeinflussen/woerter/",
+      "title": "Wörter, die färben",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "beeinflussen/saetze/",
+      "title": "Sätze, die lenken",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
     }
   ]
 }
