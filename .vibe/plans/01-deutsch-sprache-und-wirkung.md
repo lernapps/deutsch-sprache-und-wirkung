@@ -186,7 +186,7 @@ page, which a link. -->
       Creator: Orchestrator (an Stelle des Creators): Ja, die anderen Seiten folgen diesem Muster. Die korrigierte Fassung bei der Gesamtprüfung von beiden Prüfern noch einmal sehen lassen.
 - [x] Kapitel stil: Wiederholung, erkennen, fachsprache (Regler aus E25, zwei Instanzen)
 - [x] Kapitel wandel: Wiederholung, ursachen (Wortnetz mit Feld ursache), formen
-- [ ] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
+- [x] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
 - [ ] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen
 - [ ] Kapitel beeinflussen: Wiederholung, woerter (Feld wertung), saetze (Regler mit Bauplan, zuletzt)
 - [ ] Kapitel abwertung: muster, vermeiden

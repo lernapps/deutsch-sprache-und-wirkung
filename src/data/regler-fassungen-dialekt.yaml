@@ -1,0 +1,99 @@
+# Dialekt (1) bis Standardsprache (5). Merkmale nach Atlas zur deutschen Alltagssprache und DWDS.
+- {
+    botschaft: brot,
+    stufe: 1,
+    text: "Der Paul holt beim Bäcker zwei Weckle.",
+    zuLinks: "der Artikel „Der“ vor dem Namen und das Wort „Weckle“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: brot,
+    stufe: 3,
+    text: "Der Paul holt beim Bäcker zwei Brötchen.",
+    zuLinks: "den Artikel vor dem Namen",
+    zuRechts: "das überregionale Wort „Brötchen“",
+  }
+- {
+    botschaft: brot,
+    stufe: 5,
+    text: "Paul holt beim Bäcker zwei Brötchen.",
+    zuLinks: "-",
+    zuRechts: "überall gebräuchliche Wörter ohne Artikel vor dem Namen",
+  }
+- {
+    botschaft: semmel,
+    stufe: 1,
+    text: "Die Anna hat sich drei Semmeln gekauft.",
+    zuLinks: "der Artikel „Die“ vor dem Namen und das Wort „Semmeln“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: semmel,
+    stufe: 3,
+    text: "Die Anna hat sich drei Brötchen gekauft.",
+    zuLinks: "den Artikel vor dem Namen",
+    zuRechts: "das überregionale Wort „Brötchen“",
+  }
+- {
+    botschaft: semmel,
+    stufe: 5,
+    text: "Anna hat sich drei Brötchen gekauft.",
+    zuLinks: "-",
+    zuRechts: "Standardwörter und kein Artikel vor dem Namen",
+  }
+- {
+    botschaft: apfel,
+    stufe: 1,
+    text: "Wi maakt Appelmoos.",
+    zuLinks: "die niederdeutschen Laute in „maakt“ und „Appelmoos“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: apfel,
+    stufe: 3,
+    text: "Wir machen Appelmus.",
+    zuLinks: "den Laut „pp“ in „Appelmus“",
+    zuRechts: "die Standardformen „wir“ und „machen“",
+  }
+- {
+    botschaft: apfel,
+    stufe: 5,
+    text: "Wir machen Apfelmus.",
+    zuLinks: "-",
+    zuRechts: "die Standardlaute in „machen“ und „Apfelmus“",
+  }
+- {
+    botschaft: regen,
+    stufe: 1,
+    text: "Wegen dem Regen bleibt der Paul daheim.",
+    zuLinks: "„wegen dem“, der Artikel vor dem Namen und „daheim“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: regen,
+    stufe: 3,
+    text: "Wegen des Regens bleibt der Paul daheim.",
+    zuLinks: "den Artikel vor dem Namen und „daheim“",
+    zuRechts: "den Genitiv nach „wegen“",
+  }
+- {
+    botschaft: regen,
+    stufe: 5,
+    text: "Wegen des Regens bleibt Paul zu Hause.",
+    zuLinks: "-",
+    zuRechts: "den Genitiv und überregionale Wörter",
+  }
+- {
+    botschaft: wasser,
+    stufe: 1,
+    text: "Ik drink Water.",
+    zuLinks: "die niederdeutschen Formen „Ik“ und „Water“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: wasser,
+    stufe: 5,
+    text: "Ich trinke Wasser.",
+    zuLinks: "-",
+    zuRechts: "die Standardformen „Ich“ und „Wasser“",
+  }

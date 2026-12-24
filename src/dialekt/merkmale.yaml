@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woran erkennst du einen Dialekt?
+description: Merkmale von Dialekten in Wörtern, Lauten und Grammatik mit der Standardsprache vergleichen.
+competencies: [dialekt]
+scope: |
+  Ein Dialekt ist eine Sprachform einer Region mit eigenen Wörtern, Lauten und Grammatik. Wörter: „Semmel“ (vor allem
+  Bayern), „Schrippe“ (Berlin), „Weck“ oder „Weckle“ (Südwesten), „Rundstück“ (Hamburg, heute selten). Laute: „Water“,
+  „Appel“, „maken“ im Niederdeutschen statt „Wasser“, „Apfel“, „machen“. Grammatik: Von der Mitte Deutschlands nach
+  Süden steht in der Alltagssprache oft der Artikel vor Vornamen („der Simon“). Niederdeutsch ist nach der Europäischen
+  Charta der Regional- oder Minderheitensprachen eine Regionalsprache. Dialekt ist nicht falsch, sondern anders.
+blocks:
+  - type: section
+    id: einstieg
+    title: Beim Bäcker
+    blocks:
+      - type: single-choice
+        id: einstieg-brot
+        text: In Berlin fragt jemand nach einer „Schrippe“. Was bekommt die Person?
+        options:
+          - text: Ein Brötchen.
+            correct: true
+            info: "„Schrippe“ sagt man vor allem in Berlin für ein längliches Brötchen."
+          - text: Eine Scheibe Brot.
+            correct: false
+            info: "Gemeint ist ein kleines Gebäck, keine Scheibe."
+          - text: Ein Stück Kuchen.
+            correct: false
+            info: "Die Schrippe ist nicht süß."
+        explanation: "Dasselbe Gebäck hat je nach Region verschiedene Namen."
+  - type: section
+    id: regel
+    title: Drei Arten von Merkmalen
+    blocks:
+      - type: definition
+        term: Dialekt
+        explanation: Eine Sprachform einer Region mit eigenen Wörtern, Lauten und Grammatik.
+      - type: definition
+        term: Standardsprache
+        explanation: Die Form, die man überall versteht, zum Beispiel in Nachrichten und in Aufsätzen.
+      - type: text
+        text: |
+          **Wörter** unterscheiden sich: „Semmel“ (vor allem Bayern), „Schrippe“ (Berlin), „Weck“ oder „Weckle“
+          (Südwesten), „Rundstück“ (Hamburg, heute selten). Quelle:
+          [Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/brotchen/).
+
+          **Laute** unterscheiden sich: Im Niederdeutschen im Norden sagt man „Water“, „Appel“ und „maken“ statt „Wasser“,
+          „Apfel“ und „machen“. Niederdeutsch ist nach der
+          [Europäischen Charta](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Charta_der_Regional-_oder_Minderheitensprachen)
+          der Regional- oder Minderheitensprachen eine **Regionalsprache**.
+
+          **Grammatik** unterscheidet sich: Von der Mitte Deutschlands nach Süden steht in der Alltagssprache oft der
+          Artikel vor Vornamen: „**der** Simon“, „**die** Anna“
+          ([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)).
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Dialekt ist schlechtes Deutsch.“ Nein. Dialekte haben eigene Regeln und sind keine Fehler. In einem
+              Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: woerter-region
+        text: "Wo sagt man vor allem was?"
+        pairs:
+          - { left: "Semmel", right: "Bayern" }
+          - { left: "Schrippe", right: "Berlin" }
+          - { left: "Weckle", right: "Südwesten (Baden, Schwaben)" }
+          - { left: "Rundstück", right: "Hamburg" }
+        explanation: "Die Gebiete sind Schwerpunkte, keine festen Grenzen."
+      - type: matching
+        id: laute-standard
+        text: "Niederdeutsch und Standardsprache: Ordne zu."
+        pairs:
+          - { left: "Water", right: "Wasser" }
+          - { left: "Appel", right: "Apfel" }
+          - { left: "maken", right: "machen" }
+        distractors: ["waschen", "Ampel"]
+        explanation: "Nur die Laute sind anders: t statt ss, pp statt pf, k statt ch."
+      - type: multiple-choice
+        id: merkmale-satz
+        text: "Welche regionalen Merkmale hat der Satz „Die Anna hat beim Bäcker drei Weckle geholt“?"
+        options:
+          - text: Ein Artikel vor dem Vornamen
+            correct: true
+            info: "„die Anna“ ist vor allem in der Mitte und im Süden üblich."
+          - text: Ein regionales Wort
+            correct: true
+            info: "„Weckle“ steht für Brötchen, im Südwesten."
+          - text: Ein anderer Laut wie in „Water“
+            correct: false
+            info: "Im Satz steht keine solche Lautform."
+          - text: Ein Rechtschreibfehler
+            correct: false
+            info: "Alles ist richtig geschrieben, es ist nur regional."
+        explanation: "Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist."
+      - type: single-choice
+        id: laut-probe
+        text: "Jemand hört „Water“. Welches Merkmal ist das?"
+        options:
+          - text: Ein Lautmerkmal
+            correct: true
+            info: "Der Laut ist anders (t statt ss), das Wort ist dasselbe wie „Wasser“."
+          - text: Ein Wortmerkmal
+            correct: false
+            info: "Es ist kein anderes Wort wie „Schrippe“, nur anders ausgesprochen."
+          - text: Ein Grammatikmerkmal
+            correct: false
+            info: "Am Satzbau und an den Formen ändert sich nichts."
+        explanation: "Frag: Ist es ein anderes Wort, ein anderer Laut oder ein anderer Bau?"

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dialekt und Standardsprache
+summary: Merkmale von Dialekten beschreiben und passend zur Situation sprechen.
+pages: [wiederholung, merkmale, passend]

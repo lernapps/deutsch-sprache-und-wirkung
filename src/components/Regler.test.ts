@@ -2,6 +2,7 @@
 /// <reference types="vite-plus/client" />
 import { describe, expect, it } from "vite-plus/test";
 import { parse } from "yaml";
+import dialektRoh from "../data/regler-fassungen-dialekt.yaml?raw";
 import fachRoh from "../data/regler-fassungen-fach.yaml?raw";
 import stilRoh from "../data/regler-fassungen-stil.yaml?raw";
 import paareRoh from "../data/regler-polpaare.yaml?raw";
@@ -12,6 +13,7 @@ const texte = parse(texteRoh) as ReglerProps["texte"];
 const saetze: [string, Fassung[]][] = [
   ["verbal-nominal", parse(stilRoh)],
   ["alltag-fach", parse(fachRoh)],
+  ["dialekt-standard", parse(dialektRoh)],
 ];
 const seeds = Array.from({ length: 500 }, (_, i) => i + 1);
 

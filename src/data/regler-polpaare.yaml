@@ -9,3 +9,8 @@
   rechts: "Fachsprache"
   linksSatz: "So redest du mit Freunden."
   rechtsSatz: "So steht es in einem Fachbuch oder Arztbericht."
+- id: "dialekt-standard"
+  links: "Dialekt"
+  rechts: "Standardsprache"
+  linksSatz: "Mit Wörtern, Lauten und Grammatik einer Region."
+  rechtsSatz: "Überall verständlich."
