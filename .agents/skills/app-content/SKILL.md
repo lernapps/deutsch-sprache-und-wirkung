@@ -5,59 +5,56 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Bauauftrag: lernapps/apps#1501 „Sprache und Wirkung“, Epic #488. Gemeinsame Konzepte: Branch `konzepte/deutsch` von
+lernapps/app-templates.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch als Muttersprache, Richtstufe 9-10. Keine Klassenstufe in Texten, Titeln oder README. Orientierung: die
+Lernlandkarte (lernapps.net/apps/map/deutsch/), kein Lehrplan.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Strang `deutsch/sprache`, je Seite genau ein Baustein. Kapitel: `wandel` (sprachwandel), `dialekt` (dialekt), `stil`
+(nominalstil-und-verbalstil, fachsprache), `ebenen` (sach-und-beziehungsebene), `beeinflussen`
+(manipulation-durch-sprache), `abwertung` (diskriminierende-sprache). Wortlaut der „Ich kann …“-Sätze: die Karte.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Kapitel mit Wiederholungsseite (`recap`, höchstens zwei Fragen) für fremde Voraussetzungen, dann Lernseiten.
+Jede Lernseite: `einstieg` (Ratefrage zu einem Beispiel), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler,
+Probe), `uebung` (mindestens vier Übungen, von leicht zu schwer), am Kapitelende `selbst` (open-task mit
+Checkliste und Musterlösung). `scope` in app.yaml und auf jeder Seite.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Du-Anrede, einfache Sprache. Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar:
+Verbalstil, Nominalstil, Sachebene, Beziehungsebene, Fachsprache, Dialekt, Umgangssprache, Standardsprache,
+beschönigendes Wort, Schlagwort, suggestive Frage, Klischee. KMK-Fachausdrücke (Nomen, Verb, Subjekt, Genitiv).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Zuordnen, urteilen mit Grund, umformen (generiert, `Stil`), ordnen (`Regler`), Steckbrief (`Wortnetz`), zwei Ebenen
+(`ZweiEbenen`), eigene Umschreibung (`open-task`). Komponenten: `src/components/`, Daten `src/data/`, Kindertexte
+als Daten. Kein Generator erfindet Fakten; Generiertes prüft ein Test an allen Bauplänen.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Keine Bilder. Wenn doch, selbst gezeichnet mit alt-Text.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Fakten zu Sprachwandel und Dialekt nur aus geöffneten Quellen (DWDS, Atlas zur deutschen Alltagssprache, Europäische
+Charta, Amtliches Regelwerk), mit Link auf der Seite. Alte Texte nur gemeinfrei mit Quelle.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `app.yaml` eintragen, Daten nach `src/data/`,
+`npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Regeln des Epics (Nachtrag 5): richtige Option nicht immer an derselben Stelle; gleich viele Optionen; Generator
+  nimmt jede richtige Variante an; nichts vormarkiert.
+- Beispiele, die eine Regel erklären, sind alltäglich; Absurdes nur in generierten Übungen (etwa 1 von 7).
+- Keine Schimpfwörter oder abwertenden Bezeichnungen, auch nicht als Beispiel; erfundene Gruppen.
