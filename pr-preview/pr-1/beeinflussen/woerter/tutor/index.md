@@ -57,9 +57,8 @@ Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
 
 - **Schlagwort**: Ein großes Wort wie „Freiheit“ oder „Chaos“, das Gefühle weckt, aber wenig genau sagt.
 
-**Aufwertend oder beschönigend:** „Seniorenresidenz“, „Preisanpassung“. **Neutral:** „Altersheim“,
-„Preiserhöhung“. **Abwertend:** „Bruchbude“, „Gequatsche“. Quelle:
-[DWDS](https://www.dwds.de/).
+**Aufwertend oder beschönigend:** „Domizil“. **Neutral:** „Wohnung“, „Auto“. **Abwertend:** „Klapperkiste“.
+Quelle: [DWDS](https://www.dwds.de/).
 
 **Merke: Merke: die Probe**
 
@@ -71,9 +70,18 @@ Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
 
 - Aufgabe `wertung-netz` (unten)
 
+**Beispiel: Vorsicht, typischer Fehler**
+
+Ein langes oder fremdes Wort ist noch keine Beschönigung: „Mülldeponie“ ist nüchtern. Beschönigend ist es erst,
+wenn es etwas Unangenehmes verdeckt. **Gegenbeispiel:** „Der Bus fährt um acht.“ färbt nichts.
+
 - Aufgabe `euphemismus-klartext` (unten)
 
 - Aufgabe `schlagwoerter` (unten)
+
+### Nüchtern gesagt
+
+- Aufgabe `aushang` (unten)
 
 ### Aufgabe einstieg-preis
 
@@ -109,21 +117,34 @@ Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
 
 ### Aufgabe euphemismus-klartext
 
-- Aufgabe: Was steckt dahinter? Ordne dem färbenden Wort das nüchterne zu.
+- Aufgabe: Neue Fälle: Was steckt dahinter? Ordne dem färbenden Ausdruck den nüchternen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Minuswachstum – Schrumpfung; freisetzen – entlassen; Preisanpassung – Preiserhöhung; Seniorenresidenz – Altersheim
+- Lösung: Entsorgungspark – Mülldeponie; eine Nullrunde beim Lohn – keine Lohnerhöhung; thermische Verwertung – Verbrennung von Abfall; Stellen abbauen – Menschen verlieren ihre Arbeit
 - Erklärung: Das nüchterne Wort sagt, was wirklich geschieht.
 - Link: [../?via=tutor#euphemismus-klartext](../?via=tutor#euphemismus-klartext)
 
 ### Aufgabe schlagwoerter
 
-- Aufgabe: Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Wählt die Liste Sonne! Am Freitag öffnet das Wahllokal um acht Uhr.“
+- Aufgabe: Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit: Die Liste Sonne will den Eintritt ins Freibad senken.“
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gerechtigkeit – Ein großes Wort, das offenlässt, was gemeint ist.
-  - ✓ Fortschritt – Fast jeder will Fortschritt, aber was genau versprochen wird, bleibt offen.
-  - ✗ Wahllokal – Das ist eine Sache, die man genau benennen kann.
-  - ✗ Freitag – Eine Zeitangabe, nüchtern.
-- Lösung: Gerechtigkeit; Fortschritt
+  - ✗ Eintritt – Ein Eintrittspreis lässt sich genau benennen.
+  - ✗ senken – Es sagt genau, was geschehen soll.
+  - ✗ Freibad – Ein bestimmter Ort.
+- Lösung: Gerechtigkeit
 - Erklärung: Frag: Kann ich genau sagen, was das Wort verspricht?
 - Link: [../?via=tutor#schlagwoerter](../?via=tutor#schlagwoerter)
+
+### Aufgabe aushang
+
+- Aufgabe: Ein Aushang: „Liebe Gäste, unser Wohlfühlbad optimiert sein Angebot: Ab Mai passen wir die Preise an und verschlanken die Öffnungszeiten.“ Schreib ihn nüchtern und erkläre, welches Wort was verdeckt hat.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Meine Fassung sagt, dass es teurer wird. Quelle: [/beeinflussen/woerter/#regel](../../../beeinflussen/woerter/#regel)
+  - P2 (Inhalt) Meine Fassung sagt, dass das Bad kürzer geöffnet ist. Quelle: [/beeinflussen/woerter/#regel](../../../beeinflussen/woerter/#regel)
+  - P3 (Inhalt) Ich habe zu mindestens zwei Ausdrücken erklärt, was sie verdecken. Quelle: [/beeinflussen/woerter/#regel](../../../beeinflussen/woerter/#regel)
+  - P4 (Form) Meine Fassung wertet nicht selbst ab.
+- Musterantwort: „Ab Mai kostet der Eintritt mehr, und das Schwimmbad ist kürzer geöffnet.“ „Optimiert sein Angebot“ klingt nach Verbesserung, „passen an“ verdeckt die Erhöhung, „verschlanken“ verdeckt die Kürzung.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#aushang](../?via=tutor#aushang)

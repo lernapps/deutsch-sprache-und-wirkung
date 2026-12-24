@@ -122,8 +122,8 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Fachwort – „Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin.
   - ✓ Nominalstil – Das Nomen „Wundversorgung“ trägt die Handlung, „erfolgt“ sagt wenig.
-  - ✗ Umgangssprache – Im Satz steht kein Wort wie „hab“ oder „rum“.
-  - ✗ Eine Frage an die Leser – Der Satz fragt nichts, er stellt fest.
+  - ✗ Passiv – „erfolgt“ ist kein Passiv: Es fehlt „wird“ mit einem Partizip.
+  - ✗ Unpersönlicher Satz mit „man“ – Das Wort „man“ kommt nicht vor.
 - Lösung: Ein Fachwort; Nominalstil
 - Erklärung: Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz.
 - Link: [../?via=tutor#merkmale-bericht](../?via=tutor#merkmale-bericht)
@@ -135,8 +135,8 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Passiv – „werden gelagert“ ist Passiv: Wer lagert, bleibt offen.
   - ✓ Unpersönlicher Satz mit „man“ – „Man entnimmt“ nennt niemanden Bestimmtes.
-  - ✗ Ich-Erzählung – Es gibt kein „ich“.
-  - ✗ Ausrufe und Wertungen – Der Text stellt nur fest.
+  - ✗ Lange Zusammensetzungen aus Fachwörtern – „Proben“, „Grad“ und „Messung“ sind keine langen Zusammensetzungen.
+  - ✗ Nominalstil mit „erfolgt“ – Hier tragen die Verben „lagern“ und „entnehmen“ die Handlung.
 - Lösung: Passiv; Unpersönlicher Satz mit „man“
 - Erklärung: Fachtexte beschreiben oft Vorgänge, ohne zu sagen, wer sie ausführt.
 - Link: [../?via=tutor#merkmale-labor](../?via=tutor#merkmale-labor)

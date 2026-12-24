@@ -49,14 +49,14 @@ Verallgemeinerung, Klischee, Tiervergleich und Spott erkennen und zwischen Perso
 
 ### Die aus der Parallelklasse
 
-- Aufgabe `einstieg-parallel` (unten)
-
-### So erkennst du Abwertung
-
 In diesem Kapitel kommen **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor Nebelhorn und
 die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung oft an Herkunft,
 Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen zu
 benachteiligen.
+
+- Aufgabe `einstieg-parallel` (unten)
+
+### So erkennst du Abwertung
 
 - **Diskriminierende Sprache**: Sprache, die Menschen abwertet, weil sie zu einer Gruppe gehören.
 
@@ -66,26 +66,26 @@ benachteiligen.
 sollen: „Chorsänger sind eitel“), **abwertender Vergleich**
 („benehmen sich wie Gänse“), **Spott über Merkmale**, **verkleinern** („ihr Kleinen mit eurem Meinchen“).
 
-- Aufgabe `muster-zuordnen` (unten)
-
 **Merke: Merke: die Probe**
 
 1. **Person oder Gruppe?** Geht es um eine Tat oder um alle?
 2. **Beschreiben oder werten?** „Er kam zu spät.“ beschreibt. „Typisch für die!“ wertet.
 3. Würdest du es **gern hören**, wenn man so über deine Gruppe redet?
 
+### Übung
+
+- Aufgabe `muster-zuordnen` (unten)
+
 **Beispiel: Vorsicht, typischer Fehler**
 
 „Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern bei der Verteilung geschummelt.“ ist Kritik an
 einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung.
 
-### Übung
-
 - Aufgabe `person-oder-gruppe` (unten)
 
-- Aufgabe `klischee-probe` (unten)
-
 - Aufgabe `stufen-ordnen` (unten)
+
+- Aufgabe `klischee-probe` (unten)
 
 ### Aufgabe einstieg-parallel
 
@@ -94,17 +94,17 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Aus einem Vorfall wird ein Urteil über alle. – „immer“ und „die“ machen aus einzelnen Menschen eine starre Gruppe.
   - ✗ Man darf über ein verlorenes Spiel nicht reden. – Über das Spiel darf man sprechen.
-  - ✗ Der Satz nennt das Ergebnis des Spiels nicht. – Die Länge ist nicht das Problem.
+  - ✗ Der Satz nennt das Ergebnis des Spiels nicht. – Das Ergebnis fehlt, aber das ist nicht das Problem.
 - Lösung: Aus einem Vorfall wird ein Urteil über alle.
 - Erklärung: Wer alle meint, trifft auch die, die gar nichts getan haben.
 - Link: [../?via=tutor#einstieg-parallel](../?via=tutor#einstieg-parallel)
 
 ### Aufgabe muster-zuordnen
 
-- Aufgabe: Welches Muster steckt im Satz?
+- Aufgabe: Neue Sätze: Welches Muster steckt darin? Einer ist keine Abwertung.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Die Leute vom FC Wolkenkuckucksheim sind doch alle gleich.“ – Verallgemeinerung; „Die vom Chor Nebelhorn sind eine Herde Schafe.“ – abwertender Tiervergleich; „Na, ihr Zwerge, habt ihr auch schon ein Meinchen?“ – Verkleinern; „Zorkianer mit ihren Fühlern, so was Komisches!“ – Spott über ein Merkmal; „Chorsänger sind eitel.“ – Klischee
-- Erklärung: Allen gemeinsam: Sie treffen eine Gruppe als Ganzes.
+- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung; „Zorkianer sind geizig, das liegt denen im Blut.“ – Klischee; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
+- Erklärung: Der letzte Satz beschreibt eine Tat zu einer Zeit. Die anderen schreiben einer Gruppe etwas zu oder machen sie klein.
 - Link: [../?via=tutor#muster-zuordnen](../?via=tutor#muster-zuordnen)
 
 ### Aufgabe person-oder-gruppe
@@ -120,6 +120,14 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 - Erklärung: Entscheidend sind Zeitbezug, Tat und ob eine Eigenschaft für alle behauptet wird.
 - Link: [../?via=tutor#person-oder-gruppe](../?via=tutor#person-oder-gruppe)
 
+### Aufgabe stufen-ordnen
+
+- Aufgabe: Ordne von sachlich (oben) zu abwertend (unten).
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. „Eine Person aus dem Chor Nebelhorn hat gestern den Einsatz verpasst.“, 2. „Die vom Chor Nebelhorn haben gestern schief gesungen.“, 3. „Die vom Chor Nebelhorn singen immer schief.“, 4. „Die vom Chor Nebelhorn sind alle Jaulbojen.“
+- Erklärung: Von einer Tat einer Person über alle an einem Tag bis zu „immer“ und zum abwertenden Wort.
+- Link: [../?via=tutor#stufen-ordnen](../?via=tutor#stufen-ordnen)
+
 ### Aufgabe klischee-probe
 
 - Aufgabe: Schwer: Welcher Satz legt Menschen auf ein starres Bild fest?
@@ -131,11 +139,3 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 - Lösung: „Von Zork? Dann kochst du sicher wunderbar!“
 - Erklärung: Positive Klischees legen Menschen auch fest.
 - Link: [../?via=tutor#klischee-probe](../?via=tutor#klischee-probe)
-
-### Aufgabe stufen-ordnen
-
-- Aufgabe: Ordne von sachlich (oben) zu abwertend (unten).
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Ein Spieler vom FC Wolkenkuckucksheim hat gestern gefoult.“, 2. „Die Spieler vom FC Wolkenkuckucksheim haben gestern hart gespielt.“, 3. „Die vom FC Wolkenkuckucksheim foulen immer.“, 4. „Die vom FC Wolkenkuckucksheim sind alle Grobiane.“
-- Erklärung: Von einer Tat einer Person über alle an einem Tag bis zu „immer“ und zum abwertenden Wort.
-- Link: [../?via=tutor#stufen-ordnen](../?via=tutor#stufen-ordnen)

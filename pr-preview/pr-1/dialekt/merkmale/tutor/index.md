@@ -124,15 +124,22 @@ Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
   - ✓ Ein Artikel vor dem Vornamen – „die Anna“ ist vor allem in der Mitte und im Süden üblich.
   - ✓ Ein regionales Wort – „Weckle“ steht für Brötchen, im Südwesten.
   - ✗ Ein anderer Laut wie in „Water“ – Im Satz steht keine solche Lautform.
-  - ✗ Ein Rechtschreibfehler – Alles ist richtig geschrieben, es ist nur regional.
+  - ✗ Eine regionale Verbform – „hat geholt“ ist überall üblich.
 - Lösung: Ein Artikel vor dem Vornamen; Ein regionales Wort
 - Erklärung: Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist.
 - Link: [../?via=tutor#merkmale-satz](../?via=tutor#merkmale-satz)
 
 ### Aufgabe art-neu
 
-- Aufgabe: Neue Fälle: Welche Art von Merkmal ist das?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Schipp“ statt „Schiff“ (niederdeutsch) – Laut; „Sonnabend“ statt „Samstag“ – Wort; „Du bist größer wie ich.“ – Grammatik
-- Erklärung: Frag: Ist es ein anderes Wort, ein anderer Laut oder ein anderer Bau?
+- Aufgabe: Neue Fälle: Bei welchen Paaren liegt der Unterschied im Laut?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Dag“ und „Tag“ – Dasselbe Wort, anderer Anfangslaut.
+  - ✗ „Sonnabend“ und „Samstag“ – Zwei verschiedene Wörter.
+  - ✗ „größer wie“ und „größer als“ – Das ist Grammatik: der Bau des Vergleichs.
+  - ✓ „Pott“ und „Topf“ – Dasselbe Wort mit anderen Lauten.
+  - ✗ „Erdapfel“ und „Kartoffel“ – Zwei verschiedene Wörter für dieselbe Sache.
+  - ✓ „Schipp“ und „Schiff“ – „pp“ statt „ff“.
+- Lösung: „Dag“ und „Tag“; „Pott“ und „Topf“; „Schipp“ und „Schiff“
+- Erklärung: Frag: Ist es dasselbe Wort mit anderem Klang, ein anderes Wort oder ein anderer Bau?
 - Link: [../?via=tutor#art-neu](../?via=tutor#art-neu)

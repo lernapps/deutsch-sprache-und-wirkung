@@ -74,6 +74,8 @@ Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
 
 - Aufgabe `formen-zuordnen` (unten)
 
+- Aufgabe `formen-art` (unten)
+
 - Aufgabe `standard-wahl` (unten)
 
 ### Früher und heute
@@ -100,18 +102,33 @@ Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
   - ✓ „daß“ mit ß – Die Rechtschreibreform (beschlossen 1996, gültig seit 1998) schreibt „dass“.
   - ✓ „dessen Töchter waren alle schön“ als Wortstellung – Heute stünde das Verb am Ende: „dessen Töchter alle schön waren“.
   - ✗ „die Sonne selber“ – „selber“ sagt man auch heute, vor allem im Gespräch.
-  - ✗ „schön“ – Das Wort sieht heute genauso aus.
+  - ✗ „die Sonne“ mit dem Artikel „die“ – Der Artikel ist heute derselbe.
 - Lösung: „daß“ mit ß; „dessen Töchter waren alle schön“ als Wortstellung
 - Erklärung: Alte Texte unterscheiden sich in Schreibung, Satzbau und Formen.
 - Link: [../?via=tutor#alt-merkmale](../?via=tutor#alt-merkmale)
 
 ### Aufgabe formen-zuordnen
 
-- Aufgabe: Neue Fälle: Ordne der alten oder umgangssprachlichen Form die heutige Standardform zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: er molk die Kuh – er melkte die Kuh; trotz dem Lärm – trotz des Lärms; der Hut von dem Lehrer – der Hut des Lehrers; im Jahre 1900 ward es kalt – im Jahr 1900 wurde es kalt
+- Aufgabe: Neue Fälle: Welche Formen sind heutige Standardsprache? Die anderen sind alt oder umgangssprachlich.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ trotz des Lärms – Nach „trotz“ steht in der Standardsprache meist der Genitiv.
+  - ✗ der Hut von dem Lehrer – Umgangssprachlich. Standard: „der Hut des Lehrers“.
+  - ✗ er ward müde – Alt. Heute: „er wurde müde“.
+  - ✓ sie melkte die Kuh – Heute üblich, neben dem älteren „molk“.
+  - ✗ meiner Mutter ihr Fahrrad – Umgangssprachlich. Standard: „das Fahrrad meiner Mutter“.
+  - ✓ der Sinn des Textes – Genitiv, Standardsprache.
+- Lösung: trotz des Lärms; sie melkte die Kuh; der Sinn des Textes
 - Erklärung: Manche Formen sind alt, andere nur umgangssprachlich.
 - Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
+
+### Aufgabe formen-art
+
+- Aufgabe: Alt, umgangssprachlich oder heutiger Standard?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: er ward müde – alte Form; dem Lehrer sein Hut – umgangssprachlich; die Farbe des Hauses – heutiger Standard
+- Erklärung: Alte Formen stehen in alten Texten, umgangssprachliche hört man heute im Gespräch.
+- Link: [../?via=tutor#formen-art](../?via=tutor#formen-art)
 
 ### Aufgabe standard-wahl
 

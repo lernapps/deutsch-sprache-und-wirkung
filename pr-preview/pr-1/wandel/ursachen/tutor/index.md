@@ -87,13 +87,13 @@ mehrere Gründe zusammen.
 
 ### Aufgabe einstieg-wort
 
-- Aufgabe: Deine Großeltern sagten „telefonieren“. Warum gibt es heute das Wort „simsen“?
+- Aufgabe: Deine Großeltern sagten „telefonieren“. Warum gibt es heute das Wort „streamen“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil es SMS gibt und man ein Wort dafür brauchte. – Mit der neuen Technik kam die neue Tätigkeit, und die brauchte einen Namen.
+  - ✓ Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte. – Mit der neuen Technik kam die neue Tätigkeit, und die brauchte einen Namen.
   - ✗ Weil „telefonieren“ aus dem Deutschen verschwunden ist. – „telefonieren“ gibt es noch. Beides steht nebeneinander.
-  - ✗ Weil „simsen“ ein uraltes Erbwort ist. – Die SMS gibt es erst seit kurzem, das Wort ist jung.
-- Lösung: Weil es SMS gibt und man ein Wort dafür brauchte.
+  - ✗ Weil „streamen“ ein uraltes Erbwort ist. – Das Abspielen aus dem Netz gibt es erst seit wenigen Jahrzehnten, das Wort ist jung.
+- Lösung: Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte.
 - Erklärung: Neue Wörter entstehen oft, weil es etwas Neues gibt.
 - Link: [../?via=tutor#einstieg-wort](../?via=tutor#einstieg-wort)
 
