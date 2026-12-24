@@ -78,8 +78,8 @@ sollen: „Chorsänger sind eitel“), **abwertender Vergleich**
 
 **Beispiel: Vorsicht, typischer Fehler**
 
-„Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern bei der Verteilung geschummelt.“ ist Kritik an
-einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung.
+„Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern seinen Dienst vergessen.“ ist Kritik an
+einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwertung.
 
 - Aufgabe `person-oder-gruppe` (unten)
 
@@ -89,7 +89,7 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 
 ### Aufgabe einstieg-parallel
 
-- Aufgabe: Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse schummeln immer.“ Was ist das Problem?
+- Aufgabe: Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse drängeln immer.“ Was ist das Problem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Aus einem Vorfall wird ein Urteil über alle. – „immer“ und „die“ machen aus einzelnen Menschen eine starre Gruppe.
@@ -103,7 +103,7 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
 
 - Aufgabe: Neue Sätze: Welches Muster steckt darin? Einer ist keine Abwertung.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung; „Zorkianer sind geizig, das liegt denen im Blut.“ – Klischee; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
+- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung; „Zorkianer können nicht tanzen, das wissen doch alle.“ – Klischee; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
 - Erklärung: Der letzte Satz beschreibt eine Tat zu einer Zeit. Die anderen schreiben einer Gruppe etwas zu oder machen sie klein.
 - Link: [../?via=tutor#muster-zuordnen](../?via=tutor#muster-zuordnen)
 
@@ -115,7 +115,7 @@ einer Tat. Erst wenn daraus „Die sind alle Betrüger“ wird, ist es Abwertung
   - ✓ „Kim hat die Abgabefrist gestern verpasst.“ – Eine Person, eine Tat, ohne Wertung der Person.
   - ✗ „Die Leute aus dem Nachbarort kommen eh nie pünktlich.“ – „die Leute“ und „nie“: Das trifft eine ganze Gruppe.
   - ✓ „In der Gruppe B hat gestern niemand den Müll rausgebracht.“ – Es geht um eine Tat an einem Tag, die man prüfen kann.
-  - ✗ „Typisch Zorkianer: nur an sich denken.“ – „Typisch“ macht aus einer Vermutung eine Eigenschaft der Gruppe.
+  - ✗ „Typisch Zorkianer: nie zuhören.“ – „Typisch“ macht aus einer Vermutung eine Eigenschaft der Gruppe.
 - Lösung: „Kim hat die Abgabefrist gestern verpasst.“; „In der Gruppe B hat gestern niemand den Müll rausgebracht.“
 - Erklärung: Entscheidend sind Zeitbezug, Tat und ob eine Eigenschaft für alle behauptet wird.
 - Link: [../?via=tutor#person-oder-gruppe](../?via=tutor#person-oder-gruppe)
