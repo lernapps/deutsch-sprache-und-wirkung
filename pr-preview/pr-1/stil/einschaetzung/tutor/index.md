@@ -88,6 +88,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe handlungswort der Seite „Stil erkennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe stil-regler der Seite „Stil erkennen“
-- A3: Aufgabe umformen-wahl-nominal der Seite „Sätze umformen“
+- A3: Aufgabe umformen-pruefen-nominal der Seite „Sätze umformen“
 - A4: Aufgabe umformen-ordnen-verbal der Seite „Sätze umformen“
 - A5: Aufgabe fach-netz der Seite „Fachsprache“

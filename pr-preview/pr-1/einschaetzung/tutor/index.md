@@ -96,7 +96,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A8: Aufgabe wann-dialekt der Seite „Wann passt Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe handlungswort der Seite „Stil erkennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe stil-regler der Seite „Stil erkennen“
-- A11: Aufgabe umformen-wahl-nominal der Seite „Sätze umformen“
+- A11: Aufgabe umformen-pruefen-nominal der Seite „Sätze umformen“
 - A12: Aufgabe umformen-ordnen-verbal der Seite „Sätze umformen“
 - A13: Aufgabe fach-netz der Seite „Fachsprache“
 - A14: Aufgabe ebenen-trennen der Seite „Zwei Ebenen in einem Satz“
