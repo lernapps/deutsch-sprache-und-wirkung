@@ -110,6 +110,20 @@
       "competencies": [
         "manipulation-durch-sprache"
       ]
+    },
+    {
+      "path": "abwertung/muster/",
+      "title": "Muster der Abwertung",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/vermeiden/",
+      "title": "Fair formulieren",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
     }
   ]
 }
