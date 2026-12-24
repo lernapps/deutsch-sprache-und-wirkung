@@ -2,3 +2,10 @@
 title: Sprache wandelt sich
 summary: Warum Wörter kommen und gehen und wie sich Grammatik ändert.
 pages: [wiederholung, ursachen, formen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wandel/ursachen/#ursache-netz
+        - /wandel/ursachen/#ursache-netz
+        - /wandel/formen/#standard-wahl
+        - /wandel/formen/#formen-zuordnen

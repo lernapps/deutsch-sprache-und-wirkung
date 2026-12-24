@@ -2,3 +2,11 @@
 title: Nominalstil, Verbalstil, Fachsprache
 summary: Sätze in den anderen Stil umformen und Fachsprache erkennen.
 pages: [wiederholung, erkennen, umformen, fachsprache]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stil/erkennen/#handlungswort
+        - /stil/erkennen/#stil-regler
+        - /stil/umformen/#umformen-wahl-nominal
+        - /stil/umformen/#umformen-ordnen-verbal
+        - /stil/fachsprache/#fach-netz

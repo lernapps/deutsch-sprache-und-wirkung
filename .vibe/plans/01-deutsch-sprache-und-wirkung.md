@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 4 }
 ---
@@ -53,6 +53,10 @@ Lernende erkennen, wie Sprache sich wandelt, wie sie sich nach Region und Fach u
 **Quellen, geöffnet:** Lernlandkarte; DWDS (Seiten erreichbar, Einträge werden je Seite beim Bauen geprüft); atlas-alltagssprache.de (erreichbar). Beim Bauen zu öffnen und noch ungeprüft: Atlas-Karte Brötchen, Europäische Charta der Regional- oder Minderheitensprachen (Niederdeutsch), Grimm-Text (Wikisource gab 429), Amtliches Regelwerk. .vibe/research-deutsch.md aus lernapps/apps: nicht lesbar.
 
 **Fachliches aus dem Checkpoint:** Niederdeutsch wird als Regionalsprache genannt (mit Quelle). Umformpaare behalten den Sinn („seine Begrüßung durch die Möwen“). „Nullwachstum“ nur, wenn DWDS die Wirkung belegt, sonst „Preisanpassung“/„freisetzen“.
+
+**Bildschirme:** alle 25 Lernseiten bei 360 px angesehen, fünf bei 1280 px, ohne Seitenfehler. Offen an der Vorlage: Der Ordnen-Block bricht bei 360 px Sätze Wort für Wort um (schmale Spalte neben den Pfeilen).
+
+**Gesamtprüfung und Fachprüfung (je zwei Durchgänge durch Kind- und Fachprüfer, dann Fable):** behoben u. a. Dialekt-Beispiele ohne Dialektmerkmale, Sprachfehler, mit Stichwort lösbare Regler (jetzt Reihen), aus dem Regeltext abschreibbare Zuordnungen, falsches Deutsch in den Karten (`ortFest`), mehrdeutige Stufen. Offen: falsche Angebote beim Umformen sind teils leicht zu erkennen (Muster vom Orchestrator freigegeben); wenige Satzfamilien in Dialekt-Reihe und Zwei Ebenen; Kapitel 3 und 4 ordnen Einzelsätze statt Absatz und Streitgespräch (Streit als Auswahlaufgabe); Startknopf überspringt die erste Wiederholung (Vorlage). Ungeprüft: Amtliches Regelwerk nicht als Text geöffnet.
 
 ## Explore
 
@@ -192,12 +196,12 @@ page, which a link. -->
 - [x] Kapitel abwertung: muster, vermeiden
 - [x] Vorschau, Prüfer Kind und Fach, Korrekturen, dann Fable-Prüfer und Nachprüfung
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -209,9 +213,9 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.

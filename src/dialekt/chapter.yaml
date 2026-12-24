@@ -2,3 +2,10 @@
 title: Dialekt und Standardsprache
 summary: Merkmale von Dialekten beschreiben und passend zur Situation sprechen.
 pages: [wiederholung, merkmale, passend]
+selfAssessment:
+  pages:
+    - exercises:
+        - /dialekt/merkmale/#merkmale-satz
+        - /dialekt/merkmale/#art-neu
+        - /dialekt/passend/#dialekt-regler
+        - /dialekt/passend/#wann-dialekt

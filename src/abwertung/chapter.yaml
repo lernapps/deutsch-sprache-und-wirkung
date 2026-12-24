@@ -2,3 +2,10 @@
 title: Diskriminierende Sprache
 summary: Abwertende Muster erkennen und fair formulieren.
 pages: [muster, vermeiden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /abwertung/muster/#muster-zuordnen
+        - /abwertung/muster/#person-oder-gruppe
+        - /abwertung/vermeiden/#abwertung-regler
+        - /abwertung/vermeiden/#faire-fassungen

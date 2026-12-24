@@ -45,7 +45,8 @@ Ausdrücke (Nomen, Verb, Subjekt, Genitiv).
 
 Alle Kindertexte der Komponenten stehen in `src/data/meldungen.yaml`.
 
-- `Stil` (eigene Komponente): `wahl` und `ordnen` zu Verbal-/Nominalstil (`erkennen` ist nicht mehr im Einsatz), Sätze aus Bauplänen in
+- `Stil` (eigene Komponente): `wahl` und `ordnen` zu Verbal-/Nominalstil (`erkennen` ist nicht mehr im
+  Einsatz), Sätze aus Bauplänen in
   `src/data/stil-plaene.yaml`.
 - `Regler` (K-13, Kopie aus lernapps/deutsch-zeitung-werbung-film-theater): `einordnen`, `reihe`. `einordnen` erlaubt ±1:
   nur nehmen, wenn alle fünf Stufen vorkommen oder die Sätze zur Einführung dienen, sonst `reihe`. Polpaare in
@@ -74,7 +75,8 @@ Keine Bilder. Wenn doch, selbst gezeichnet mit alt-Text.
 ## Adding a chapter or round
 
 Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` unter `chapters` eintragen, Daten nach
-`src/data/`, für neue Komponentendaten einen Test in `src/components/`, `npx --no -- lernapps check`, committen.
+`src/data/`, für neue Komponentendaten einen Test in `src/components/`, 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen (`chapter.yaml`, wie Skill
+`lernapps-explainer-self-assessment` sagt), `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
