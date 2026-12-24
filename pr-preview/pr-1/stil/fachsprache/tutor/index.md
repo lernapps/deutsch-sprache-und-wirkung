@@ -152,15 +152,15 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
 - Link zu Nummer n: `../?fach-netz=n&via=tutor#fach-netz`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welches Wort passt genau in den Satz? Der Unterarmknochen ist durchgebrochen. Im Arztbericht steht: Es liegt eine ___ vor. Wörter: Verstauchung, Fraktur, Prellung. → Lösung: Fraktur
-  - Nr. 2: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Lokalanästhesie, Vollnarkose, Impfung. → Lösung: Lokalanästhesie
+  - Nr. 2: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Lokalanästhesie, Vollnarkose, Anamnese. → Lösung: Lokalanästhesie
   - Nr. 3: Welches Wort passt genau in den Satz? Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___. Wörter: Sieden, Kondensation, Verdunstung. → Lösung: Verdunstung
   - Nr. 4: Welches Wort passt genau in den Satz? Eine Anleitung sagt genau, in welcher Reihenfolge ein Rechner Schritte ausführt. Das Fachwort dafür heißt ___. Wörter: Algorithmus, Passwort, Speicher. → Lösung: Algorithmus
   - Nr. 5: Welches Wort passt genau in den Satz? Der Unterarmknochen ist durchgebrochen. Im Arztbericht steht: Es liegt eine ___ vor. Wörter: Verstauchung, Prellung, Fraktur. → Lösung: Fraktur
-  - Nr. 6: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Vollnarkose, Impfung, Lokalanästhesie. → Lösung: Lokalanästhesie
+  - Nr. 6: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Vollnarkose, Anamnese, Lokalanästhesie. → Lösung: Lokalanästhesie
   - Nr. 7: Welches Wort passt genau in den Satz? Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___. Wörter: Sieden, Verdunstung, Kondensation. → Lösung: Verdunstung
   - Nr. 8: Welches Wort passt genau in den Satz? Eine Anleitung sagt genau, in welcher Reihenfolge ein Rechner Schritte ausführt. Das Fachwort dafür heißt ___. Wörter: Passwort, Algorithmus, Speicher. → Lösung: Algorithmus
   - Nr. 9: Welches Wort passt genau in den Satz? Der Unterarmknochen ist durchgebrochen. Im Arztbericht steht: Es liegt eine ___ vor. Wörter: Fraktur, Prellung, Verstauchung. → Lösung: Fraktur
-  - Nr. 10: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Vollnarkose, Lokalanästhesie, Impfung. → Lösung: Lokalanästhesie
+  - Nr. 10: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Vollnarkose, Lokalanästhesie, Anamnese. → Lösung: Lokalanästhesie
   - Nr. 11: Welches Wort passt genau in den Satz? Eine Anleitung sagt genau, in welcher Reihenfolge ein Rechner Schritte ausführt. Das Fachwort dafür heißt ___. Wörter: Passwort, Speicher, Algorithmus. → Lösung: Algorithmus
   - Nr. 12: Welches Wort passt genau in den Satz? Der Unterarmknochen ist durchgebrochen. Im Arztbericht steht: Es liegt eine ___ vor. Wörter: Fraktur, Verstauchung, Prellung. → Lösung: Fraktur
   - Nr. 13: Welches Wort passt genau in den Satz? Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___. Wörter: Kondensation, Sieden, Verdunstung. → Lösung: Verdunstung
@@ -170,11 +170,11 @@ Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe.
   - Nr. 17: Welches Wort passt genau in den Satz? Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___. Wörter: Verdunstung, Kondensation, Sieden. → Lösung: Verdunstung
   - Nr. 18: Welches Wort passt genau in den Satz? Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___. Wörter: Verdunstung, Sieden, Kondensation. → Lösung: Verdunstung
   - Nr. 19: Welches Wort passt genau in den Satz? Eine Anleitung sagt genau, in welcher Reihenfolge ein Rechner Schritte ausführt. Das Fachwort dafür heißt ___. Wörter: Speicher, Algorithmus, Passwort. → Lösung: Algorithmus
-  - Nr. 20: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Lokalanästhesie, Impfung, Vollnarkose. → Lösung: Lokalanästhesie
+  - Nr. 20: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Lokalanästhesie, Anamnese, Vollnarkose. → Lösung: Lokalanästhesie
   - Nr. 21: Welches Wort passt genau in den Satz? Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___. Wörter: Kondensation, Verdunstung, Sieden. → Lösung: Verdunstung
   - Nr. 22: Welches Wort passt genau in den Satz? Der Unterarmknochen ist durchgebrochen. Im Arztbericht steht: Es liegt eine ___ vor. Wörter: Prellung, Fraktur, Verstauchung. → Lösung: Fraktur
-  - Nr. 23: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Impfung, Lokalanästhesie, Vollnarkose. → Lösung: Lokalanästhesie
-  - Nr. 24: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Impfung, Vollnarkose, Lokalanästhesie. → Lösung: Lokalanästhesie
+  - Nr. 23: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Anamnese, Lokalanästhesie, Vollnarkose. → Lösung: Lokalanästhesie
+  - Nr. 24: Welches Wort passt genau in den Satz? Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___. Wörter: Anamnese, Vollnarkose, Lokalanästhesie. → Lösung: Lokalanästhesie
 
 ### Aufgabe fach-regler
 
