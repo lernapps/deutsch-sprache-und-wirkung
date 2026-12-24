@@ -1,0 +1,46 @@
+# K-14, Modus einsetzen: Alltagswort und Fachwort bedeuten Ähnliches, das Fachwort ist genauer festgelegt.
+- id: bruch
+  kern: { wort: Knochen, art: nomen }
+  nachbarn: []
+  saetze:
+    - satz: "Der Unterarmknochen ist durchgebrochen. Im Arztbericht steht: Es liegt eine ___ vor."
+      passt: ["Fraktur"]
+      falsch:
+        - { wort: "Prellung", grund: "Bei einer Prellung ist nichts gebrochen, nur das Gewebe ist gequetscht." }
+        - { wort: "Verstauchung", grund: "Bei einer Verstauchung ist ein Gelenk überdehnt, der Knochen bleibt ganz." }
+- id: betaeubung
+  kern: { wort: Spritze, art: nomen }
+  nachbarn: []
+  saetze:
+    - satz: "Nur der Finger wird unempfindlich, die Patientin bleibt wach. Im Bericht steht: Der Finger erhält eine ___."
+      passt: ["Lokalanästhesie"]
+      falsch:
+        - {
+            wort: "Vollnarkose",
+            grund: "Bei einer Vollnarkose schläft der ganze Mensch. Hier bleibt die Patientin wach.",
+          }
+        - {
+            wort: "Impfung",
+            grund: "Eine Impfung schützt vor einer Krankheit. Sie macht den Finger nicht unempfindlich.",
+          }
+- id: wasser
+  kern: { wort: Pfütze, art: nomen }
+  nachbarn: []
+  saetze:
+    - satz: "Eine Pfütze wird langsam zu Wasserdampf, ohne zu kochen. In der Physik heißt das ___."
+      passt: ["Verdunstung"]
+      falsch:
+        - { wort: "Sieden", grund: "Beim Sieden kocht das Wasser. Die Pfütze kocht nicht." }
+        - {
+            wort: "Kondensation",
+            grund: "Bei der Kondensation wird Dampf wieder flüssig. Hier geschieht das Gegenteil.",
+          }
+- id: rechner
+  kern: { wort: Rechner, art: nomen }
+  nachbarn: []
+  saetze:
+    - satz: "Eine Anleitung sagt genau, in welcher Reihenfolge ein Rechner Schritte ausführt. Das Fachwort dafür heißt ___."
+      passt: ["Algorithmus"]
+      falsch:
+        - { wort: "Passwort", grund: "Ein Passwort schützt einen Zugang. Es beschreibt keine Schritte." }
+        - { wort: "Speicher", grund: "Der Speicher bewahrt Daten auf. Er beschreibt keine Schritte." }

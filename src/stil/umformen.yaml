@@ -40,12 +40,10 @@ blocks:
         text: |
           Ein Wort **trägt die Handlung**, wenn es sagt, was geschieht. Das kann ein Verb sein („der Zug **kommt an**“)
           oder ein Nomen („die **Ankunft** des Zuges“).
-      - type: definition
-        term: Verbalstil
-        explanation: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
-      - type: definition
-        term: Nominalstil
-        explanation: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt sachlich, ist aber oft schwerer zu lesen.
+      - type: text
+        text: |
+          Im **Verbalstil** tragen Verben die Handlung, im **Nominalstil** Nomen. Hier formst du von einem in den anderen
+          um.
       - type: table
         caption: Wie wird aus dem Verbalstil der Nominalstil?
         header: [Verbalstil, Nominalstil]

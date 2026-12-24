@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stil erkennen
+description: Verbalstil und Nominalstil unterscheiden und wissen, wann welcher hilft.
+competencies: [nominalstil-und-verbalstil]
+scope: |
+  Im Verbalstil tragen Verben die Handlung, im Nominalstil Nomen, oft mit einem Verb, das wenig sagt („erfolgt“,
+  „kommt zu“). Die Probe: Welches Wort sagt, was geschieht? Nominalstil verdichtet und klingt amtlich, ist aber
+  schwerer zu lesen. Er passt eher für Überschriften, Protokolle und Fachtexte, der Verbalstil für Erklärungen und
+  Anleitungen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Welcher klingt nach Amt?
+    blocks:
+      - type: single-choice
+        id: einstieg-amt
+        text: Welcher Satz klingt eher wie ein Schild im Amt?
+        options:
+          - text: Wenn du fertig bist, gib den Schlüssel ab.
+            correct: false
+            info: "Das klingt wie eine Bitte im Gespräch: „bist“ und „gib“ sind Verben."
+          - text: Nach Abschluss der Arbeit erfolgt die Abgabe des Schlüssels.
+            correct: true
+            info: "Die Nomen „Abschluss“ und „Abgabe“ tragen die Handlung."
+          - text: Sobald du alles erledigt hast, bring den Schlüssel zurück.
+            correct: false
+            info: "Auch hier tragen Verben die Handlung: „erledigt“ und „bring zurück“."
+        explanation: "Beide Sätze meinen dasselbe. Der Unterschied ist, welche Wortart die Handlung trägt."
+  - type: section
+    id: regel
+    title: Zwei Stile
+    blocks:
+      - type: definition
+        term: Verbalstil
+        explanation: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
+      - type: definition
+        term: Nominalstil
+        explanation: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt amtlich, ist aber oft schwerer zu lesen.
+      - type: note
+        title: "Merke: die Probe"
+        blocks:
+          - type: text
+            text: |
+              Frage: **Welches Wort sagt, was geschieht?**
+
+              - Ist es ein Verb („**verdunstet**“), ist es Verbalstil.
+              - Ist es ein Nomen („die **Verdunstung** erfolgt“), ist es Nominalstil. Das Verb daneben sagt dann wenig:
+                **erfolgen, kommen zu, stattfinden, durchführen**.
+
+              Beispiel: „Wir **wählen** am Montag.“ (Verbalstil) und „Die **Wahl** findet am Montag statt.“ (Nominalstil)
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Satz mit vielen Nomen ist nicht gleich Nominalstil. „Der Hund frisst den Knochen.“ hat zwei Nomen,
+              aber „frisst“ sagt, was geschieht. Das ist Verbalstil.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: erkennen-nominal
+        component: Stil
+        props: { modus: erkennen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { werte: [0] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+      - type: vue-component
+        id: erkennen-verbal
+        component: Stil
+        props: { modus: erkennen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { werte: [0] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1] }, seed: 1 }]
+      - type: text
+        text: "Schwerer: Viele Sätze liegen zwischen den beiden Stilen. Schiebe jeden auf seine Stufe."
+      - type: vue-component
+        id: stil-regler
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: verbal-nominal
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-stil }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { werte: [5, 1, 4, 2] }, seed: 1 }]
+          rejected: [{ answer: { werte: [1, 5, 2, 4] }, seed: 1 }]
+      - type: table
+        caption: Wann passt welcher Stil?
+        header: [Nominalstil passt eher, Verbalstil passt eher]
+        rows:
+          - ["Überschrift, Protokoll, Fachtext für Fachleute", "Erklärung, Anleitung, Gespräch"]
+          - ["wenn es kurz und amtlich sein soll", "wenn klar sein soll, wer etwas tut"]
+      - type: single-choice
+        id: wann-nominal
+        text: "Auf der Packung steht die Anleitung: „Vor Inbetriebnahme des Geräts ist die Entfernung der Folie erforderlich.“ Wie kann man sie verständlicher schreiben, ohne den Sinn zu ändern?"
+        options:
+          - text: "Bevor du das Gerät einschaltest, entferne die Folie."
+            correct: true
+            info: "Die Verben „einschaltest“ und „entferne“ sagen klar, was du wann tust."
+          - text: "Nachdem du das Gerät eingeschaltet hast, entferne die Folie."
+            correct: false
+            info: "„Nachdem“ dreht die Reihenfolge um: Die Folie muss vorher ab."
+          - text: "Die Inbetriebnahme und die Entfernung der Folie erfolgen am Gerät."
+            correct: false
+            info: "Das ist noch mehr Nominalstil, und die Reihenfolge geht verloren."
+        explanation: "Für eine Anleitung passt der Verbalstil besser: Er sagt, wer was wann tut."

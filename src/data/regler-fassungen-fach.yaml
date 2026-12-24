@@ -1,0 +1,106 @@
+# Alltagssprache (1) bis Fachsprache (5). Alles erfunden oder Schulwissen.
+- {
+    botschaft: herz,
+    stufe: 1,
+    text: "Dein Herz pumpt die ganze Zeit Blut rum.",
+    zuLinks: "„die ganze Zeit“ und „rum“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: herz,
+    stufe: 3,
+    text: "Das Herz pumpt das Blut durch den Körper.",
+    zuLinks: "den einfachen Wortschatz",
+    zuRechts: "die ruhige, vollständige Aussage ohne Umgangswörter",
+  }
+- {
+    botschaft: herz,
+    stufe: 5,
+    text: "Durch die Kontraktion der Herzmuskulatur wird das Blut in den Kreislauf befördert.",
+    zuLinks: "-",
+    zuRechts: "die Fachwörter „Kontraktion“ und „Herzmuskulatur“, das Passiv und viele Nomen",
+  }
+- {
+    botschaft: erkaeltung,
+    stufe: 1,
+    text: "Ich hab voll den Schnupfen, und mein Hals tut tierisch weh.",
+    zuLinks: "„hab“, „voll“ und „tierisch“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: erkaeltung,
+    stufe: 3,
+    text: "Ich habe Schnupfen und Halsschmerzen.",
+    zuLinks: "die Ich-Form",
+    zuRechts: "ganze Wörter wie „Halsschmerzen“, ohne Umgangswörter",
+  }
+- {
+    botschaft: erkaeltung,
+    stufe: 5,
+    text: "Der Patient zeigt Symptome eines Infekts der oberen Atemwege.",
+    zuLinks: "-",
+    zuRechts: "die Fachwörter „Symptome“, „Infekt“ und „obere Atemwege“",
+  }
+- {
+    botschaft: wetter,
+    stufe: 1,
+    text: "Heute schüttet es wie aus Eimern.",
+    zuLinks: "die bildhafte Wendung „wie aus Eimern“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: wetter,
+    stufe: 3,
+    text: "Heute regnet es stark.",
+    zuLinks: "den einfachen Wortschatz",
+    zuRechts: "die sachliche Aussage ohne Bild",
+  }
+- {
+    botschaft: wetter,
+    stufe: 5,
+    text: "Für heute werden ergiebige Niederschläge prognostiziert.",
+    zuLinks: "-",
+    zuRechts: "„Niederschläge“, „prognostiziert“ und das Passiv",
+  }
+- {
+    botschaft: computer,
+    stufe: 1,
+    text: "Mein Rechner spinnt schon wieder total.",
+    zuLinks: "„spinnt“ und „total“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: computer,
+    stufe: 3,
+    text: "Mein Computer reagiert oft nicht mehr.",
+    zuLinks: "die Ich-Form",
+    zuRechts: "die sachliche Beschreibung",
+  }
+- {
+    botschaft: computer,
+    stufe: 5,
+    text: "Es kommt wiederholt zu einem Systemabsturz aufgrund eines Speicherüberlaufs.",
+    zuLinks: "-",
+    zuRechts: "die Fachwörter „Systemabsturz“ und „Speicherüberlauf“, „es kommt zu“",
+  }
+- {
+    botschaft: goldfisch,
+    stufe: 1,
+    text: "Mein Goldfisch hat null Bock aufs Frühstück.",
+    zuLinks: "„null Bock“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: goldfisch,
+    stufe: 3,
+    text: "Mein Goldfisch will sein Frühstück nicht fressen.",
+    zuLinks: "die Ich-Perspektive",
+    zuRechts: "die sachliche Beschreibung",
+  }
+- {
+    botschaft: goldfisch,
+    stufe: 5,
+    text: "Beim Goldfisch liegt eine Verweigerung der Nahrungsaufnahme vor.",
+    zuLinks: "-",
+    zuRechts: "„Verweigerung der Nahrungsaufnahme“ und das unpersönliche „liegt vor“",
+  }

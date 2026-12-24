@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-sprache-und-wirkung, first version
@@ -181,9 +181,10 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel stil: Wiederholung, erkennen, fachsprache (Regler aus E25, zwei Instanzen)
+      Creator: Orchestrator (an Stelle des Creators): Ja, die anderen Seiten folgen diesem Muster. Die korrigierte Fassung bei der Gesamtprüfung von beiden Prüfern noch einmal sehen lassen.
+- [x] Kapitel stil: Wiederholung, erkennen, fachsprache (Regler aus E25, zwei Instanzen)
 - [ ] Kapitel wandel: Wiederholung, ursachen (Wortnetz mit Feld ursache), formen
 - [ ] Kapitel dialekt: Wiederholung, merkmale, passend (Regler Dialekt-Standard)
 - [ ] Kapitel ebenen: Wiederholung, trennen (ZweiEbenen), stoerungen

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/nominalisierung-grossschreiben
+scope: |
+  Verben und Adjektive, die als Nomen gebraucht werden, schreibt man groß: „ankommen“ wird „das Ankommen“, „schön“ wird
+  „das Schöne“. Man erkennt sie oft an einem Artikel oder an „beim“ und „zum“.
+blocks:
+  - type: text
+    text: |
+      **Großschreibung von Nominalisierungen:** Ich kann Verben und Adjektive, die als Nomen gebraucht werden, erkennen
+      und großschreiben.
+
+      Aus „ankommen“ wird „das **A**nkommen“, aus „schön“ wird „das **S**chöne“. Du erkennst es oft an einem Artikel
+      (das, ein) oder an „beim“, „zum“: „beim **L**esen“, „zum **L**ernen“.

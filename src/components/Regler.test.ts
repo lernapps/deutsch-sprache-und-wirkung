@@ -1,0 +1,41 @@
+// Tests des kopierten Reglers an den Daten dieser App.
+/// <reference types="vite-plus/client" />
+import { describe, expect, it } from "vite-plus/test";
+import { parse } from "yaml";
+import fachRoh from "../data/regler-fassungen-fach.yaml?raw";
+import stilRoh from "../data/regler-fassungen-stil.yaml?raw";
+import paareRoh from "../data/regler-polpaare.yaml?raw";
+import texteRoh from "../data/meldungen.yaml?raw";
+import { check, generate, reason, solution, wrong, type Fassung, type ReglerProps } from "./Regler.ts";
+
+const texte = parse(texteRoh) as ReglerProps["texte"];
+const saetze: [string, Fassung[]][] = [
+  ["verbal-nominal", parse(stilRoh)],
+  ["alltag-fach", parse(fachRoh)],
+];
+const seeds = Array.from({ length: 500 }, (_, i) => i + 1);
+
+describe.each(saetze)("Regler %s", (polpaar, fassungen) => {
+  const props: ReglerProps = {
+    modus: "einordnen",
+    polpaar,
+    polpaare: parse(paareRoh),
+    fassungen,
+    texte,
+    anzahl: 4,
+  };
+
+  it("Lösung gilt, Gegenteil und „alles in die Mitte“ nicht, Meldung ohne offene Schlüssel", () => {
+    for (const seed of seeds) {
+      const task = generate(seed, props);
+      expect(task.items).toHaveLength(4);
+      expect(new Set(task.items.map((f) => f.botschaft)).size).toBe(4);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+      expect(check(task, { werte: task.items.map(() => 3) })).toBe(false);
+      const meldung = reason(task, wrong(task), props) ?? "";
+      expect(meldung.length).toBeGreaterThan(20);
+      expect(meldung).not.toMatch(/\{\w+\}/);
+    }
+  });
+});

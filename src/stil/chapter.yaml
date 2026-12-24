@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Nominalstil, Verbalstil, Fachsprache
 summary: Sätze in den anderen Stil umformen und Fachsprache erkennen.
-pages: [umformen]
+pages: [wiederholung, erkennen, umformen, fachsprache]

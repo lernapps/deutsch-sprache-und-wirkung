@@ -1,0 +1,160 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fachsprache
+description: Merkmale einer Fachsprache in Wortschatz und Satzbau erkennen und beschreiben.
+competencies: [fachsprache]
+scope: |
+  Fachsprache ist die Sprache eines Fachs, zum Beispiel Medizin, Technik oder Recht. Im Wortschatz hat sie Fachwörter
+  mit genau festgelegter Bedeutung, Fremdwörter und lange Zusammensetzungen. Im Satzbau sind Passiv, unpersönliche
+  Sätze („man“, „es kommt zu“) und Nominalstil häufig. Unter Fachleuten ist sie genau, für andere oft schwer. Ein
+  Fremdwort allein macht noch keine Fachsprache.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zum Arzt
+    blocks:
+      - type: single-choice
+        id: einstieg-arzt
+        text: "Du sagst: „Ich hab mir den Arm gebrochen.“ Im Arztbericht steht: „Fraktur der linken Speiche.“ Was sagt der Bericht zusätzlich?"
+        options:
+          - text: Welcher Knochen gebrochen ist und auf welcher Seite.
+            correct: true
+            info: "„Speiche“ ist einer der beiden Unterarmknochen, „links“ die Seite."
+          - text: Dass der Bruch sehr weh tut.
+            correct: false
+            info: "Darüber sagt der Bericht nichts."
+          - text: Wie der Unfall passiert ist.
+            correct: false
+            info: "Auch darüber sagt er nichts."
+        explanation: "Fachsprache nennt Dinge genau, damit Fachleute nichts verwechseln."
+  - type: section
+    id: regel
+    title: So erkennst du Fachsprache
+    blocks:
+      - type: definition
+        term: Fachsprache
+        explanation: Die Sprache eines Fachs wie Medizin, Technik oder Recht, mit genau festgelegten Wörtern.
+      - type: text
+        text: |
+          **Merkmale im Wortschatz**
+
+          - Fachwörter: **Fraktur**, **Algorithmus**
+          - Fremdwörter: **Anästhesie**
+          - lange Zusammensetzungen: **Herzmuskulatur**
+
+          **Merkmale im Satzbau**
+
+          - **Passiv**: „Die Probe wird erwärmt.“
+          - **unpersönlich**: „Man misst …“, „Es kommt zu …“
+          - **Nominalstil**: „Nach Erwärmung der Probe …“
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              „Nach der **Entnahme** der **Blutprobe** wird die **Einstichstelle** mit einem **Tupfer** abgedrückt.“
+              Fachwörter und lange Zusammensetzungen, Passiv („wird abgedrückt“) und Nominalstil („Entnahme“).
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Fremdwort macht noch keine Fachsprache: „Das Konzert war **cool**.“ ist Alltagssprache. Auch ein
+              langer Satz allein ist keine Fachsprache. Suche nach **genau festgelegten Wörtern** und nach den Merkmalen
+              im Satzbau.
+      - type: note
+        title: "Merke: die Probe"
+        blocks:
+          - type: text
+            text: |
+              1. Wortschatz: Gibt es Fachwörter, deren Bedeutung genau festgelegt ist?
+              2. Satzbau: Passiv, „man“ oder „es“, Nomen statt Verben?
+              3. Für wen ist der Text? Unter Fachleuten ist Fachsprache genau. Wer die Wörter nicht kennt, braucht eine
+                 Erklärung.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: merkmale-bericht
+        text: "Welche Merkmale von Fachsprache hat dieser Satz? „Die Wundversorgung erfolgt unter Lokalanästhesie.“"
+        options:
+          - text: Ein Fachwort
+            correct: true
+            info: "„Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin."
+          - text: Nominalstil
+            correct: true
+            info: "Die Nomen „Wundversorgung“ tragen die Handlung, „erfolgt“ sagt wenig."
+          - text: Umgangssprache
+            correct: false
+            info: "Im Satz steht kein Wort wie „hab“ oder „rum“."
+          - text: Eine Frage an die Leser
+            correct: false
+            info: "Der Satz fragt nichts, er stellt fest."
+        explanation: "Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz."
+      - type: multiple-choice
+        id: merkmale-labor
+        text: "Und dieser Text? „Die Proben werden bei vier Grad gelagert. Man entnimmt sie erst kurz vor der Messung.“"
+        options:
+          - text: Passiv
+            correct: true
+            info: "„werden gelagert“ ist Passiv: Wer lagert, bleibt offen."
+          - text: Unpersönlicher Satz mit „man“
+            correct: true
+            info: "„Man entnimmt“ nennt niemanden Bestimmtes."
+          - text: Ich-Erzählung
+            correct: false
+            info: "Es gibt kein „ich“."
+          - text: Ausrufe und Wertungen
+            correct: false
+            info: "Der Text stellt nur fest."
+        explanation: "Fachtexte beschreiben oft Vorgänge, ohne zu sagen, wer sie ausführt."
+      - type: text
+        text: "Gleiches Ding, anderes Wort: Das Fachwort ist genauer festgelegt. Welches passt genau?"
+      - type: vue-component
+        id: fach-netz
+        component: Wortnetz
+        props:
+          modus: einsetzen
+          netze: { data: netze-fach }
+          texte: { data: meldungen }
+        examples:
+          accepted: [{ answer: ["Fraktur"], seed: 1 }]
+          rejected: [{ answer: ["Prellung"], seed: 1 }]
+      - type: text
+        text: "Schiebe Sätze zwischen Alltagssprache und Fachsprache auf ihre Stufe."
+      - type: vue-component
+        id: fach-regler
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: alltag-fach
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-fach }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { werte: [3, 1, 3, 5] }, seed: 1 }]
+          rejected: [{ answer: { werte: [3, 5, 3, 1] }, seed: 1 }]
+  - type: section
+    id: selbst
+    title: Dein Fachtext
+    blocks:
+      - type: open-task
+        id: erklaeren
+        task: |
+          1. Nimm ein Fach, das du kennst (Sport, Musik, Kochen, Computer). Schreib zwei Sätze in Fachsprache.
+          2. Schreib dasselbe so, dass es jemand ohne Vorwissen versteht.
+          3. Nenne zwei Merkmale, die du verändert hast.
+        points:
+          - text: Meine Fachsätze enthalten mindestens ein Fachwort und ein Merkmal im Satzbau.
+            source: /stil/fachsprache/#regel
+          - text: Die verständliche Fassung sagt dasselbe.
+            source: /stil/fachsprache/#regel
+          - text: Ich habe zwei Merkmale benannt, die sich geändert haben.
+            source: /stil/fachsprache/#regel
+          - text: Ich habe geprüft, für wen welche Fassung passt.
+            kind: form
+        solution: |
+          Zum Beispiel Kochen. Fach: „Die Zwiebeln werden angedünstet, anschließend erfolgt das Ablöschen.“
+          Verständlich: „Brate die Zwiebeln kurz an und gieße dann etwas Flüssigkeit dazu.“ Verändert: Passiv und
+          Nominalstil sind weg, „Ablöschen“ ist erklärt. Unter Köchinnen ist die erste Fassung genau genug.

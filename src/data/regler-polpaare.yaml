@@ -1,0 +1,11 @@
+# K-13, Polpaare dieser App.
+- id: "verbal-nominal"
+  links: "Verbalstil"
+  rechts: "Nominalstil"
+  linksSatz: "Verben tragen die Handlung."
+  rechtsSatz: "Nomen tragen die Handlung, das Verb sagt oft wenig."
+- id: "alltag-fach"
+  links: "Alltagssprache"
+  rechts: "Fachsprache"
+  linksSatz: "So redest du mit Freunden."
+  rechtsSatz: "So steht es in einem Fachbuch oder Arztbericht."

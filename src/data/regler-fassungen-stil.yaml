@@ -1,0 +1,170 @@
+# Verbalstil (1) bis Nominalstil (5). Je Botschaft dieselbe Aussage in mehreren Fassungen. Alles erfunden oder Schulwissen.
+# zuLinks/zuRechts: was die Fassung zum Pol zieht, als Satzteil; "-" für nichts.
+- {
+    botschaft: wasser,
+    stufe: 1,
+    text: "Die Sonne scheint auf das Meer, und das Wasser wird warm und verdunstet.",
+    zuLinks: "die Verben „scheint“, „wird“ und „verdunstet“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: wasser,
+    stufe: 2,
+    text: "Die Sonne wärmt das Meer, und die Verdunstung beginnt.",
+    zuLinks: "die Verben „wärmt“ und „beginnt“",
+    zuRechts: "das Nomen „Verdunstung“",
+  }
+- {
+    botschaft: wasser,
+    stufe: 4,
+    text: "Die Erwärmung des Meeres führt zur Verdunstung von Wasser.",
+    zuLinks: "das Verb „führt“",
+    zuRechts: "die Nomen „Erwärmung“ und „Verdunstung“",
+  }
+- {
+    botschaft: wasser,
+    stufe: 5,
+    text: "Infolge der Erwärmung des Meeres erfolgt eine Verdunstung des Wassers.",
+    zuLinks: "-",
+    zuRechts: "„Erwärmung“, „Verdunstung“ und das leere Verb „erfolgt“",
+  }
+- {
+    botschaft: wahl,
+    stufe: 1,
+    text: "Wir wählen am Montag, und dann zählen wir die Stimmen.",
+    zuLinks: "die Verben „wählen“ und „zählen“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: wahl,
+    stufe: 3,
+    text: "Wir wählen am Montag, danach beginnt die Auszählung.",
+    zuLinks: "die Verben „wählen“ und „beginnt“",
+    zuRechts: "das Nomen „Auszählung“",
+  }
+- {
+    botschaft: wahl,
+    stufe: 5,
+    text: "Nach Durchführung der Wahl am Montag erfolgt die Auszählung der Stimmen.",
+    zuLinks: "-",
+    zuRechts: "„Durchführung“, „Wahl“, „Auszählung“ und das leere Verb „erfolgt“",
+  }
+- {
+    botschaft: buecherei,
+    stufe: 1,
+    text: "Wer ein Buch ausleiht, muss es nach vier Wochen zurückbringen.",
+    zuLinks: "die Verben „ausleiht“, „muss“ und „zurückbringen“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: buecherei,
+    stufe: 3,
+    text: "Beim Ausleihen eines Buches gilt: Man bringt es nach vier Wochen zurück.",
+    zuLinks: "die Verben „gilt“ und „bringt zurück“",
+    zuRechts: "das Nomen „Ausleihen“",
+  }
+- {
+    botschaft: buecherei,
+    stufe: 5,
+    text: "Bei der Ausleihe eines Buches besteht eine Rückgabefrist von vier Wochen.",
+    zuLinks: "-",
+    zuRechts: "die Nomen „Ausleihe“ und „Rückgabefrist“ mit dem Verb „besteht“",
+  }
+- {
+    botschaft: drache,
+    stufe: 1,
+    text: "Der Drache niest, und sofort brennt die Gardine.",
+    zuLinks: "die Verben „niest“ und „brennt“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: drache,
+    stufe: 3,
+    text: "Der Drache niest, und es kommt zu einem Brand der Gardine.",
+    zuLinks: "das Verb „niest“",
+    zuRechts: "das Nomen „Brand“ mit „es kommt zu“",
+  }
+- {
+    botschaft: drache,
+    stufe: 5,
+    text: "Infolge eines Niesens des Drachen erfolgt eine Entzündung der Gardine.",
+    zuLinks: "-",
+    zuRechts: "„Niesen“, „Entzündung“ und das leere Verb „erfolgt“",
+  }
+- {
+    botschaft: pflanze,
+    stufe: 1,
+    text: "Die Pflanze fängt Licht ein und stellt damit Zucker her.",
+    zuLinks: "die Verben „fängt ein“ und „stellt her“",
+    zuRechts: "-",
+  }
+- {
+    botschaft: pflanze,
+    stufe: 2,
+    text: "Die Pflanze fängt Licht ein, das ermöglicht die Herstellung von Zucker.",
+    zuLinks: "die Verben „fängt ein“ und „ermöglicht“",
+    zuRechts: "das Nomen „Herstellung“",
+  }
+- {
+    botschaft: pflanze,
+    stufe: 4,
+    text: "Die Aufnahme von Licht dient der Herstellung von Zucker.",
+    zuLinks: "das Verb „dient“",
+    zuRechts: "die Nomen „Aufnahme“ und „Herstellung“",
+  }
+- {
+    botschaft: wasser,
+    stufe: 3,
+    text: "Wenn die Sonne das Meer erwärmt, kommt es zur Verdunstung.",
+    zuLinks: "den Nebensatz mit dem Verb „erwärmt“",
+    zuRechts: "„Verdunstung“ mit dem leeren „kommt es zu“",
+  }
+- {
+    botschaft: pflanze,
+    stufe: 3,
+    text: "Die Pflanze nimmt Licht auf, das der Herstellung von Zucker dient.",
+    zuLinks: "das Verb „nimmt auf“",
+    zuRechts: "das Nomen „Herstellung“ mit „dient“",
+  }
+- {
+    botschaft: wahl,
+    stufe: 2,
+    text: "Wir wählen am Montag, und dann machen wir die Auszählung.",
+    zuLinks: "die Verben „wählen“ und „machen“",
+    zuRechts: "das Nomen „Auszählung“",
+  }
+- {
+    botschaft: wahl,
+    stufe: 4,
+    text: "Die Wahl findet am Montag statt, danach erfolgt die Auszählung.",
+    zuLinks: "den schlichten Satzbau",
+    zuRechts: "„Wahl“ und „Auszählung“ mit den leeren Verben „findet statt“ und „erfolgt“",
+  }
+- {
+    botschaft: buecherei,
+    stufe: 2,
+    text: "Wenn man ein Buch ausleiht, gilt eine Frist, und man bringt es zurück.",
+    zuLinks: "die Verben „ausleiht“ und „bringt zurück“",
+    zuRechts: "das Nomen „Frist“",
+  }
+- {
+    botschaft: buecherei,
+    stufe: 4,
+    text: "Nach der Ausleihe eines Buches gilt eine Rückgabefrist.",
+    zuLinks: "das Verb „gilt“",
+    zuRechts: "die Nomen „Ausleihe“ und „Rückgabefrist“",
+  }
+- {
+    botschaft: drache,
+    stufe: 2,
+    text: "Der Drache niest, und sofort beginnt ein Brand in der Gardine.",
+    zuLinks: "die Verben „niest“ und „beginnt“",
+    zuRechts: "das Nomen „Brand“",
+  }
+- {
+    botschaft: drache,
+    stufe: 4,
+    text: "Nach dem Niesen des Drachen kommt es zu einer Entzündung der Gardine.",
+    zuLinks: "die zeitliche Reihenfolge ohne Fachwörter",
+    zuRechts: "„Niesen“ und „Entzündung“ mit „kommt es zu“",
+  }
