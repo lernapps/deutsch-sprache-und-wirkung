@@ -150,14 +150,24 @@ blocks:
         explanation: "Fremde Herkunft und deutsche Formen schließen sich nicht aus."
   - type: section
     id: selbst
-    title: In deinen Worten
+    title: Urgroßmutters Tagebuch
     blocks:
       - type: open-task
-        id: krimi-erklaeren
-        task: "Aus „Kriminalroman“ wurde „Krimi“. Erkläre in ein bis zwei Sätzen, was sich geändert hat und warum."
+        id: tagebuch-erklaeren
+        task: |
+          Deine kleine Schwester liest in einem alten Tagebuch (ausgedacht): „Am Sonntag waren wir im **Kinematographen**.
+          Das **Billett** war billig. An der **Thür** stand ein Herr.“ Sie fragt: „Konnte man früher kein richtiges
+          Deutsch?“ Antworte ihr in drei bis vier Sätzen und erkläre alle drei fett gedruckten Wörter.
         points:
-          - text: Ich habe gesagt, was sich geändert hat.
+          - text: "Fehler: Ich habe gesagt, dass das keine Fehler sind. Damals schrieb und sprach man so."
+            source: /wandel/ursachen/#schlimm
+          - text: "„Kinematograph“: Daraus wurde „Kino“. Das lange Wort wurde gekürzt, weil man es oft sagte."
             source: /wandel/ursachen/#regel
-          - text: Ich habe einen Grund genannt und nicht nur das Ergebnis wiederholt.
+          - text: "„Billett“: Dafür sagt man heute „Eintrittskarte“. Hier wurde ein Wort durch ein anderes ersetzt."
             source: /wandel/ursachen/#regel
-        solution: "Zum Beispiel: Das Wort wurde kürzer, die Sache blieb dieselbe. Man spricht oft über solche Bücher, und was man oft sagt, kürzt man."
+          - text: "„Thür“: Heute „Tür“. Nur die Schreibung wurde neu geregelt, gesprochen klingt es gleich."
+            source: /wandel/ursachen/#regel
+        solution: |
+          „Das sind keine Fehler, so war es damals richtig. ‚Kinematograph‘ war vielen zu lang, darum sagen wir ‚Kino‘.
+          Statt ‚Billett‘ hat sich ein anderes Wort durchgesetzt, ‚Eintrittskarte‘. Und ‚Thür‘ klingt wie unsere ‚Tür‘, nur
+          die Rechtschreibung wurde geändert.“

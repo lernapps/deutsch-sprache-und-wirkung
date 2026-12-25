@@ -40,6 +40,10 @@ Erklärung im Fließtext erklärt genau diesen Fund, höchstens ein Merksatz, ke
 heißt Erklärungen abwägen, ohne Spur, die die Lösung nennt; am Kapitelende Bezug zum Wozu. Was sich ändert und warum
 bleiben getrennt. Die anderen Kapitel folgen noch dem alten Muster, bis der Creator die Probe gesehen hat.
 
+Offene Aufgaben (Probe in `wandel`): echte Lage mit Adressat und Material (ausgedacht), Transfer auf neue Fälle statt
+Wiederholung einer geschlossenen Aufgabe, drei bis vier Prüfpunkte, die den konkreten Inhalt an diesem Material nennen
+(nicht die Form), und eine Musterlösung, die genau diese Punkte erfüllt.
+
 ## Terminology
 
 Du-Anrede, einfache Sprache. Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar:
