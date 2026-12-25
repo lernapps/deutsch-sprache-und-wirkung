@@ -34,6 +34,12 @@ Jede Lernseite: `einstieg` (Ratefrage zu einem Beispiel), `regel` (Prinzip, Beis
 Probe), `uebung` (mindestens vier Übungen, von leicht zu schwer), am Kapitelende `selbst` (open-task mit
 Checkliste und Musterlösung). `scope` in app.yaml und auf jeder Seite.
 
+Probe nach der Kritik des Creators (zunächst nur `wandel`): Die Seite knüpft im ersten Satz an die vorige an und
+sagt, wozu das Wissen nützt; Einstieg ist ein Fund, an dem das Kind selbst etwas bemerkt; eine zusammenhängende
+Erklärung im Fließtext erklärt genau diesen Fund, höchstens ein Merksatz, keine zweite Box mit demselben Inhalt; Üben
+heißt Erklärungen abwägen, ohne Spur, die die Lösung nennt; am Kapitelende Bezug zum Wozu. Was sich ändert und warum
+bleiben getrennt. Die anderen Kapitel folgen noch dem alten Muster, bis der Creator die Probe gesehen hat.
+
 ## Terminology
 
 Du-Anrede, einfache Sprache. Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar:
@@ -53,7 +59,7 @@ Alle Kindertexte der Komponenten stehen in `src/data/meldungen.yaml`.
   `regler-polpaare.yaml`, feste Fassungen in `regler-fassungen-*.yaml` (Stufe 1–5, `zuLinks`/`zuRechts`),
   gebaute in `regler-bauplaene.yaml`.
 - `Wortnetz` (K-14, Kopie aus lernapps/deutsch-sprache-in-gebrauch, hier um die Steckbrief-Felder `ursache` und
-  `wertung` erweitert): `netze-ursache.yaml`, `netze-wertung.yaml`, `netze-fach.yaml` (Modus `einsetzen`).
+  `wertung` erweitert): `netze-wertung.yaml`, `netze-fach.yaml` (Modus `einsetzen`).
 - `ZweiEbenen` (eigene Komponente): Fälle in `ebenen-faelle.yaml`, je Ebene die erste Deutung richtig.
 - Dazu Auswahl, Zuordnen, Ordnen und am Kapitelende eine `open-task` mit Checkliste und Musterlösung.
 

@@ -1,143 +1,163 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Auch Grammatik wandelt sich
-description: Wandel in Formen und Satzbau erkennen und einen alten Text mit heute vergleichen.
+description: An einem Märchensatz Unterschiede in Formen und Satzbau finden und erklären, welche Form in welchen Text passt.
 competencies: [sprachwandel]
 scope: |
-  Nicht nur Wörter, auch Formen und Satzbau ändern sich. Starke Verbformen werden schwach („buk“ wird „backte“, beides
-  gibt es). Umgangssprachlich steht nach „wegen“ oft der Dativ („wegen dem Regen“), in der Standardsprache der Genitiv
-  („wegen des Regens“). Alte Texte zeigen weitere Unterschiede in Rechtschreibung („daß“, „fieng“) und Formen („in dem
-  Walde“).
+  Nicht nur Wörter, auch Formen und Satzbau ändern sich, aber langsam: Eine Zeit lang stehen alte und neue Form
+  nebeneinander. Starke Verbformen werden oft schwach, weil das Muster auf -te häufig und leicht ist („buk“ und „backte“).
+  Nach „wegen“ steht in der Standardsprache der Genitiv, umgangssprachlich oft der Dativ. In offiziellen Texten zählt die
+  Standardsprache. Wandel ist kein Verfall.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es um Wörter. Sprache ändert sich aber auch dort, wo du es kaum merkst: bei **Formen** und **Satzbau**.
+      Wenn du das verstehst, weißt du beim Schreiben, welche Form in welchen Text gehört, und kannst erklären, warum
+      „wegen dem Regen“ nicht einfach Schlamperei ist. Schau zuerst, was sich in über 150 Jahren verschoben hat.
   - type: section
     id: einstieg
-    title: Buk oder backte?
+    title: Ein Satz von 1857
     blocks:
-      - type: single-choice
-        id: einstieg-buk
-        text: "In einem alten Buch steht „Die Mutter buk einen Kuchen“, deine Freundin sagt „backte“. Was stimmt?"
-        options:
-          - text: Beide Formen gibt es, „backte“ ist heute üblicher.
-            correct: true
-            info: "Aus der starken Form „buk“ wird nach und nach die schwache „backte“. Das Wörterbuch nennt beide."
-          - text: „Buk“ war schon immer ein Fehler im Buch.
-            correct: false
-            info: "„buk“ ist eine alte, richtige Form, kein Fehler."
-          - text: „Backte“ ist falsch, richtig bleibt nur „buk“.
-            correct: false
-            info: "„backte“ steht ebenso im Wörterbuch."
-        explanation: "Viele Verben wechseln im Lauf der Zeit von starken zu schwachen Formen."
-  - type: section
-    id: regel
-    title: Formen ändern sich
-    blocks:
-      - type: text
-        text: |
-          **Starke Verben** ändern den Stamm (singen, sang). **Schwache** hängen **-te** an (lachen, lachte). Manche Verben
-          wechseln: **buk → backte**. Das Wörterbuch führt beide Formen.
-
-          **Nach „wegen“** steht in der Standardsprache der Genitiv: „wegen **des Regens**“. Umgangssprachlich und im Süden
-          oft der Dativ: „wegen **dem Regen**“. In einem Bewerbungsschreiben nimmst du den Genitiv.
-
-          **Umgangssprachlich** sind auch „von dem“ statt Genitiv („das Auto **von dem** Opa“) und „dem Opa **sein** Auto“.
-          **Alt** sind Formen wie „**ward**“ (wurde) oder „**molk**“ (neben „melkte“).
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Sprache wird immer schlechter.“ Wandel ist nicht Verfall. Sprache ändert sich, weil Menschen sie benutzen.
-              Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
       - type: quote
         text: "In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien."
         origin: { author: Brüder Grimm, work: "Der Froschkönig oder der eiserne Heinrich", year: 1857 }
         source: https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
         licence: gemeinfrei
+      - type: multiple-choice
+        id: alt-merkmale
+        text: "„daß“ kennst du schon. Welche Stellen klingen außerdem alt, sodass du sie heute eher anders schreiben würdest?"
+        options:
+          - text: "„dessen Töchter waren alle schön“"
+            correct: true
+            info: "Heute steht das Verb hier am Ende: „dessen Töchter alle schön waren“."
+          - text: "„die Sonne … sich verwunderte“"
+            correct: true
+            info: "Heute sagt man „sich wunderte“."
+          - text: "„lebte ein König“"
+            correct: false
+            info: "Genau so kannst du es heute schreiben."
+          - text: "„sie ihr ins Gesicht schien“"
+            correct: false
+            info: "Auch das ist heutiges Deutsch."
+        explanation: "Nicht nur die Schreibung ist anders, auch der Satzbau und eine Verbform."
+  - type: section
+    id: regel
+    title: Zwei Formen nebeneinander
+    blocks:
+      - type: text
+        text: |
+          Im Märchensatz haben sich der **Satzbau** und ein **Verb** verändert. So etwas geschieht langsam: Niemand stellt die
+          Grammatik an einem Tag um. Eine Zeit lang gibt es **zwei Formen nebeneinander**, und eine davon wirkt alt oder
+          locker. Das kannst du heute noch beobachten.
+
+          **Beim Backen.** „Die Mutter **buk** einen Kuchen“ ist die ältere Form, „**backte**“ die neuere. Die neue folgt dem
+          häufigsten Muster: lachen, lachte; kaufen, kaufte. Der Grund ist wieder Bequemlichkeit: Was regelmäßig ist, merkt
+          man sich leichter. „ging“ und „kam“ hört man täglich, darum bleiben sie. Seltenere Formen wie „buk“ geraten eher ins
+          Wanken.
+
+          **Nach Präpositionen.** Auch der Fall kann wandern: Nach „trotz“ stand früher der Dativ, er steckt noch in
+          „trotz**dem**“. Heute gilt dort als Standard der Genitiv. Nach „**wegen**“ ist der Genitiv Standard („wegen **des
+          Regens**“), viele sagen aber im Gespräch „wegen **dem Regen**“. Das Wörterbuch nennt das umgangssprachlich. Es ist
+          also keine Schlamperei, sondern eine zweite Form für lockere Lagen. Ob sie einmal Standard wird wie „backte“, ist
+          offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; Standard ist „das Auto des Opas“.
+
+          **Merke: Frag bei einer Form: alt, umgangssprachlich oder Standard? Danach richtet sich, wohin sie passt.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: multiple-choice
-        id: alt-merkmale
-        text: "Was ist im Märchensatz anders, als man es heute schriebe?"
+        id: formen-art
+        text: "Welche Formen sind heute Standardsprache? Die anderen sind alt oder umgangssprachlich."
         options:
-          - text: "„daß“ mit ß"
+          - text: "„sie backte“"
             correct: true
-            info: "Die Rechtschreibreform (beschlossen 1996, gültig seit 1998) schreibt „dass“."
-          - text: "„dessen Töchter waren alle schön“ als Wortstellung"
+            info: "Die heute übliche Form; „buk“ wirkt älter."
+          - text: "„trotz des Lärms“"
             correct: true
-            info: "Heute stünde das Verb am Ende: „dessen Töchter alle schön waren“."
-          - text: "„die Sonne selber“"
-            correct: false
-            info: "„selber“ sagt man auch heute, vor allem im Gespräch."
-          - text: "„die Sonne“ mit dem Artikel „die“"
-            correct: false
-            info: "Der Artikel ist heute derselbe."
-        explanation: "Alte Texte unterscheiden sich in Schreibung, Satzbau und Formen."
-      - type: multiple-choice
-        id: formen-zuordnen
-        text: "Neue Fälle: Welche Formen sind heutige Standardsprache? Die anderen sind alt oder umgangssprachlich."
-        options:
-          - text: trotz des Lärms
+            info: "Nach „trotz“ gilt heute der Genitiv."
+          - text: "„das Fahrrad meiner Tante“"
             correct: true
-            info: "Nach „trotz“ steht in der Standardsprache meist der Genitiv."
-          - text: der Hut von dem Lehrer
+            info: "Genitiv, Standard."
+          - text: "„sie frug ihn“"
             correct: false
-            info: "Umgangssprachlich. Standard: „der Hut des Lehrers“."
-          - text: er ward müde
+            info: "Alt oder landschaftlich. Standard: „sie fragte ihn“."
+          - text: "„er ward müde“"
             correct: false
             info: "Alt. Heute: „er wurde müde“."
-          - text: sie melkte die Kuh
-            correct: true
-            info: "Heute üblich, neben dem älteren „molk“."
-          - text: meiner Mutter ihr Fahrrad
+          - text: "„meiner Tante ihr Fahrrad“"
             correct: false
-            info: "Umgangssprachlich. Standard: „das Fahrrad meiner Mutter“."
-          - text: der Sinn des Textes
-            correct: true
-            info: "Genitiv, Standardsprache."
-        explanation: "Manche Formen sind alt, andere nur umgangssprachlich."
+            info: "Umgangssprachlich, wie „dem Opa sein Auto“."
+        explanation: "Alte Formen findest du in alten Texten, umgangssprachliche hörst du heute im Gespräch."
       - type: matching
-        id: formen-art
-        text: "Alt, umgangssprachlich oder heutiger Standard?"
+        id: was-verschoben
+        text: "Neu sortiert: Was hat sich jeweils verschoben?"
         pairs:
-          - { left: "er ward müde", right: "alte Form" }
-          - { left: "dem Lehrer sein Hut", right: "umgangssprachlich" }
-          - { left: "die Farbe des Hauses", right: "heutiger Standard" }
-        explanation: "Alte Formen stehen in alten Texten, umgangssprachliche hört man heute im Gespräch."
+          - { left: "„buk“ → „backte“", right: "Die Verbform folgt dem häufigen Muster." }
+          - { left: "„trotz dem Regen“ → „trotz des Regens“", right: "Nach der Präposition steht ein anderer Fall." }
+          - { left: "„Töchter waren schön“ → „Töchter schön waren“", right: "Das Verb steht an anderer Stelle." }
+          - { left: "„er ward“ → „er wurde“", right: "Eine alte Form wurde abgelöst." }
+        explanation: "Wandel trifft Formen, Fälle, Satzbau und Wörter."
+      - type: single-choice
+        id: warum-backte
+        text: "Viele sagen „backte“ statt „buk“. Welche Erklärung überzeugt?"
+        options:
+          - text: Die Form auf -te ist das häufigere Muster und darum leichter.
+            correct: true
+            info: "Seltene Sonderformen gleichen sich oft an die vielen regelmäßigen Verben an."
+          - text: Die Form „buk“ ist heute falsch, darum brauchte man Ersatz.
+            correct: false
+            info: "„buk“ ist nicht falsch, das Wörterbuch führt die Form weiter."
+          - text: Die Form „backte“ klingt kindlich und wurde darum beliebt.
+            correct: false
+            info: "Sie ist nach demselben Muster gebildet wie „lachte“ und klingt nicht kindlich."
+        explanation: "Bequemlichkeit wirkt nicht nur auf Wörter, auch auf Formen."
       - type: single-choice
         id: standard-wahl
         text: "Du schreibst an die Stadtverwaltung, warum euer Straßenfest ausgefallen ist. Welcher Satz passt?"
         options:
-          - text: "Wegen des Regens musste das Fest ausfallen."
+          - text: "„Wegen des schlechten Wetters fiel das Fest aus.“"
             correct: true
-            info: "„wegen des Regens“ ist Genitiv, das gilt in der Standardsprache."
-          - text: "Wegen dem Regen musste das Fest ausfallen."
+            info: "Genitiv: die Standardform, die ein Amt erwartet."
+          - text: "„Wegen dem schlechten Wetter fiel das Fest aus.“"
             correct: false
-            info: "Der Dativ ist umgangssprachlich. In einem Brief an ein Amt nimmst du den Genitiv."
-          - text: "Wegen den Regen musste das Fest ausfallen."
+            info: "Der Dativ ist umgangssprachlich. Im Gespräch passt er, im Brief an ein Amt nicht."
+          - text: "„Wegen das schlechte Wetter fiel das Fest aus.“"
             correct: false
             info: "Nach „wegen“ steht kein Akkusativ."
-        explanation: "Im Gespräch hörst du „wegen dem“ oft. In offiziellen Schreiben gilt der Genitiv."
+        explanation: "Entscheidend ist, wem du schreibst."
+      - type: single-choice
+        id: freundin-antwort
+        text: "Schwerer: Ein Freund sagt im Bus „wegen dem Stau“. Jemand ruft: „Du kannst kein Deutsch!“ Was antwortest du?"
+        options:
+          - text: "„Im Gespräch ist das üblich. In einem Amtsbrief würde er den Genitiv nehmen.“"
+            correct: true
+            info: "Du trennst die Lage: lockeres Gespräch oder offizieller Text."
+          - text: "„Das ist neues Deutsch, darum ist der Genitiv jetzt überall veraltet.“"
+            correct: false
+            info: "Der Genitiv ist weiter Standard."
+          - text: "„Jede Form ist überall gleich gut, auch in seiner Bewerbung.“"
+            correct: false
+            info: "In offiziellen Texten erwarten die Leser die Standardsprache."
+        explanation: "Ob eine Form passt, hängt von der Lage ab."
   - type: section
     id: selbst
-    title: Früher und heute
+    title: Verfällt die Sprache?
     blocks:
       - type: open-task
-        id: maerchen-vergleich
+        id: anglizismen-stellung
         task: |
-          Lies den Märchensatz oben noch einmal und den folgenden aus demselben Märchen: „Wenn nun der Tag recht heiß war,
-          so ging das Königskind hinaus in den Wald und setzte sich an den Rand des kühlen Brunnens.“
-          Schreib beide Sätze so, wie man sie heute schreiben würde. Nenne drei Unterschiede und begründe jeden.
+          Zurück zur Frage des Kapitels. Jemand sagt: „Überall Anglizismen und ‚wegen dem‘ – die Sprache verfällt.“
+          Nimm Stellung. Begründe mit einem Beispiel zu Wörtern und einem zu Formen.
         points:
-          - text: Ich habe drei Unterschiede genannt, nicht nur die Länge oder den Inhalt.
-            source: /wandel/formen/#regel
-          - text: Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau, Form oder Wortwahl betrifft.
-            source: /wandel/formen/#regel
-          - text: Meine heutige Fassung sagt dasselbe wie das Original.
+          - text: Ich habe klar gesagt, ob ich zustimme, teilweise zustimme oder widerspreche.
             kind: form
+          - text: Ich habe ein Beispiel zu Wörtern genannt und erklärt, was es zeigt.
+            source: /wandel/ursachen/#regel
+          - text: Ich habe ein Beispiel zu Formen genannt und erklärt, was es zeigt.
+            source: /wandel/formen/#regel
+          - text: Ich habe gesagt, wann ein fremdes Wort oder eine lockere Form trotzdem stören kann.
+            source: /wandel/formen/#regel
         solution: |
-          Zum Beispiel: „In alten Zeiten, als das Wünschen noch half, lebte ein König, dessen Töchter alle schön waren, aber
-          die jüngste war so schön, dass die Sonne selber, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht
-          schien.“ „Wenn der Tag sehr heiß war, ging das Königskind in den Wald und setzte sich an den Rand des kühlen
-          Brunnens.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren
-          alle schön“ wird „alle schön waren“ (Satzbau).
+          Zum Beispiel: „Ich widerspreche. Fremde Wörter kamen schon immer: ‚Fenster‘ ist lateinisch, und heute merkt das
+          niemand. Auch Formen ändern sich seit Langem, nach ‚trotz‘ stand früher der Dativ. Stören kann ein englisches Wort,
+          wenn die Leser es nicht kennen, und ‚wegen dem‘ in einem Amtsbrief.“
