@@ -65,10 +65,9 @@ Nach einem verlorenen Spiel schieben dich am Ausgang zwei aus der Parallelklasse
 - **Klischee**: Ein starres Bild von einer Gruppe, das viele ungeprüft weitergeben.
 
 Der Satz am Ausgang trifft auch die aus der Klasse, die gar nicht dabei waren. Sie werden schlechtgemacht, nur weil
-sie dazugehören. So eine **Verallgemeinerung** macht aus einem Verhalten eines für alle: „die immer“. Ein
-**Klischee** sagt, wie alle angeblich sind: „Chorsänger sind eitel“. Klein machen kann man eine Gruppe auch durch
+sie dazugehören. Eine **Verallgemeinerung** sagt, dass alle etwas „immer“ oder „nie“ tun. Ein **Klischee** ist ein fertiges Bild davon, wie alle angeblich sind, das man weitergibt, ohne dass etwas vorgefallen ist: „Chorsänger sind eitel“. Klein machen kann man eine Gruppe auch durch
 einen **abwertenden Vergleich** („benehmen sich wie Gänse“), durch **Spott über Merkmale**, durch ein abwertendes
-Wort oder durch **Verkleinern** („ihr Kleinen mit eurem Meinchen“).
+Wort oder durch **Verkleinern** („ihr Kleinen mit eurem Chörchen“).
 
 In diesem Kapitel kommen dafür **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor
 Nebelhorn und die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung
@@ -109,8 +108,8 @@ Achte auch darauf, ob ein Satz beschreibt oder wertet: „Er kam zu spät.“ be
 
 - Aufgabe: Welches Muster? Ein Satz ist keine Abwertung.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung; „Zorkianer können nicht tanzen, das wissen doch alle.“ – Klischee; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
-- Erklärung: Verallgemeinerung trifft ein Verhalten, Klischee, was alle angeblich können.
+- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung: „nie“ für alle, die mitsingen; „Zorkianer können nicht tanzen, das wissen doch alle.“ – Klischee: ein fertiges Bild, das angeblich alle kennen; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
+- Erklärung: Beides urteilt über alle. Die Verallgemeinerung redet von „immer“ oder „nie“, das Klischee gibt ein Bild weiter, das angeblich jeder kennt.
 - Link: [../?via=tutor#muster-zuordnen](../?via=tutor#muster-zuordnen)
 
 ### Aufgabe person-oder-gruppe

@@ -118,7 +118,7 @@ gefärbt**. Und ein Dialekt ist kein misslungenes Standarddeutsch, er hat eigene
 
 ### Aufgabe merkmale-satz
 
-- Aufgabe: Was ist an diesem Satz regional? „Der Jonas ist am Samstag am Markt gestanden und hat Erdäpfel verkauft.“
+- Aufgabe: Was ist an diesem Satz regional? „Der Jonas ist am Samstag auf dem Markt gestanden und hat Erdäpfel verkauft.“
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Der Jonas“ – Grammatik: Der Artikel vor dem Vornamen ist vor allem in der Mitte und im Süden üblich.

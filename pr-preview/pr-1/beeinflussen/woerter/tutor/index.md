@@ -133,7 +133,7 @@ etwas anderes vor. Das sind **Schlagwörter**. Ob ein Wort üblicherweise verhü
 
 - Aufgabe: Neue Fälle: Was steht nüchtern dahinter?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Entsorgungspark“ – eine Mülldeponie; „Nullrunde“ beim Lohn – Der Lohn steigt nicht.; „Preiskorrektur nach oben“ – Etwas wird teurer.; „Freisetzung von Personal“ – Menschen verlieren ihre Arbeit.
+- Lösung: „Entsorgungspark“ – eine Anlage, in der Abfall gelagert wird; „Nullrunde“ beim Lohn – Der Lohn steigt nicht.; „Preiskorrektur nach oben“ – Etwas wird teurer.; „Freisetzung von Personal“ – Menschen verlieren ihre Arbeit.
 - Erklärung: Frag jedes Mal: Was passiert mit den Menschen oder Dingen?
 - Link: [../?via=tutor#euphemismus-klartext](../?via=tutor#euphemismus-klartext)
 

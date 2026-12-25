@@ -82,7 +82,7 @@ Zwischen sachlich und abwertend liegen Stufen. Wie viel behauptet jeder Satz, un
 
 ### Aufgabe einstieg-genau
 
-- Aufgabe: Du liest: „Die vom Chor Nebelhorn sind alle so nervig.“ Welche Fassung sagt dir, was gemeint ist?
+- Aufgabe: Du singst im Chor Nebelhorn und liest im Klassenchat: „Die vom Chor Nebelhorn sind alle so nervig.“ Welche Fassung sagt dir, was gemeint ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Manche aus dem Chor sind halt nervig, so sind sie eben.“ – „so sind sie“ bleibt ein starres Bild.

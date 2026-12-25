@@ -194,10 +194,10 @@ Dieselbe Aussage in mehreren Fassungen: Ordne sie vom Dialekt oder der stärkste
 - Aufgabe: Jonas sagt zu einem Mitschüler aus dem Süden: „‚Ich bin gestanden‘ ist falsch!“ Was antwortest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Im Süden ist das Standard, so wie bei uns ‚habe gestanden‘.“ – Regional und trotzdem Standard.
+  - ✓ „Im Süden ist das Standard, so wie im Norden ‚habe gestanden‘.“ – Regional und trotzdem Standard.
   - ✗ „Stimmt, das darf man nur sprechen, nie schreiben.“ – Es ist auch geschrieben Standard.
   - ✗ „Im Dialekt gibt es eben keine Regeln.“ – Dialekte haben Regeln.
-- Lösung: „Im Süden ist das Standard, so wie bei uns ‚habe gestanden‘.“
+- Lösung: „Im Süden ist das Standard, so wie im Norden ‚habe gestanden‘.“
 - Erklärung: Ungewohnt ist nicht falsch.
 - Link: [../?via=tutor#gestanden-fehler](../?via=tutor#gestanden-fehler)
 
@@ -215,7 +215,7 @@ Dieselbe Aussage in mehreren Fassungen: Ordne sie vom Dialekt oder der stärkste
 
 ### Aufgabe besuch-nachricht
 
-- Aufgabe: Deine Klasse in Niederbayern bekommt Besuch aus Hamburg. Mira hat für die Gäste entworfen (ausgedacht): „Am Samstag holt euch der Felix ab. Er ist schon öfter eine Stunde am Bahnhof gestanden, also keine Sorge. Es gibt Semmeln und Erdäpfelsalat, gell?“ Tom meint: „‚Ist gestanden‘ ist ein Fehler. Und alles Bayerische ist peinlich.“ Schreib Mira, was sie ändern sollte und was bleiben darf, und widersprich Tom, wo nötig.
+- Aufgabe: Deine Klasse in Niederbayern bekommt Besuch aus Hamburg. Mira hat für die Gäste entworfen (ausgedacht): „Am Samstag holt euch der Felix ab. Er ist letztes Mal eine Stunde am Bahnhof gestanden, also schreibt bitte, wann ihr ankommt. Es gibt Semmeln und Erdäpfelsalat, gell?“ Tom meint: „‚Ist gestanden‘ ist ein Fehler. Und alles Bayerische ist peinlich.“ Schreib Mira, was sie ändern sollte und was bleiben darf, und widersprich Tom, wo nötig.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Semmeln“, „Erdäpfelsalat“: Gäste verstehen „Brötchen“ und „Kartoffelsalat“ sicherer. Quelle: [/dialekt/merkmale/#regel](../../../dialekt/merkmale/#regel)
