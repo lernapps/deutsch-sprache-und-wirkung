@@ -1,0 +1,107 @@
+# Sachebene (1) bis Beziehungsebene (5): wie stark die Äußerung über das Verhältnis spricht. Alles erfunden.
+- {
+    botschaft: licht,
+    stufe: 1,
+    text: "Das Licht in der Küche ist noch an.",
+    zuLinks: "die reine Feststellung ohne Wertung",
+    zuRechts: "-",
+  }
+- {
+    botschaft: licht,
+    stufe: 5,
+    text: "Du denkst wirklich nie an die anderen!",
+    zuLinks: "-",
+    zuRechts: "„nie an die anderen“: Es geht nur noch darum, wie du bist",
+  }
+- {
+    botschaft: jacke,
+    stufe: 1,
+    text: "Auf dem Stuhl liegt eine Jacke.",
+    zuLinks: "die reine Feststellung",
+    zuRechts: "-",
+  }
+- {
+    botschaft: jacke,
+    stufe: 5,
+    text: "Du bist so was von unordentlich.",
+    zuLinks: "-",
+    zuRechts: "die Wertung über die Person",
+  }
+- { botschaft: zeit, stufe: 1, text: "Es ist zehn nach vier.", zuLinks: "die Uhrzeit ohne Kommentar", zuRechts: "-" }
+- {
+    botschaft: zeit,
+    stufe: 5,
+    text: "Auf dich kann man sich einfach nicht verlassen.",
+    zuLinks: "-",
+    zuRechts: "das Urteil über Verlässlichkeit",
+  }
+- {
+    botschaft: ball,
+    stufe: 1,
+    text: "Der Ball liegt in der Hecke.",
+    zuLinks: "die Feststellung zum Ball",
+    zuRechts: "-",
+  }
+- {
+    botschaft: ball,
+    stufe: 5,
+    text: "Mit dir will keiner mehr in einer Mannschaft sein!",
+    zuLinks: "-",
+    zuRechts: "die Ausgrenzung ohne Bezug zur Sache",
+  }
+- {
+    botschaft: licht,
+    stufe: 2,
+    text: "Das Licht ist noch an. Machst du es aus?",
+    zuLinks: "die Feststellung zum Licht",
+    zuRechts: "die Frage, die dich anspricht",
+  }
+- {
+    botschaft: licht,
+    stufe: 4,
+    text: "Du hast schon wieder das Licht angelassen.",
+    zuLinks: "die Sache „Licht angelassen“",
+    zuRechts: "„schon wieder“, ein Vorwurf",
+  }
+- {
+    botschaft: jacke,
+    stufe: 2,
+    text: "Auf dem Stuhl liegt eine Jacke. Ist das deine?",
+    zuLinks: "die Feststellung",
+    zuRechts: "die Frage an dich",
+  }
+- {
+    botschaft: jacke,
+    stufe: 4,
+    text: "Immer lässt du deine Jacke herumliegen.",
+    zuLinks: "die Jacke",
+    zuRechts: "„Immer lässt du“, ein Vorwurf",
+  }
+- {
+    botschaft: zeit,
+    stufe: 2,
+    text: "Es ist zehn nach vier. Können wir anfangen?",
+    zuLinks: "die Uhrzeit",
+    zuRechts: "die Bitte an die anderen",
+  }
+- {
+    botschaft: zeit,
+    stufe: 4,
+    text: "Kommst du etwa immer so spät?",
+    zuLinks: "das Zuspätkommen",
+    zuRechts: "„etwa immer“, ein Vorwurf",
+  }
+- {
+    botschaft: ball,
+    stufe: 2,
+    text: "Der Ball liegt in der Hecke. Holst du ihn?",
+    zuLinks: "die Feststellung zum Ball",
+    zuRechts: "die Bitte an dich",
+  }
+- {
+    botschaft: ball,
+    stufe: 4,
+    text: "Musst du den Ball schon wieder in die Hecke schießen?",
+    zuLinks: "der Ball in der Hecke",
+    zuRechts: "„Musst du … schon wieder“, ein Vorwurf",
+  }

@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze umformen
+description: Sätze vom Verbalstil in den Nominalstil und zurück umformen, ohne den Sinn zu ändern.
+competencies: [nominalstil-und-verbalstil]
+scope: |
+  Im Verbalstil tragen Verben die Handlung: „Nachdem das Flugzeug gelandet war, prüfte es der Techniker.“ Im
+  Nominalstil tragen Nomen die Handlung: „Nach der Landung des Flugzeugs erfolgte seine Prüfung durch den
+  Techniker.“ Beim Umformen wird aus dem Verb ein Nomen (landen, Landung). Bei Verben ohne Objekt steht im Genitiv,
+  wer etwas tut (die Landung des Flugzeugs). Bei Verben mit Objekt steht im Genitiv oder als „sein, ihr“, wen es
+  trifft, und wer handelt, steht nach „durch“ (die Prüfung des Flugzeugs durch den Techniker). Die Konjunktion
+  (nachdem, bevor, während) wird zur Präposition (nach, vor, während). Die Zeit und die Rollen bleiben gleich. Zurück
+  geht es genau umgekehrt.
+blocks:
+  - type: text
+    text: |
+      Du erkennst jetzt, wo die Handlung steckt. Nun verschiebst du sie selbst: Einen steifen Satz aus einem Bericht
+      erzählst du verständlich nach, und für ein Protokoll machst du deinen Satz knapp. Dabei darf sich nicht ändern,
+      was passiert ist.
+  - type: section
+    id: einstieg
+    title: Ein Satz aus einem Bericht
+    blocks:
+      - type: text
+        text: "„Nach der Ankunft des Zuges erfolgte seine Reinigung.“"
+      - type: single-choice
+        id: einstieg-raten
+        text: Welcher Satz sagt dasselbe, so, wie du es erzählen würdest?
+        options:
+          - text: Bevor der Zug ankam, wurde er gereinigt.
+            correct: false
+            info: "„Bevor“ dreht die Reihenfolge um: Die Reinigung kommt erst nach der Ankunft."
+          - text: Nachdem der Zug angekommen war, wurde er gereinigt.
+            correct: true
+            info: "„angekommen“ und „gereinigt“ sind Verben. Die Reihenfolge bleibt."
+          - text: Nachdem man den Zug gereinigt hatte, kam er an.
+            correct: false
+            info: "Hier ist die Reihenfolge vertauscht: Die Reinigung liegt vor der Ankunft."
+        explanation: "Beim Erzählen tragen meist Verben die Handlung. Der Bericht macht daraus Nomen."
+  - type: section
+    id: regel
+    title: Was beim Umformen wandert
+    blocks:
+      - type: text
+        text: |
+          Im Bericht stecken zwei Ereignisse in zwei Nomen: „**Ankunft**“ und „**Reinigung**“. Erzählst du sie, wird aus
+          jedem wieder ein Verb: „ankommen“ und „reinigen“. Oft endet so ein Nomen auf **‑ung**, manchmal ist es das Verb
+          selbst (das Eintreffen) oder ein anderes Wort (die Ankunft).
+
+          Auch das Wort für die Zeit wechselt, aber nicht sein Sinn: Aus der Präposition **nach** wird die Konjunktion
+          **nachdem**, aus **vor** wird **bevor**, **während** bleibt „während“.
+
+          Schwieriger sind die Rollen. „des Zuges“ steht im Genitiv (wessen Ankunft?): Der Zug kommt selbst an. „**seine**
+          Reinigung“ meint dagegen: Jemand reinigt ihn. Bei Verben mit Objekt (reinigen: wen oder was?) nennt also der
+          Genitiv oder „sein, ihr“ oft, wen es trifft. Wer handelt, steht dann nach **durch**: „der Techniker prüft das
+          Flugzeug“ wird zu „die Prüfung des Flugzeugs **durch den Techniker**“.
+
+          „**erfolgte**“ sagt selbst nichts, es gibt dem Satz nur ein Verb. Zurück geht alles umgekehrt: Wer nach „durch“
+          stand, wird wieder zum Subjekt.
+
+          **Merke: Prüfe nach dem Umformen, ob Zeit und Rollen noch gleich sind.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: umformen-pruefen-nominal
+        component: Stil
+        props: { modus: pruefen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { "werte": [1] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2] }, seed: 1 }]
+      - type: vue-component
+        id: umformen-pruefen-verbal
+        component: Stil
+        props: { modus: pruefen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { "werte": [1] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2] }, seed: 1 }]
+      - type: text
+        text: "Jetzt baust du den Satz selbst aus Karten."
+      - type: vue-component
+        id: umformen-ordnen-verbal
+        component: Stil
+        props: { modus: ordnen, richtung: verbal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { "werte": [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
+      - type: vue-component
+        id: umformen-ordnen-nominal
+        component: Stil
+        props: { modus: ordnen, richtung: nominal, plaene: { data: stil-plaene }, texte: { data: meldungen } }
+        examples:
+          accepted: [{ answer: { "werte": [1, 2, 5, 0, 8, 4, 3] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2, 3, 4, 5, 6, 7, 8] }, seed: 1 }]
+      - type: single-choice
+        id: wer-fragt
+        text: "Schwer: Im Protokoll steht nur „Die Befragung des Reporters dauerte lange.“ Wer hat gefragt?"
+        options:
+          - text: Der Reporter hat jemanden befragt.
+            correct: false
+            info: "Möglich ist das. Der Satz sagt es aber nicht: Der Genitiv kann auch den Befragten nennen."
+          - text: Das lässt der Satz offen.
+            correct: true
+            info: "„des Reporters“ kann heißen: Er fragt, oder er wird gefragt."
+          - text: Jemand hat den Reporter befragt.
+            correct: false
+            info: "Möglich ist das. Der Satz sagt es aber nicht: Der Genitiv kann auch den Fragenden nennen."
+        explanation: "Im Nominalstil kann unklar werden, wer handelt. Der Verbalstil sagt es: „Der Reporter befragte den Zeugen lange.“"

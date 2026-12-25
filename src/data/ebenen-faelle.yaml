@@ -1,0 +1,85 @@
+# Die erste Deutung je Ebene ist richtig; die Komponente mischt. Alles erfunden. Höchstens eine absurde Situation.
+- id: licht
+  situation: "Abends ist die Küche hell, niemand ist drin. Die Mutter kommt herein, seufzt und sagt laut zu Tim:"
+  satz: "Du hast schon wieder das Licht angelassen."
+  sach:
+    - "In der Küche brennt Licht, das Tim nicht ausgeschaltet hat."
+    - "Strom ist in letzter Zeit teurer geworden."
+    - "Die Mutter ist enttäuscht von Tim."
+  beziehung:
+    - "Ich ärgere mich, weil du nicht mitdenkst."
+    - "Ich bitte dich freundlich, das Licht auszumachen."
+    - "In der Küche ist noch Licht an."
+  signal: "„schon wieder“ und das Seufzen"
+- id: mathe
+  situation: "Beim Lernen verdreht Mira die Augen und fragt ihren Bruder:"
+  satz: "Hast du die Aufgabe etwa immer noch nicht verstanden?"
+  sach:
+    - "Mira fragt, ob ihr Bruder die Aufgabe inzwischen versteht."
+    - "Die Aufgabe ist falsch gestellt."
+    - "Mira hält ihren Bruder für langsam."
+  beziehung:
+    - "Ich finde, du brauchst zu lange."
+    - "Ich mache mir Sorgen um deine Note."
+    - "Ich möchte wissen, ob du die Aufgabe verstehst."
+  signal: "„etwa immer noch“ und das Augenverdrehen"
+- id: essen
+  situation: "Beim Abendessen legt Jonas seiner Schwester die Hand auf die Schulter und sagt leise:"
+  satz: "Du isst ja gar nichts."
+  sach:
+    - "Die Schwester hat noch nichts gegessen."
+    - "Das Essen ist heute misslungen."
+    - "Jonas macht sich Sorgen um seine Schwester."
+  beziehung:
+    - "Ich mache mir Sorgen um dich."
+    - "Ich ärgere mich, weil du mein Essen verschmähst."
+    - "Auf deinem Teller liegt noch alles."
+  signal: "die leise Stimme und die Hand auf der Schulter"
+- id: ball
+  situation: "Nach einem Schuss in die Büsche steht der Trainer mit verschränkten Armen da und ruft:"
+  satz: "Der Ball gehört ins Tor, nicht in die Hecke."
+  sach:
+    - "Der Ball ist in der Hecke gelandet statt im Tor."
+    - "Die Hecke steht zu nah am Spielfeld."
+    - "Der Trainer ärgert sich über den Schuss."
+  beziehung:
+    - "Ich bin gerade unzufrieden mit dir."
+    - "Ich finde es lustig, wenn du danebenschießt."
+    - "Der Schuss ist nicht ins Tor gegangen."
+  signal: "die verschränkten Arme und der laute Ruf"
+- id: tuer
+  situation: "Frau Weber nennt Ben sonst immer beim Vornamen. Heute bleibt sie stehen und sagt kühl:"
+  satz: "Herr Schulz, die Tür steht noch offen."
+  sach:
+    - "Die Tür ist nicht geschlossen."
+    - "Ben heißt mit Nachnamen Schulz."
+    - "Frau Weber ist verstimmt."
+  beziehung:
+    - "Ich bin verärgert und halte Abstand."
+    - "Ich will besonders höflich zu dir sein."
+    - "Die Tür ist offen, mehr nicht."
+  signal: "die ungewohnte förmliche Anrede und der kühle Ton"
+- id: bus
+  situation: "Lea kommt zehn Minuten zu spät zum Treffpunkt. Ihr Freund winkt lachend und ruft:"
+  satz: "Na, auch schon da?"
+  sach:
+    - "Lea ist später angekommen als verabredet."
+    - "Der Bus hatte eine Panne."
+    - "Der Freund findet Lea unzuverlässig."
+  beziehung:
+    - "Ich necke dich freundlich, ich bin nicht böse."
+    - "Ich bin sauer, dass du mich hast warten lassen."
+    - "Du bist nicht pünktlich gekommen."
+  signal: "das Lachen und Winken"
+- id: drache
+  situation: "Ein Drache zählt seine Goldstücke. Seine Augen funkeln, er knurrt seinen Gast an:"
+  satz: "Du hast mein drittes Goldstück verschoben."
+  sach:
+    - "Ein Goldstück liegt nicht mehr an seinem alten Platz."
+    - "Der Drache hat zu wenig Gold."
+    - "Der Drache ist misstrauisch gegenüber seinem Gast."
+  beziehung:
+    - "Ich traue dir nicht."
+    - "Ich will dir zeigen, wie man richtig zählt."
+    - "Ein Goldstück liegt an einer anderen Stelle."
+  signal: "die funkelnden Augen und das Knurren"

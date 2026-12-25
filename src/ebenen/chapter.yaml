@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sach- und Beziehungsebene
+summary: Trennen, was gesagt wird und was es über euch zeigt, und Störungen erklären.
+pages: [wiederholung, trennen, stoerungen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ebenen/trennen/#ebenen-trennen
+        - /ebenen/trennen/#ebenen-trennen
+        - /ebenen/stoerungen/#ebenen-regler
+        - /ebenen/stoerungen/#wo-abgebogen

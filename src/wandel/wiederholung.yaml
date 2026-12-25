@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/bedeutungswandel, deutsch/erbwort-lehnwort-fremdwort]
+recapTitles:
+  deutsch/bedeutungswandel: "Bedeutungswandel"
+  deutsch/erbwort-lehnwort-fremdwort: "Erbwort, Lehnwort, Fremdwort"
+scope: |
+  Bedeutungswandel: Wörter ändern im Lauf der Zeit ihre Bedeutung. Erbwörter stammen aus der eigenen Sprachgeschichte,
+  Lehnwörter wurden übernommen und angepasst, Fremdwörter haben die fremde Form behalten.
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel gehst du zwei Fragen nach: **Warum verändert sich Deutsch?** Und ist das schlimm? Dafür brauchst du
+      zwei Dinge, die du hier auffrischen kannst.
+
+      Erstens: Wörter können ihre **Bedeutung** ändern. „geil“ hieß früher „übermütig, froh“. Zweitens: Wörter haben
+      verschiedene **Herkunft**. Ein **Erbwort** ist alt und heimisch (Haus). Ein **Lehnwort** wurde aus einer anderen
+      Sprache übernommen und hat sich angepasst (Fenster). Ein **Fremdwort** sieht noch fremd aus (Smartphone).

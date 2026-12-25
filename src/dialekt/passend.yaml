@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wann passt Dialekt?
+description: Dialekt und Standardsprache passend zu Situation und Ziel wählen und die Wahl begründen.
+competencies: [dialekt]
+scope: |
+  Dialekt und regionale Färbung zeigen Herkunft und schaffen Nähe, unter Vertrauten passen sie oft. In Bewerbungen,
+  Aufsätzen und gegenüber Menschen aus anderen Regionen sorgt die Standardsprache dafür, dass alle alles verstehen.
+  Zwischen beiden gibt es Stufen. Keine Stufe ist besser, sie passt zu Empfänger und Ziel. Manche regionale Grammatik,
+  etwa „ich bin gestanden“, ist selbst Standard.
+blocks:
+  - type: text
+    text: |
+      Du kannst jetzt sagen, was an einem Satz regional ist. Nun entscheidest du selbst: Schreibst du der Gastfamilie beim
+      Austausch oder dem Betrieb fürs Praktikum so, wie du zu Hause redest?
+  - type: section
+    id: einstieg
+    title: Zwei Nachrichten am selben Tag
+    blocks:
+      - type: example
+        title: Lena schreibt (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **An ihre Freundin Mia:** „Ich bring halt Weckle mit, gell?“
+
+              **An Herrn Aydin in Kiel, bei dem sie ihr Praktikum macht:** „Gern bringe ich Brötchen für die
+              Frühstückspause mit.“
+      - type: single-choice
+        id: einstieg-zwei
+        text: "Warum schreibt Lena Herrn Aydin anders?"
+        options:
+          - text: Er kennt „Weckle“ vielleicht nicht, und „gell“ klingt sehr vertraut.
+            correct: true
+            info: "Verstehen und Nähe."
+          - text: Regionale Wörter sind Rechtschreibfehler.
+            correct: false
+            info: "Das stimmt nicht."
+          - text: Mia darf man schlechteres Deutsch schreiben.
+            correct: false
+            info: "Sie ist nicht schlechter, nur vertrauter."
+        explanation: "Die Form richtet sich nach dem Empfänger."
+  - type: section
+    id: regel
+    title: Stufen dazwischen
+    blocks:
+      - type: text
+        text: |
+          Lena wechselt nicht zwischen richtig und falsch, sondern zwischen **Nähe** und **Verständlichkeit**. Regionale
+          Sprache zeigt, woher du kommst, und wer so redet wie du, fühlt sich vertraut angesprochen. Die
+          **Standardsprache** sorgt dafür, dass auch Fremde aus anderen Gegenden alles verstehen.
+
+          Dazwischen gibt es nicht nur Entweder-oder, sondern Stufen. Eigene Laute, Wörter und Grammatik zusammen sind
+          **Dialekt** („Ik drink Water.“). Mehrere Merkmale und Wörtchen wie „gell“ oder „halt“ färben **stark** („Du holst
+          halt Weckle, gell?“). Ein einzelnes Merkmal färbt nur **leicht** („Der Paul holt Brötchen.“). Die
+          **Standardsprache** ist überall verständlich („Paul holt Brötchen.“). Lenas Nachricht an Mia ist also stark
+          gefärbt, aber kein Dialekt.
+
+          **Merke: Frag zuerst, wer es liest oder hört, und dann, was bei der Person ankommen soll.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: "Dieselbe Aussage in mehreren Fassungen: Ordne sie vom Dialekt oder der stärksten Färbung (oben) zur Standardsprache."
+      - type: vue-component
+        id: dialekt-regler
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: dialekt-standard
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-dialekt }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [3, 0, 1, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [2, 1, 0, 3] }, seed: 1 }]
+      - type: matching
+        id: wann-dialekt
+        text: "Was passt jeweils am besten? Überlege zu jeder Lage, warum."
+        pairs:
+          - { left: "Anruf bei der Großtante, die mit dir Platt spricht", right: "Dialekt" }
+          - { left: "Durchsage beim Schulfest mit Gästen von weit her", right: "Standardsprache" }
+          - { left: "Anfeuern im Verein", right: "Alltagssprache mit regionaler Färbung" }
+        explanation: "Dialekt ist eure gemeinsame Sprache. Bei der Durchsage sollen auch Gäste von weit her alles verstehen. Beim Anfeuern zeigt die Färbung, dass ihr zusammengehört."
+      - type: single-choice
+        id: gestanden-fehler
+        text: "Jonas sagt zu einem Mitschüler aus dem Süden: „‚Ich bin gestanden‘ ist falsch!“ Was antwortest du?"
+        options:
+          - text: "„Im Süden ist das Standard, so wie im Norden ‚habe gestanden‘.“"
+            correct: true
+            info: "Regional und trotzdem Standard."
+          - text: "„Stimmt, das darf man nur sprechen, nie schreiben.“"
+            correct: false
+            info: "Es ist auch geschrieben Standard."
+          - text: "„Im Dialekt gibt es eben keine Regeln.“"
+            correct: false
+            info: "Dialekte haben Regeln."
+        explanation: "Ungewohnt ist nicht falsch."
+      - type: single-choice
+        id: missverstaendnis
+        text: "In Stuttgart bestellst du eine „Schrippe“, die Bedienung stutzt. Was hilft?"
+        options:
+          - text: Ein Wort nehmen, das beide Gegenden kennen.
+            correct: true
+            info: "„Brötchen“ hilft beiden."
+          - text: Das Wort langsam wiederholen.
+            correct: false
+            info: "Es bleibt unbekannt."
+          - text: Erklären, dass „Schrippe“ richtig ist.
+            correct: false
+            info: "Kein Wort ist richtiger."
+        explanation: "Standardsprache verbindet Regionen."
+  - type: section
+    id: selbst
+    title: Besuch aus Hamburg
+    blocks:
+      - type: open-task
+        id: besuch-nachricht
+        task: |
+          Deine Klasse in Niederbayern bekommt Besuch aus Hamburg. Mira hat für die Gäste entworfen (ausgedacht): „Am
+          Samstag holt euch der Felix ab. Er ist letztes Mal eine Stunde am Bahnhof gestanden, also schreibt bitte, wann ihr ankommt. Es gibt
+          Semmeln und Erdäpfelsalat, gell?“ Tom meint: „‚Ist gestanden‘ ist ein Fehler. Und alles Bayerische ist
+          peinlich.“
+
+          Schreib Mira, was sie ändern sollte und was bleiben darf, und widersprich Tom, wo nötig.
+        points:
+          - text: "„Semmeln“, „Erdäpfelsalat“: Gäste verstehen „Brötchen“ und „Kartoffelsalat“ sicherer."
+            source: /dialekt/merkmale/#regel
+          - text: "„ist gestanden“: kein Fehler, sondern Standard im Süden."
+            source: /dialekt/merkmale/#regel
+          - text: "„peinlich“: Regionale Sprache ist nicht falsch, sie zeigt Herkunft und Nähe."
+            source: /dialekt/passend/#regel
+          - text: "„der Felix“, „gell“: verständlich. Ob sie bleiben, hängt davon ab, wie vertraut es klingen soll."
+            source: /dialekt/passend/#regel
+        solution: |
+          „Schreib ‚Brötchen‘ und ‚Kartoffelsalat‘, sonst rätseln die Gäste. ‚Ist gestanden‘ ist bei uns Standard, Tom
+          irrt sich. Peinlich ist unsere Sprache auch nicht, sie zeigt, wo wir herkommen. ‚Der Felix‘ und ‚gell‘ dürfen
+          bleiben, weil es unter Gleichaltrigen locker klingen soll.“

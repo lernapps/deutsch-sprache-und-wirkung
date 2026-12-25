@@ -1,0 +1,114 @@
+# Sachlich (1) bis abwertend (5): 1 eine Person und eine Tat, 3 einige wiederholt, 4 Behauptung über alle,
+# 5 abwertendes Wort oder Vergleich. Erfundene Gruppen, keine Schimpfwörter.
+- {
+    botschaft: laerm,
+    stufe: 1,
+    text: "Gestern hat Kim beim Vorlesen dazwischengerufen.",
+    zuLinks: "eine Person, eine Tat und die Zeit",
+    zuRechts: "-",
+  }
+- {
+    botschaft: laerm,
+    stufe: 4,
+    text: "Die Gruppe B ist ständig laut.",
+    zuLinks: "etwas, das man hören kann",
+    zuRechts: "„ständig“, das für immer und alle gilt",
+  }
+- {
+    botschaft: laerm,
+    stufe: 5,
+    text: "Die aus Gruppe B sind alle Krawallmacher.",
+    zuLinks: "-",
+    zuRechts: "„alle“ und das abwertende Wort „Krawallmacher“",
+  }
+- {
+    botschaft: spiel,
+    stufe: 1,
+    text: "Ein Spieler vom FC Wolkenkuckucksheim hat gefoult.",
+    zuLinks: "eine Person und eine Tat",
+    zuRechts: "-",
+  }
+- {
+    botschaft: spiel,
+    stufe: 4,
+    text: "Die vom FC Wolkenkuckucksheim foulen immer.",
+    zuLinks: "der Bezug auf das Spiel",
+    zuRechts: "„immer“ und alle Spieler",
+  }
+- {
+    botschaft: spiel,
+    stufe: 5,
+    text: "Die vom FC Wolkenkuckucksheim sind doch alle Grobiane.",
+    zuLinks: "-",
+    zuRechts: "„alle“ und das abwertende Wort „Grobiane“",
+  }
+- {
+    botschaft: zork,
+    stufe: 1,
+    text: "Der Gast vom Planeten Zork kam gestern zu spät.",
+    zuLinks: "eine Person und eine Tat",
+    zuRechts: "-",
+  }
+- {
+    botschaft: zork,
+    stufe: 4,
+    text: "Zorkianer sind unpünktlich.",
+    zuLinks: "Worte ohne Schimpfwort",
+    zuRechts: "die Behauptung über alle Zorkianer",
+  }
+- {
+    botschaft: zork,
+    stufe: 5,
+    text: "Typisch Zork: benehmen sich wie die Gänse.",
+    zuLinks: "-",
+    zuRechts: "„Typisch“ und der Tiervergleich",
+  }
+- {
+    botschaft: chor,
+    stufe: 1,
+    text: "Die Neue im Chor hat noch nicht mitgesungen.",
+    zuLinks: "eine Person, ein beobachtbares Verhalten",
+    zuRechts: "-",
+  }
+- {
+    botschaft: chor,
+    stufe: 4,
+    text: "Die Neuen im Chor reden nie mit uns.",
+    zuLinks: "die Beschreibung des Verhaltens",
+    zuRechts: "„nie“, das für immer und alle gilt",
+  }
+- {
+    botschaft: chor,
+    stufe: 5,
+    text: "Die Neuen sind sowieso alle eingebildet.",
+    zuLinks: "-",
+    zuRechts: "„sowieso alle“ und das Urteil „eingebildet“",
+  }
+- {
+    botschaft: laerm,
+    stufe: 3,
+    text: "Manche aus Gruppe B waren diese Woche öfter laut.",
+    zuLinks: "„manche“ und „diese Woche“",
+    zuRechts: "„öfter“ über mehrere Tage",
+  }
+- {
+    botschaft: spiel,
+    stufe: 3,
+    text: "Einige vom FC Wolkenkuckucksheim spielen in letzter Zeit hart.",
+    zuLinks: "„einige“ statt alle",
+    zuRechts: "„in letzter Zeit“, kein einzelnes Spiel",
+  }
+- {
+    botschaft: zork,
+    stufe: 3,
+    text: "Manche Gäste vom Planeten Zork kommen oft zu spät.",
+    zuLinks: "„manche“ statt alle",
+    zuRechts: "„oft“, keine einzelne Tat",
+  }
+- {
+    botschaft: chor,
+    stufe: 3,
+    text: "Einige Neue im Chor reden selten mit uns.",
+    zuLinks: "„einige“ statt alle",
+    zuRechts: "„selten“, keine bestimmte Zeit",
+  }

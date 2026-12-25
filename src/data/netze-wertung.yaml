@@ -1,0 +1,48 @@
+# K-14, Steckbrief „wertung“. „verhüllend“/„abwertend“ nach DWDS (Stand 12/2026). Die Meldung nennt ein Wort mit anderer Wertung.
+- id: preisanpassung
+  kern: { wort: Preisanpassung, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      { art: aufwertend, spur: "„Ab Mai gibt es eine Preisanpassung.“", merkmal: "Vergleiche mit „Preiserhöhung“." }
+- id: preiserhoehung
+  kern: { wort: Preiserhöhung, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: neutral, spur: "„Ab Mai gibt es eine Preiserhöhung.“", merkmal: "Vergleiche mit „Preisanpassung“." }
+- id: minuswachstum
+  kern: { wort: Minuswachstum, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    wertung:
+      { art: aufwertend, spur: "„Die Wirtschaft hat ein Minuswachstum.“", merkmal: "Vergleiche mit „Schrumpfung“." }
+- id: freisetzen
+  kern: { wort: freisetzen, art: verb }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: aufwertend, spur: "„Die Firma setzt Mitarbeiter frei.“", merkmal: "Vergleiche mit „entlassen“." }
+- id: entlassen
+  kern: { wort: entlassen, art: verb }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: neutral, spur: "„Die Firma entlässt zehn Leute.“", merkmal: "Vergleiche mit „freisetzen“." }
+- id: residenz
+  kern: { wort: Seniorenresidenz, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: aufwertend, spur: "„Oma zieht in eine Seniorenresidenz.“", merkmal: "Vergleiche mit „Altersheim“." }
+- id: bruchbude
+  kern: { wort: Bruchbude, art: nomen, artikel: die }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: abwertend, spur: "„Er wohnt in einer Bruchbude.“", merkmal: "Vergleiche mit „altes Haus“." }
+- id: gequatsche
+  kern: { wort: Gequatsche, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: abwertend, spur: "„Hört mit dem Gequatsche auf!“", merkmal: "Vergleiche mit „Gespräch“." }
+- id: haus
+  kern: { wort: Haus, art: nomen, artikel: das }
+  nachbarn: []
+  steckbrief:
+    wertung: { art: neutral, spur: "„Sie wohnen in einem Haus.“", merkmal: "Vergleiche mit „Bruchbude“." }

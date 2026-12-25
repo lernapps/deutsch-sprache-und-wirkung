@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wenn es knirscht
+description: Störungen mit den zwei Ebenen erklären und aus einem Streit zur Sache zurückfinden.
+competencies: [sach-und-beziehungsebene]
+scope: |
+  Eine Störung entsteht, wenn jemand vor allem auf der Beziehungsebene hört oder antwortet, obwohl die Sache gemeint
+  war, oder umgekehrt. Dann streitet man über das Verhältnis, und die Sache bleibt offen. Es hilft, kurz die Beziehung
+  zu klären, die Sache ohne Vorwurfswörter („immer“, „typisch“) zu nennen, eine Ich-Botschaft zu sagen und zu bitten
+  oder zu fragen. Eine Gewähr ist das nicht.
+blocks:
+  - type: text
+    text: |
+      An einem einzelnen Satz kannst du jetzt Sache und Beziehung trennen. Im Gespräch folgt aber Antwort auf Antwort,
+      und plötzlich streitet ihr, ohne zu wissen, worüber. Wer sieht, wo das Gespräch abgebogen ist, kann es
+      zurückholen.
+  - type: section
+    id: einstieg
+    title: Wo ist das Ladekabel?
+    blocks:
+      - type: text
+        text: |
+          Ein ausgedachtes Gespräch:
+
+          1. Mia: „Hast du mein Ladekabel?“
+          2. Paul: „Immer bin ich schuld!“
+          3. Mia: „Du bist vielleicht empfindlich.“
+          4. Paul: „Und du nervst.“
+      - type: single-choice
+        id: einstieg-kabel
+        text: "In welchen Zeilen geht es noch um das Ladekabel?"
+        options:
+          - text: Nur in Zeile 1
+            correct: true
+            info: "Danach reden beide nur noch übereinander."
+          - text: In den Zeilen 1 und 2
+            correct: false
+            info: "Zeile 2 sagt nichts über das Kabel."
+          - text: In allen vier Zeilen
+            correct: false
+            info: "Niemand spricht später davon."
+        explanation: "Die Frage bleibt offen."
+  - type: section
+    id: regel
+    title: Abgebogen und zurück
+    blocks:
+      - type: text
+        text: |
+          Mia fragt nach einer Sache. Paul hört auf der Beziehungsebene „Du verdächtigst mich“ und antwortet darauf. Mia
+          antwortet nun auf Pauls Ton, und so geht es weiter. Eine solche **Störung** entsteht, wenn die eine Person die
+          Sache meint und die andere vor allem etwas über die Beziehung hört, oder umgekehrt. Schuld muss niemand allein sein: Es kann an Wörtern und Ton des Senders liegen oder an dem, was der Empfänger erwartet.
+
+          Zurück kommst du, wenn du zuerst kurz die Beziehung klärst („Ich will dir nichts vorwerfen.“) und dann die
+          **Sache** ohne „immer“ oder „typisch“ nennst. Dazu passt eine **Ich-Botschaft**, die sagt, wie es dir geht:
+          „Mein Akku ist fast leer, ich werde nervös.“ „Ich finde, du bist stur“ beginnt zwar mit „Ich“, ist aber ein
+          Urteil über den anderen. Am Ende steht eine Bitte oder Frage: „Hast du das Kabel gesehen?“ Eine Garantie ist das
+          nicht, aber die andere Person kann so wieder auf die Sache antworten.
+
+          **Merke: Streitet ihr über euch statt über die Sache, klär kurz die Beziehung und geh zur Sache zurück.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: "Bei welcher Fassung einer Botschaft ist die Störung am ehesten zu erwarten? Ordne, wie deutlich schon die Wörter über das Verhältnis sprechen."
+      - type: vue-component
+        id: ebenen-regler
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: sache-beziehung
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-ebenen }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [3, 1, 2, 0] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 2, 1, 3] }, seed: 1 }]
+      - type: matching
+        id: wo-abgebogen
+        text: "Drei Gespräche, drei Störungen. Was ist jeweils geschehen?"
+        pairs:
+          - left: "„Wann kommst du heim?“ – „Kontrollier mich nicht!“"
+            right: "Sachlich gemeint, als Vorwurf gehört."
+          - left: "Besorgt: „Du siehst müde aus.“ – „Danke, du auch nicht gerade frisch.“"
+            right: "Freundlich gemeint, als Kritik gehört."
+          - left: "Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Ich habe um sechs geschrieben.“"
+            right: "Als Vorwurf gemeint, nur sachlich verstanden."
+        explanation: "Auch eine rein sachliche Antwort kann stören."
+      - type: single-choice
+        id: tims-entwurf
+        text: "Tims Entwurf: „Meine Kopfhörer sind weg. Ich finde, du bist echt dreist. Hast du sie gesehen?“ Was sollte Tim ändern?"
+        options:
+          - text: Den zweiten Satz
+            correct: true
+            info: "Er beginnt mit „Ich“, urteilt aber über die andere Person."
+          - text: Den ersten Satz
+            correct: false
+            info: "Er nennt ohne Vorwurf die Sache."
+          - text: Den dritten Satz
+            correct: false
+            info: "Er fragt, ohne zu unterstellen."
+        explanation: "Eine Ich-Botschaft sagt, wie es Tim geht."
+  - type: section
+    id: selbst
+    title: Neles Frage
+    blocks:
+      - type: open-task
+        id: chat-klaeren
+        task: |
+          Nele und Deniz halten zusammen ein Referat. Letzte Woche hat Nele vor der Klasse gefragt: „Machst du überhaupt
+          mit, Deniz?“ Heute will Nele alle Folien zusammenfügen. Der Chat (ausgedacht):
+
+          - Nele: „Hast du deine Folien schon hochgeladen?“
+          - Deniz: „Du tust immer so, als ob ich nichts mache!“
+          - Nele: „Typisch, gleich beleidigt.“
+
+          Nele fragt dich: „Ich habe doch nur gefragt! Was ist passiert, und was schreibe ich jetzt?“ Erkläre es und
+          entwirf die Nachricht.
+        points:
+          - text: "Deniz hört in der Frage nach den Folien Misstrauen, wohl wegen letzter Woche."
+            source: /ebenen/stoerungen/#regel
+          - text: "„Typisch, gleich beleidigt“ ist keine Frage, sondern ein Urteil über Deniz."
+            source: /ebenen/trennen/#regel
+          - text: "Die Nachricht nimmt „typisch“ zurück oder sagt, dass Nele Deniz nichts vorwirft."
+            source: /ebenen/stoerungen/#regel
+          - text: "Sie fragt nach den Folien und sagt, dass Nele sie heute zusammenfügen will."
+            source: /ebenen/stoerungen/#regel
+        solution: |
+          „Deniz hat wohl wie letzte Woche gehört, dass du an der Mitarbeit zweifelst. ‚Typisch, gleich beleidigt‘ war
+          dann ein Urteil. Schreib: ‚Sorry für das „typisch“, ich wollte dir nichts vorwerfen. Ich will heute alles
+          zusammenfügen. Wie weit sind deine Folien?‘“

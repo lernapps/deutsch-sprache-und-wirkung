@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/kommunikationsmodell
+recapTitles:
+  deutsch/kommunikationsmodell: "Kommunikationsmodell"
+scope: |
+  Im Kommunikationsmodell schickt ein Sender eine Nachricht an einen Empfänger. Ein Missverständnis entsteht, wenn der
+  Empfänger etwas anderes versteht, als der Sender meint.
+blocks:
+  - type: text
+    text: |
+      Bei Nominalstil und Fachsprache ging es darum, ob jemand deine Sätze versteht. Manchmal versteht eine Freundin aber
+      jedes Wort deiner Nachricht und ist trotzdem sauer. Um so etwas klären zu können, brauchst du ein einfaches
+      **Kommunikationsmodell**: Ein **Sender** schickt eine **Nachricht** an einen **Empfänger**. Versteht der Empfänger
+      etwas anderes, als der Sender meint, entsteht ein **Missverständnis**.
+  - type: matching
+    id: modell-teile
+    text: "Opa schreibt Lea: „Komm um acht.“ Er meint morgens, Lea liest „abends“. Ordne zu."
+    pairs:
+      - { left: "Sender", right: "Opa" }
+      - { left: "Nachricht", right: "„Komm um acht.“" }
+      - { left: "Empfänger", right: "Lea" }
+      - { left: "Missverständnis", right: "Morgens ist gemeint, abends wird verstanden." }
+    explanation: "Die Nachricht kommt an, aber nicht so, wie sie gemeint war."

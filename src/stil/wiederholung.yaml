@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/nominalisierung-grossschreiben
+recapTitles:
+  deutsch/nominalisierung-grossschreiben: "Großschreibung von Nominalisierungen"
+scope: |
+  Verben und Adjektive, die als Nomen gebraucht werden, schreibt man groß: „ankommen“ wird „das Ankommen“, „schön“ wird
+  „das Schöne“. Man erkennt sie oft an einem Artikel oder an „beim“ und „zum“.
+blocks:
+  - type: text
+    text: |
+      Beim Dialekt hast du gesehen: Wie du etwas sagst, hängt davon ab, wem du es sagst und wozu. Auch in der
+      Standardsprache hast du diese Wahl. Ein Zettel in der Sporthalle, ein Protokoll oder ein Arztbericht klingen
+      anders als du beim Erzählen. In diesem Kapitel findest du heraus, woran das liegt, damit du solche Texte
+      verstehst und selbst passend schreibst.
+
+      Dabei werden oft aus Verben Nomen, und die schreibt man groß: Aus „ankommen“ wird „das **A**nkommen“, aus
+      „schön“ wird „das **S**chöne“. Du erkennst das oft an einem Artikel (das, ein) oder an „beim“ und „zum“:
+      „beim **L**esen“, „zum **L**ernen“.

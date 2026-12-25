@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fachsprache
+description: Merkmale einer Fachsprache in Wortschatz und Satzbau erkennen und beschreiben.
+competencies: [fachsprache]
+scope: |
+  Fachsprache ist die Sprache eines Fachs, zum Beispiel Medizin, Technik oder Recht. Im Wortschatz hat sie Fachwörter
+  mit genau festgelegter Bedeutung, Fremdwörter und lange Zusammensetzungen. Im Satzbau sind Passiv, unpersönliche
+  Sätze („man“, „es kommt zu“) und Nominalstil häufig. Unter Fachleuten ist sie genau, für andere oft schwer. Ein
+  Fremdwort allein macht noch keine Fachsprache.
+blocks:
+  - type: text
+    text: |
+      Nominalstil begegnet dir besonders dort, wo Fachleute schreiben: beim Arzt, im Biologiebuch, in der Werkstatt.
+      Wenn du weißt, was solche Texte besonders macht, kannst du gezielt nachfragen und sie anderen erklären.
+  - type: section
+    id: einstieg
+    title: Zum Arzt
+    blocks:
+      - type: single-choice
+        id: einstieg-arzt
+        text: "Du sagst: „Ich hab mir den Arm gebrochen.“ Im Arztbericht steht: „Fraktur der linken Speiche.“ Was sagt der Bericht zusätzlich?"
+        options:
+          - text: Welcher Knochen es ist und auf welcher Seite.
+            correct: true
+            info: "„Speiche“ ist einer der beiden Unterarmknochen, „links“ die Seite."
+          - text: Dass der Bruch beim Bewegen sehr weh tut.
+            correct: false
+            info: "Darüber sagt der Bericht nichts."
+          - text: Wie und wo der Unfall passiert ist.
+            correct: false
+            info: "Auch darüber sagt er nichts."
+        explanation: "Fachsprache nennt Dinge genau, damit Fachleute nichts verwechseln."
+  - type: section
+    id: regel
+    title: Warum Fachleute anders schreiben
+    blocks:
+      - type: definition
+        term: Fachsprache
+        explanation: Die Sprache eines Fachs wie Medizin, Technik oder Recht, mit genau festgelegten Wörtern.
+      - type: text
+        text: |
+          „Arm gebrochen“ reicht zu Hause. In der Praxis muss klar sein, welcher Knochen auf welcher Seite gemeint ist,
+          damit niemand etwas verwechselt. Darum hat jedes Fach Wörter mit **genau festgelegter Bedeutung**, etwa
+          „Fraktur“ oder „Algorithmus“. Viele sind Fremdwörter oder lange Zusammensetzungen wie „Herzmuskulatur“. Ein
+          Fremdwort allein macht aber noch keine Fachsprache: „cool“ ist Alltagssprache.
+
+          Auch der Satzbau ist oft besonders. Fachtexte beschreiben Vorgänge, bei denen es weniger darauf ankommt, wer
+          sie ausführt. Deshalb stehen dort häufig das **Passiv** („Die Probe wird erwärmt.“), Sätze mit **man** („Man
+          misst die Temperatur.“) und der **Nominalstil** („Nach Erwärmung der Probe …“).
+
+          Für Fachleute ist das knapp und genau. Wer die Wörter nicht kennt, braucht eine Erklärung.
+
+          **Merke: Frag bei einem Fachtext immer, wer ihn verstehen soll.**
+  - type: section
+    id: uebung
+    title: Fachtexte durchschauen
+    blocks:
+      - type: multiple-choice
+        id: merkmale-bericht
+        text: "„Die Wundversorgung erfolgt unter Lokalanästhesie.“ Was macht daraus Fachsprache?"
+        options:
+          - text: Ein Fachwort
+            correct: true
+            info: "„Lokalanästhesie“ ist in der Medizin festgelegt."
+          - text: Nominalstil
+            correct: true
+            info: "„Wundversorgung“ trägt die Handlung."
+          - text: Passiv
+            correct: false
+            info: "Es fehlt „wird“ mit Partizip."
+          - text: Ein Satz mit „man“
+            correct: false
+            info: "„man“ kommt nicht vor."
+        explanation: "Wortschatz und Satzbau wirken zusammen."
+      - type: matching
+        id: satzbau
+        text: "Drei Sätze aus einem Laborheft (ausgedacht): Was ist am Satzbau besonders?"
+        pairs:
+          - { left: "Die Lösung wird zwei Minuten gerührt.", right: "Passiv" }
+          - { left: "Danach gibt man drei Tropfen Essig dazu.", right: "unbestimmte Person" }
+          - { left: "Nun erfolgt die Messung der Temperatur.", right: "Nominalstil" }
+        explanation: "Alle drei rücken den Vorgang nach vorn, nicht die Person."
+      - type: text
+        text: "Das Fachwort ist genauer festgelegt als das Alltagswort. Lies, was geschieht, und wähle."
+      - type: vue-component
+        id: fach-netz
+        component: Wortnetz
+        props:
+          modus: einsetzen
+          netze: { data: netze-fach }
+          texte: { data: meldungen }
+        examples:
+          accepted: [{ answer: ["Fraktur"], seed: 1 }]
+          rejected: [{ answer: ["Prellung"], seed: 1 }]
+      - type: text
+        text: "Ordne die Fassungen einer Aussage von der Alltagssprache zur Fachsprache."
+      - type: vue-component
+        id: fach-regler
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: alltag-fach
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-fach }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [2, 1, 0] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2] }, seed: 1 }]
+  - type: section
+    id: selbst
+    title: Eine Nachricht für Opa
+    blocks:
+      - type: open-task
+        id: erklaeren
+        task: |
+          Dein Opa zeigt dir eine Meldung auf seinem Tablet (ausgedacht): „Vor der Installation des Updates ist eine
+          Datensicherung durchzuführen. Anschließend wird das Endgerät neu gestartet.“ Er schimpft: „Die können kein
+          normales Deutsch!“
+
+          Schreib ihm, was er der Reihe nach wissen muss und was du von seinem Vorwurf hältst.
+        points:
+          - text: "„Datensicherung“: Er soll zuerst eine Kopie seiner Dateien oder Fotos anderswo speichern."
+            source: /stil/fachsprache/#regel
+          - text: "Reihenfolge: erst sichern, dann Update installieren, dann neu starten."
+            source: /stil/umformen/#regel
+          - text: "Neustart: Die Meldung lässt offen, ob Opa oder das Gerät ihn ausführt."
+            source: /stil/fachsprache/#regel
+          - text: "Vorwurf: Das Deutsch ist nicht falsch. „Endgerät“ passt für alle Geräte, für Opa wäre „Tablet“ verständlicher."
+            source: /stil/fachsprache/#regel
+        solution: |
+          „Opa, speichere zuerst eine Kopie deiner Fotos woanders. Installiere dann das Update. Danach wird das Tablet neu
+          gestartet. Ob es das selbst macht, steht nicht da. Wenn nichts passiert, starte es neu. Falsch ist das Deutsch
+          nicht: ‚Endgerät‘ meint Tablet, Handy und Laptop zugleich. Für dich wäre ‚Tablet‘ aber leichter gewesen.“

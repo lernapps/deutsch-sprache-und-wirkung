@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sprache wandelt sich
+summary: Warum sich Deutsch verändert und was das für deine Texte heißt.
+pages: [wiederholung, ursachen, formen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wandel/ursachen/#warum-uni
+        - /wandel/ursachen/#was-geaendert
+        - /wandel/formen/#standard-wahl
+        - /wandel/formen/#formen-art

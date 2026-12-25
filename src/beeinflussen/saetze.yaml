@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze, die lenken
+description: Entdecken, wie eine Frage die Antwort vorgibt, Verallgemeinerungen prüfen und vor einer Abstimmung sachlich urteilen.
+competencies: [manipulation-durch-sprache]
+scope: |
+  Sätze können informieren oder beeinflussen. Beeinflussende Mittel sind Suggestivfragen (die die Antwort vorgeben),
+  Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Entlarven: Was soll ich glauben, und
+  was weiß ich wirklich? Wer genau? Was passiert wirklich? Ein lenkender Text kann trotzdem für eine gute Sache werben.
+blocks:
+  - type: text
+    text: |
+      Ein einzelnes Wort kann eine Sache färben. Ein ganzer Satz kann noch mehr: dir eine Antwort in den Mund legen, etwa
+      wenn du im Klassenrat abstimmen sollst.
+  - type: section
+    id: einstieg
+    title: Sag mal Nein
+    blocks:
+      - type: example
+        title: Zwei Fragen zum selben Vorschlag (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Mia:** „Sollen wir neue Bänke für den Pausenhof beantragen?“
+
+              **Ben:** „Jeder sieht doch, dass es so nicht weitergeht. Wollt ihr etwa weiter auf dem kalten Boden hocken?“
+      - type: single-choice
+        id: einstieg-frage
+        text: "Antworte beiden in Gedanken mit „Nein“. Bei wem fühlt sich das seltsam an, und warum?"
+        options:
+          - text: "Bei Mia, weil sie genau nach einer Entscheidung fragt."
+            correct: false
+            info: "Hier kannst du ruhig Nein sagen: Dann gibt es keinen Antrag."
+          - text: "Bei Ben, weil ein Nein klingt, als wolltest du auf dem Boden sitzen."
+            correct: true
+            info: "Ben hat die Antwort schon in die Frage gepackt."
+          - text: "Bei beiden gleich, weil beide etwas mit Bänken wollen."
+            correct: false
+            info: "Nur eine Frage beschreibt, was ein Nein angeblich bedeutet."
+        explanation: "Nur eine Frage lässt dir die Wahl."
+  - type: section
+    id: regel
+    title: Wie ein Satz schiebt
+    blocks:
+      - type: definition
+        term: Suggestivfrage
+        explanation: Eine Frage, die eine bestimmte Antwort vorgibt.
+      - type: definition
+        term: Verallgemeinerung
+        explanation: Eine Aussage über „alle“, „immer“ oder „niemand“, die sich nur auf wenige Fälle stützt oder auf gar keine.
+      - type: text
+        text: |
+          Bens Satz schiebt doppelt. Als **Suggestivfrage** beschreibt er das Nein so unangenehm, dass du Ja sagen sollst.
+          Und „Jeder sieht doch“ ist eine **Verallgemeinerung**: Wer genau, und woher weiß Ben das? Auch Beschönigungen und Schlagwörter lenken. Am stärksten schiebt die Suggestivfrage, denn sie liefert die Antwort gleich mit; in den Übungen zählt sie darum doppelt. Nicht jede Frage ohne Antwortwunsch ist gleich schlimm:
+          „Wer mag schon Regen?“ ist rhetorisch. Suggestiv wird es, wenn dir so eine Entscheidung untergeschoben wird.
+
+          **Merke: Frag, was du glauben sollst und was du wirklich weißt.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: beeinflussen-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: informieren-beeinflussen
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [5, 1, 4, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [1, 5, 2, 4] }, seed: 1 }]
+      - type: text
+        text: "Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu beeinflussend."
+      - type: vue-component
+        id: beeinflussen-reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: informieren-beeinflussen
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [0, 2, 3, 1] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [1, 3, 2, 0] }, seed: 1 }]
+      - type: multiple-choice
+        id: flugblatt
+        text: "Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollt ihr, dass wir im Matsch spielen? Stimmt für die Zukunft!“ Welche Mittel stecken darin?"
+        options:
+          - text: Verallgemeinerung
+            correct: true
+            info: "„Alle wissen“: Wer sind alle?"
+          - text: Beschönigung
+            correct: false
+            info: "Nichts wird verharmlost, eher im Gegenteil."
+          - text: Suggestivfrage
+            correct: true
+            info: "Ein Nein klänge wie: Ja, spielt im Matsch."
+          - text: Schlagwort
+            correct: true
+            info: "„Zukunft“ sagt nicht, was geschehen soll."
+        explanation: "Informierend wäre: was zur Abstimmung steht."
+  - type: section
+    id: selbst
+    title: Vor der Abstimmung
+    blocks:
+      - type: open-task
+        id: sachlich-schreiben
+        task: |
+          Am Dienstag stimmt deine Schule über die Bücherei ab. Alles ausgedacht.
+
+          **Flugblatt:** „Alle wollen längere Öffnungszeiten! Wollt ihr etwa, dass Lesen bei uns keine Zukunft
+          hat? Wir optimieren die Öffnungszeiten. Stimmt mit Ja!“
+
+          **Protokoll des Schülerrats:** Bisher ist die Bücherei an fünf Tagen bis 13 Uhr offen. Vorschlag: nur noch drei
+          Tage, dafür bis 16 Uhr. Bei Nein bleibt alles wie bisher. Befragt wurden 38 von 400, 30 davon wollen längere
+          Zeiten.
+
+          Dein Mitschüler Toni schreibt: „Muss ich mit Ja stimmen, sonst macht die Bücherei zu?“ Antworte Toni in vier bis
+          sechs Sätzen, ohne selbst zu drängen.
+        points:
+          - text: "Bei Nein schließt nichts. „Wollt ihr etwa …“ unterstellt das nur."
+            source: /beeinflussen/saetze/#regel
+          - text: "Hinter „optimieren“ steckt: drei statt fünf Tage, dafür bis 16 statt 13 Uhr."
+            source: /beeinflussen/woerter/#regel
+          - text: "Nicht „alle“: Gefragt wurden nur 38 von 400, und 8 davon wollten es nicht."
+            source: /beeinflussen/saetze/#regel
+          - text: "Der Vorschlag kann trotzdem gut sein: längere Nachmittage gegen zwei Tage weniger."
+            source: /beeinflussen/saetze/#regel
+        solution: |
+          „Nein, Toni, die Bücherei macht nicht zu: Bei Nein bleibt alles wie bisher. Beim Ja wäre sie nur noch drei statt
+          fünf Tage offen, dafür bis 16 statt 13 Uhr. Dass alle das wollen, stimmt nicht: Nur 38 von 400 wurden gefragt, 30 waren dafür. Überleg, was dir wichtiger ist: nachmittags hinzugehen oder an mehr Tagen.“

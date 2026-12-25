@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Sprache und Wirkung
+intro: |
+  Sprache verändert sich, klingt je nach Region und Fach verschieden und wirkt: sachlich, verletzend oder
+  beeinflussend. Hier lernst du, das zu erkennen und selbst zu steuern. Du ordnest ein, formst Sätze um, begründest
+  Wirkungen und schreibst verletzende oder manipulierende Äußerungen sachlich.
+languages: [de]
+chapters: [wandel, dialekt, stil, ebenen, beeinflussen, abwertung]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: DWDS, Digitales Wörterbuch der deutschen Sprache
+    url: https://www.dwds.de/
+  - title: Atlas zur deutschen Alltagssprache
+    url: https://www.atlas-alltagssprache.de/
+  - title: Europäische Charta der Regional- oder Minderheitensprachen (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Europ%C3%A4ische_Charta_der_Regional-_oder_Minderheitensprachen
+  - title: Brüder Grimm, Der Froschkönig (1857), Wikisource
+    url: https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
+scope:
+  text: |
+    Die App übt sechs Themen zur Wirkung von Sprache: Gründe für Sprachwandel, Merkmale eines Dialekts, Nominal- und
+    Verbalstil mit Fachsprache, Sach- und Beziehungsebene, sprachliche Mittel der Beeinflussung und diskriminierende
+    Sprache. Die Beispiele sind erfunden und dienen nur zum Üben.
+  out:
+    - Rhetorische Figuren als eigener Stoff
+    - Werbung als Textsorte und Falschmeldungen
+    - Sachlich schreiben als Schreibform
+tutor:
+  rules: |
+    Hilf dem Kind, die Probe selbst zu machen, statt die Antwort zu nennen. Nimm keine abwertenden Wörter in den Mund.

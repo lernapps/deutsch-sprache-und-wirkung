@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: [deutsch/nachricht-und-kommentar, deutsch/rhetorische-figuren]
+recapTitles:
+  deutsch/nachricht-und-kommentar: "Nachricht und Kommentar"
+  deutsch/rhetorische-figuren: "Rhetorische Figuren"
+scope: |
+  Eine Nachricht informiert sachlich, ein Kommentar sagt, was jemand davon hält. Rhetorische Figuren wie die
+  rhetorische Frage oder die Antithese sind sprachliche Mittel, die wirken sollen.
+blocks:
+  - type: text
+    text: |
+      Im letzten Kapitel hast du gesehen: Ein Satz spricht über eine Sache und zeigt nebenbei, wie jemand zu dir steht.
+      Zettel, Flugblätter und Werbung können noch etwas: dich in eine Richtung schieben, etwa wenn du vor einer Abstimmung
+      in der Schule entscheiden sollst. Wie das geht, untersuchst du hier. Dafür brauchst du zwei Dinge.
+
+      Erstens: Eine **Nachricht** sagt, was geschah. Ein **Kommentar** sagt, was jemand davon hält.
+
+      Zweitens: **Rhetorische Figuren** sind sprachliche Mittel, die wirken sollen. Eine **rhetorische Frage** will zum
+      Beispiel keine Antwort: „Wer will das schon?“

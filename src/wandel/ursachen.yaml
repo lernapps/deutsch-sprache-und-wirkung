@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Warum ändert sich Sprache?
+description: An einer alten Postkarte entdecken, was sich an Wörtern ändert, und erklären, warum.
+competencies: [sprachwandel]
+scope: |
+  Zwei Fragen werden getrennt. Was ändert sich? Ein neues Wort kommt dazu, ein Wort wird durch ein anderes ersetzt, eine
+  Form wird gekürzt, eine Bedeutung kommt dazu oder verschiebt sich, eine Schreibung wird neu geregelt. Warum? Neue Sachen
+  brauchen Namen, Kontakt mit anderen Sprachen bringt Wörter, häufig Gebrauchtes wird aus Bequemlichkeit kürzer, und
+  manches wird von einer Stelle festgelegt. Gründe können zusammenwirken. Wandel ist kein Verfall.
+blocks:
+  - type: text
+    text: |
+      Du weißt: Wörter können ihre Bedeutung ändern und aus anderen Sprachen kommen. Jetzt fragst du: **Warum** passiert
+      das? Wenn du es weißt, kannst du mitreden, wenn jemand schimpft: „Überall Anglizismen, die Sprache verfällt!“ (**Anglizismen** sind Wörter aus dem Englischen.)
+  - type: section
+    id: einstieg
+    title: Eine Postkarte von 1905
+    blocks:
+      - type: example
+        title: Zweimal dieselbe Nachricht (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Postkarte, 1905:** „Liebe Grete, der Onkel holte mich mit dem Automobil ab. Er hat jetzt einen
+              Fernsprecher! Zurück nehme ich den Omnibus. Schön, daß wir uns bald sehen. Deine Frieda“
+
+              **So klänge sie heute:** „Liebe Grete, der Onkel hat mich mit dem Auto abgeholt. Er hat jetzt Telefon!
+              Zurück nehme ich den Bus. Schön, dass wir uns bald sehen. Deine Frieda“
+      - type: multiple-choice
+        id: postkarte-funde
+        text: "Frieda hat damals nichts falsch gemacht. Vergleiche die beiden Fassungen: Wo wurde ein Wort nur kürzer?"
+        options:
+          - text: "„Automobil“ → „Auto“"
+            correct: true
+            info: "Dasselbe Wort, nur das Ende fehlt."
+          - text: "„Omnibus“ → „Bus“"
+            correct: true
+            info: "Auch hier dasselbe Wort, diesmal fehlt der Anfang."
+          - text: "„Fernsprecher“ → „Telefon“"
+            correct: false
+            info: "Das ist kein kürzeres Stück desselben Wortes, sondern ein anderes Wort."
+          - text: "„daß“ → „dass“"
+            correct: false
+            info: "Gesprochen klingt es gleich, und es ist nicht kürzer. Nur die Schreibung ist anders."
+        explanation: "Wenige Zeilen, drei Arten von Änderung: gekürzt, ersetzt, anders geschrieben."
+  - type: section
+    id: regel
+    title: Was sich ändert und warum
+    blocks:
+      - type: definition
+        term: Sprachwandel
+        explanation: Die Veränderung einer Sprache im Lauf der Zeit, in Wörtern, Bedeutungen, Schreibung und Grammatik.
+      - type: text
+        text: |
+          **Was** hat sich geändert, und **warum**?
+
+          **Gekürzt** wurden „Automobil“ und „Omnibus“. Die Sache blieb, das Wort wurde bequemer: Was man oft sagt, sagt man
+          knapp. 
+
+          **Ersetzt** wurde „Fernsprecher“ durch „Telefon“. Geplant war es umgekehrt: Die Post hatte „Fernsprecher“ in den 1870er-Jahren eingeführt, damit niemand mehr „Telefon“ sagt. Im Alltag gewann trotzdem „Telefon“, vermutlich auch, weil „Telefon“ kürzer ist und in vielen
+          Sprachen ähnlich klingt. Ob ein festgelegtes Wort bleibt, entscheiden die Sprechenden.
+
+          **Anders geschrieben** wird „daß“, weil die Rechtschreibung neu geregelt wurde
+          (beschlossen 1996, gültig seit 1998).
+
+          Nicht auf der Karte: Ein **neues Wort** braucht man vor allem für eine **neue
+          Sache**, und oft kommt es durch **Kontakt** mit einer anderen Sprache. Bei „Podcast“ wirken beide Gründe zusammen:
+          Die Sache war neu, und ihr Name kam aus dem Englischen. Und manchmal bekommt ein altes Wort eine **zweite
+          Bedeutung**: Die „Maus“ am Computer heißt so, weil ihre Form an das Tier erinnert.
+
+          **Merke: Frag zuerst, was sich geändert hat, und dann, warum.**
+  - type: section
+    id: uebung
+    title: Erkläre den Wandel
+    blocks:
+      - type: single-choice
+        id: warum-uni
+        text: "Aus „Universität“ ist im Alltag „Uni“ geworden. Welche Erklärung überzeugt?"
+        options:
+          - text: Wer ein langes Wort sehr oft sagt, macht es sich kürzer.
+            correct: true
+            info: "Wie bei Omnibus und Automobil: Die Sache blieb, die Form wurde kürzer."
+          - text: Die Hochschulen wurden neu, darum brauchten sie neue Namen.
+            correct: false
+            info: "„Uni“ meint dieselbe Einrichtung wie „Universität“. Neu ist nur die Form."
+          - text: Eine Rechtschreibregel hat lange Wörter am Ende beschnitten.
+            correct: false
+            info: "Regeln legen fest, wie man ein Wort schreibt. Sie haben „Universität“ nicht gekürzt."
+        explanation: "„Universität“ gibt es weiter, in Briefen und Zeugnissen."
+      - type: matching
+        id: was-geaendert
+        text: "Neue Fälle. Was hat sich jeweils geändert?"
+        pairs:
+          - { left: "„Schiffahrt“ → „Schifffahrt“", right: "Schreibung" }
+          - { left: "„Fotografie“ → „Foto“", right: "Kürzung" }
+          - { left: "Am Bahnhof: „Perron“ → „Bahnsteig“", right: "Ersatz durch ein anderes Wort" }
+          - { left: "„Virus“ auch für ein Schadprogramm", right: "neue Bedeutung" }
+          - { left: "„Selfie“", right: "neues Wort" }
+        explanation: "Erst wenn klar ist, was sich geändert hat, kann man nach dem Grund fragen."
+      - type: single-choice
+        id: warum-streamen
+        text: "Schwerer: Warum sagt heute fast jeder „streamen“?"
+        options:
+          - text: Die Tätigkeit war neu, und ihr Name kam gleich aus dem Englischen mit.
+            correct: true
+            info: "Zwei Gründe zusammen: neue Sache und Kontakt."
+          - text: Ein altes deutsches Wort dafür war zu lang und wurde abgekürzt.
+            correct: false
+            info: "„streamen“ ist keine Kurzform eines deutschen Wortes, es kommt von englisch „to stream“."
+          - text: Eine Behörde hat das deutsche Wort durch ein englisches ersetzt.
+            correct: false
+            info: "Niemand hat es vorgeschrieben. Es verbreitete sich, weil Menschen es benutzten."
+        explanation: "„Woher kommt das Wort?“ und „Wozu brauchte man eines?“ sind zwei Fragen. Beide Antworten zählen."
+      - type: single-choice
+        id: fernsprecher-lehre
+        text: "Ein Verein will, dass alle statt „Laptop“ nur noch „Klapprechner“ sagen. Was lehrt der „Fernsprecher“?"
+        options:
+          - text: Ein Vorschlag setzt sich nur durch, wenn viele Menschen ihn benutzen.
+            correct: true
+            info: "Die Post führte „Fernsprecher“ ein, im Alltag blieb trotzdem „Telefon“."
+          - text: Deutsche Ersatzwörter verschwinden immer nach wenigen Jahren wieder.
+            correct: false
+            info: "„Immer“ stimmt nicht: „Bahnsteig“ hat „Perron“ in Deutschland abgelöst."
+          - text: Was einmal festgelegt wurde, sagen danach alle Menschen im Alltag.
+            correct: false
+            info: "Gerade das ist beim „Fernsprecher“ nicht passiert."
+        explanation: "Eine Regel kann die Schreibung in Schule und Ämtern bestimmen. Welche Wörter man im Alltag sagt, lässt sich kaum vorschreiben."
+  - type: section
+    id: schlimm
+    title: Ist das schlimm?
+    blocks:
+      - type: text
+        text: |
+          Wandel ist nicht **Verfall**: Die Karte von 1905 ist kein besseres Deutsch. Fremde Wörter kamen schon immer. „Fenster“ stammt aus dem Lateinischen und ist längst ein
+          Lehnwort, das niemandem auffällt. Auch neue Wörter passen sich an: Aus englisch „to chill“ wird „ich habe
+          gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann, wenn deine Leser es nicht kennen.
+      - type: single-choice
+        id: chillen-deutsch
+        text: "Jemand sagt: „‚chillen‘ ist kein Deutsch.“ Was spricht dagegen?"
+        options:
+          - text: Es wird wie ein deutsches Verb gebeugt, etwa „gechillt“.
+            correct: true
+            info: "Die Formen mit ge-…-t zeigen, dass sich das Wort angepasst hat."
+          - text: Es ist ein altes Erbwort, das man nur vergessen hatte.
+            correct: false
+            info: "Es kommt von englisch „to chill“."
+          - text: Eine Rechtschreibregel hat es zu Deutsch erklärt.
+            correct: false
+            info: "Keine Regel macht ein Wort deutsch. Entscheidend ist, wie man es benutzt."
+        explanation: "Fremde Herkunft und deutsche Formen schließen sich nicht aus."
+  - type: section
+    id: selbst
+    title: Urgroßmutters Tagebuch
+    blocks:
+      - type: open-task
+        id: tagebuch-erklaeren
+        task: |
+          Deine kleine Schwester liest in einem alten Tagebuch (ausgedacht): „Am Sonntag waren wir im **Kinematographen**.
+          Das **Billett** war billig. An der **Thür** stand ein Herr.“ Sie fragt: „Konnte man früher kein richtiges
+          Deutsch?“ Antworte ihr in drei bis vier Sätzen und erkläre alle drei fett gedruckten Wörter.
+        points:
+          - text: "Fehler: Ich habe gesagt, dass das keine Fehler sind. Damals schrieb und sprach man so."
+            source: /wandel/ursachen/#schlimm
+          - text: "„Kinematograph“: Daraus wurde „Kino“. Das lange Wort wurde gekürzt, weil man es oft sagte."
+            source: /wandel/ursachen/#regel
+          - text: "„Billett“: Dafür sagt man heute „Eintrittskarte“. Hier wurde ein Wort durch ein anderes ersetzt."
+            source: /wandel/ursachen/#regel
+          - text: "„Thür“: Heute „Tür“. Nur die Schreibung wurde neu geregelt, gesprochen klingt es gleich."
+            source: /wandel/ursachen/#regel
+        solution: |
+          „Das sind keine Fehler, so war es damals richtig. ‚Kinematograph‘ war vielen zu lang, darum sagen wir ‚Kino‘.
+          Statt ‚Billett‘ hat sich ein anderes Wort durchgesetzt, ‚Eintrittskarte‘. Und ‚Thür‘ klingt wie unsere ‚Tür‘, nur
+          die Rechtschreibung wurde geändert.“

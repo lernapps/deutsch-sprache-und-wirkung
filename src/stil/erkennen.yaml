@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stil erkennen
+description: Verbalstil und Nominalstil unterscheiden und wissen, wann welcher hilft.
+competencies: [nominalstil-und-verbalstil]
+scope: |
+  Im Verbalstil tragen Verben die Handlung, im Nominalstil Nomen, oft mit einem Verb, das wenig sagt („erfolgt“,
+  „kommt zu“). Die Probe: Welches Wort sagt, was geschieht? Nominalstil verdichtet und klingt amtlich, ist aber
+  schwerer zu lesen. Er passt eher für Überschriften, Protokolle und Fachtexte, der Verbalstil für Erklärungen und
+  Anleitungen.
+blocks:
+  - type: text
+    text: |
+      Du weißt: Aus Verben können Nomen werden. Das verändert, wie ein Satz klingt und was er dir verrät. Wenn du das
+      durchschaust, verstehst du auch den steifen Aushang in der Sporthalle und weißt, ob du selbst etwas tun sollst.
+  - type: section
+    id: einstieg
+    title: Zwei Zettel an der Hallentür
+    blocks:
+      - type: example
+        title: Dieselbe Bitte, zweimal (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Zettel 1:** „Wer als Letzter geht, schließt die Fenster.“
+
+              **Zettel 2:** „Am Ende ist die Schließung der Fenster erforderlich.“
+      - type: multiple-choice
+        id: einstieg-amt
+        text: "Vergleiche genau: Was ist bei Zettel 2 anders als bei Zettel 1?"
+        options:
+          - text: Aus „schließt“ ist ein Nomen geworden.
+            correct: true
+            info: "„Schließung“ kommt von „schließen“."
+          - text: Er verlangt, dass die Fenster offen bleiben.
+            correct: false
+            info: "Auch Zettel 2 will geschlossene Fenster."
+          - text: Es steht nicht mehr da, wer es tun soll.
+            correct: true
+            info: "„Wer als Letzter geht“ ist verschwunden."
+        explanation: "Die Bitte ist dieselbe, aber sie ist anders gebaut."
+  - type: section
+    id: regel
+    title: Wo steckt die Handlung?
+    blocks:
+      - type: definition
+        term: Verbalstil
+        explanation: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
+      - type: definition
+        term: Nominalstil
+        explanation: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt oft amtlich.
+      - type: text
+        text: |
+          Auf Zettel 1 sagt das Verb „**schließt**“, was geschieht, und davor steht, wer es tut. Auf Zettel 2 steckt es
+          im Nomen „**Schließung**“. „ist erforderlich“ sagt nur noch, dass es nötig ist. Weil ein Nomen ohne eine
+          handelnde Person auskommt, kann diese verschwinden. So wird der Satz knapp und amtlich, aber du musst
+          überlegen, wer gemeint ist.
+
+          Neben solchen Nomen steht oft ein Verb, das wenig sagt: **erfolgen, stattfinden, durchführen, kommen zu**. Die
+          Zahl der Nomen entscheidet dagegen nicht: „Der Hund frisst den Knochen.“ hat zwei, aber „frisst“ sagt, was
+          geschieht. Viele Sätze liegen auch dazwischen und mischen beides.
+
+          Keiner der Stile ist der bessere. Eine Überschrift, ein Protokoll oder ein Fachtext dürfen knapp sein. Eine
+          Anleitung oder eine Erklärung liest sich im Verbalstil leichter.
+
+          **Merke: Frag, welches Wort sagt, was geschieht.**
+  - type: section
+    id: uebung
+    title: Finde die Handlung
+    blocks:
+      - type: multiple-choice
+        id: handlungswort
+        text: "„Nach der Reinigung des Bodens erfolgt die Öffnung der Halle.“ Welche Wörter sagen, was geschieht?"
+        options:
+          - text: Reinigung
+            correct: true
+            info: "Jemand reinigt: Das Geschehen steckt im Nomen."
+          - text: erfolgt
+            correct: false
+            info: "Das Verb sagt fast nichts. Frag: Was wird getan?"
+          - text: Boden
+            correct: false
+            info: "Der Boden ist die Sache, die behandelt wird."
+          - text: Öffnung
+            correct: true
+            info: "Jemand öffnet: auch das ist ein Geschehen im Nomen."
+          - text: Halle
+            correct: false
+            info: "Die Halle wird geöffnet, sie ist nicht das Geschehen."
+        explanation: "Im Nominalstil tragen Nomen die Handlung."
+      - type: multiple-choice
+        id: nominal-ohne-erfolgt
+        text: "Nicht überall steht „erfolgt“. Welche Sätze stehen im Nominalstil?"
+        options:
+          - text: Der Ausfall der Heizung dauerte drei Tage.
+            correct: true
+            info: "„Ausfall“ heißt: Die Heizung fiel aus."
+          - text: Der Hund von Frau Berg frisst im Garten den Knochen.
+            correct: false
+            info: "Viele Nomen, aber „frisst“ sagt, was geschieht."
+          - text: Der Jubel über den Sieg dauerte bis Mitternacht.
+            correct: true
+            info: "Man jubelte, weil man gesiegt hatte."
+          - text: Weil es in der Nacht stark regnete, fiel das Fest aus.
+            correct: false
+            info: "„regnete“ und „fiel aus“ tragen die Handlung."
+        explanation: "Die Zahl der Nomen entscheidet nicht."
+      - type: text
+        text: "Viele Sätze liegen dazwischen. Ordne die Fassungen einer Aussage vom Verbalstil zum Nominalstil."
+      - type: vue-component
+        id: stil-regler
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: verbal-nominal
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-stil }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [2, 1, 0] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 1, 2] }, seed: 1 }]
+      - type: single-choice
+        id: wann-nominal
+        text: "Anleitung: „Vor Inbetriebnahme des Geräts ist die Entfernung der Folie erforderlich.“ Was ist verständlicher und meint dasselbe?"
+        options:
+          - text: "Bevor du das Gerät einschaltest, entferne die Folie."
+            correct: true
+            info: "Zwei Verben sagen, was du wann tust."
+          - text: "Nachdem du das Gerät eingeschaltet hast, entferne die Folie."
+            correct: false
+            info: "„Nachdem“ dreht die Reihenfolge um: Die Folie muss vorher ab."
+          - text: "Die Inbetriebnahme und die Entfernung der Folie erfolgen am Gerät."
+            correct: false
+            info: "Noch mehr Nominalstil, ohne Reihenfolge."
+        explanation: "In Anleitungen hilft der Verbalstil."
+      - type: single-choice
+        id: ueberschrift-streit
+        text: "Mira will als Überschrift im Protokoll „Wahl der Klassensprecherin“. Jonas findet Nominalstil immer schlecht. Was überzeugt?"
+        options:
+          - text: Jonas hat recht, denn ohne Verb ist die Überschrift falsches Deutsch.
+            correct: false
+            info: "Überschriften brauchen keinen ganzen Satz."
+          - text: Mira hat recht, denn eine Überschrift soll knapp das Thema nennen.
+            correct: true
+            info: "Einzelheiten stehen darunter."
+          - text: Mira hat recht, denn Nomen sind immer genauer als Verben.
+            correct: false
+            info: "Nomen können verschweigen, wer handelt."
+        explanation: "Welcher Stil passt, hängt davon ab, wozu der Text da ist."

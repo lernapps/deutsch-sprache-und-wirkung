@@ -1,0 +1,108 @@
+# Dialekt (1) bis Standardsprache (5). Stufe 1 hat eigene Laute (niederdeutsch), 2 mehrere regionale Merkmale und
+# „gell“, 3 regionale Wörter und Grammatik, 4 nur ein kleines regionales Merkmal. Nach Atlas zur deutschen
+# Alltagssprache und DWDS. Alles erfunden.
+- {
+    botschaft: apfel,
+    stufe: 1,
+    text: "Wi maakt Appelmoos.",
+    zuLinks: "die niederdeutschen Laute in allen drei Wörtern",
+    zuRechts: "-",
+  }
+- {
+    botschaft: apfel,
+    stufe: 3,
+    text: "Wir machen Appelmus.",
+    zuLinks: "der Laut „pp“ in „Appelmus“",
+    zuRechts: "die Standardformen „wir“ und „machen“",
+  }
+- {
+    botschaft: apfel,
+    stufe: 5,
+    text: "Wir machen Apfelmus.",
+    zuLinks: "-",
+    zuRechts: "die Standardlaute in „machen“ und „Apfelmus“",
+  }
+- {
+    botschaft: brot,
+    stufe: 2,
+    text: "Der Paul holt halt beim Bäcker noch zwei Weckle, gell?",
+    zuLinks: "„halt“, „Weckle“, „gell“ und der Artikel vor dem Namen",
+    zuRechts: "die sonst verständlichen Wörter",
+  }
+- {
+    botschaft: brot,
+    stufe: 3,
+    text: "Der Paul holt beim Bäcker zwei Weckle.",
+    zuLinks: "der Artikel vor dem Namen und das Wort „Weckle“",
+    zuRechts: "die sonst standardnahe Sprache",
+  }
+- {
+    botschaft: brot,
+    stufe: 4,
+    text: "Der Paul holt beim Bäcker zwei Brötchen.",
+    zuLinks: "der Artikel vor dem Namen",
+    zuRechts: "das überregionale Wort „Brötchen“",
+  }
+- {
+    botschaft: brot,
+    stufe: 5,
+    text: "Paul holt beim Bäcker zwei Brötchen.",
+    zuLinks: "-",
+    zuRechts: "überall gebräuchliche Wörter ohne Artikel vor dem Namen",
+  }
+- {
+    botschaft: semmel,
+    stufe: 2,
+    text: "Die Anna hat sich halt drei Semmeln gekauft, gell?",
+    zuLinks: "„halt“, „Semmeln“, „gell“ und der Artikel vor dem Namen",
+    zuRechts: "die sonst verständlichen Wörter",
+  }
+- {
+    botschaft: semmel,
+    stufe: 3,
+    text: "Die Anna hat sich drei Semmeln gekauft.",
+    zuLinks: "der Artikel vor dem Namen und das Wort „Semmeln“",
+    zuRechts: "die sonst standardnahe Sprache",
+  }
+- {
+    botschaft: semmel,
+    stufe: 4,
+    text: "Die Anna hat sich drei Brötchen gekauft.",
+    zuLinks: "der Artikel vor dem Namen",
+    zuRechts: "das überregionale Wort „Brötchen“",
+  }
+- {
+    botschaft: semmel,
+    stufe: 5,
+    text: "Anna hat sich drei Brötchen gekauft.",
+    zuLinks: "-",
+    zuRechts: "überregionale Wörter ohne Artikel vor dem Namen",
+  }
+- {
+    botschaft: regen,
+    stufe: 2,
+    text: "Bei Regen bleibt der Paul halt daheim, gell?",
+    zuLinks: "„halt“, „daheim“, „gell“ und der Artikel vor dem Namen",
+    zuRechts: "die sonst verständlichen Wörter",
+  }
+- {
+    botschaft: regen,
+    stufe: 3,
+    text: "Bei Regen bleibt der Paul daheim.",
+    zuLinks: "der Artikel vor dem Namen und das Wort „daheim“",
+    zuRechts: "die sonst standardnahe Sprache",
+  }
+- {
+    botschaft: regen,
+    stufe: 4,
+    text: "Bei Regen bleibt der Paul zu Hause.",
+    zuLinks: "der Artikel vor dem Namen",
+    zuRechts: "das überall übliche „zu Hause“",
+  }
+- {
+    botschaft: regen,
+    stufe: 5,
+    text: "Bei Regen bleibt Paul zu Hause.",
+    zuLinks: "-",
+    zuRechts: "überall gebräuchliche Wörter ohne Artikel vor dem Namen",
+  }
