@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 An einer alten Postkarte entdecken, was sich an Wörtern ändert, und erklären, warum.
 
 Du weißt: Wörter können ihre Bedeutung ändern und aus anderen Sprachen kommen. Jetzt fragst du: **Warum** passiert
-das? Wenn du es weißt, kannst du mitreden, wenn jemand schimpft: „Überall Anglizismen, die Sprache verfällt!“ (**Anglizismen** sind englische Wörter.)
+das? Wenn du es weißt, kannst du mitreden, wenn jemand schimpft: „Überall Anglizismen, die Sprache verfällt!“ (**Anglizismen** sind Wörter aus dem Englischen.)
 
 ### Eine Postkarte von 1905
 
@@ -71,8 +71,7 @@ Zurück nehme ich den Bus. Schön, dass wir uns bald sehen. Deine Frieda“
 **Gekürzt** wurden „Automobil“ und „Omnibus“. Die Sache blieb, das Wort wurde bequemer: Was man oft sagt, sagt man
 knapp. 
 
-**Ersetzt** wurde der „Fernsprecher“. Die Post hatte das deutsche Wort in den 1870er-Jahren eingeführt, um „Telefon“
-zu verdrängen. Im Alltag kam der Ersatz aber nicht durch, vermutlich auch, weil „Telefon“ kürzer ist und in vielen
+**Ersetzt** wurde „Fernsprecher“ durch „Telefon“. Geplant war es umgekehrt: Die Post hatte „Fernsprecher“ in den 1870er-Jahren eingeführt, damit niemand mehr „Telefon“ sagt. Im Alltag gewann trotzdem „Telefon“, vermutlich auch, weil „Telefon“ kürzer ist und in vielen
 Sprachen ähnlich klingt. Ob ein festgelegtes Wort bleibt, entscheiden die Sprechenden.
 
 **Anders geschrieben** wird „daß“, weil die Rechtschreibung neu geregelt wurde
@@ -100,6 +99,8 @@ Bedeutung**: Die „Maus“ am Computer heißt so, weil ihre Form an das Tier er
 Wandel ist nicht **Verfall**: Die Karte von 1905 ist kein besseres Deutsch. Fremde Wörter kamen schon immer. „Fenster“ stammt aus dem Lateinischen und ist längst ein
 Lehnwort, das niemandem auffällt. Auch neue Wörter passen sich an: Aus englisch „to chill“ wird „ich habe
 gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann, wenn deine Leser es nicht kennen.
+
+- Aufgabe `chillen-deutsch` (unten)
 
 ### In deinen Worten
 
@@ -134,7 +135,7 @@ gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann
 
 - Aufgabe: Neue Fälle. Was hat sich jeweils geändert?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Schiffahrt“ → „Schifffahrt“ – Nur die Schreibung ist anders.; „Fotografie“ → „Foto“ – Das Wort wurde gekürzt.; „Perron“ → „Bahnsteig“ – Ein Wort wurde durch ein anderes ersetzt.; „Virus“ auch für ein Schadprogramm – Eine Bedeutung kam dazu.; „Selfie“ – Ein neues Wort kam dazu.
+- Lösung: „Schiffahrt“ → „Schifffahrt“ – Nur die Schreibung ist anders.; „Fotografie“ → „Foto“ – Das Wort wurde gekürzt.; Am Bahnhof: „Perron“ → „Bahnsteig“ – Ein Wort wurde durch ein anderes ersetzt.; „Virus“ auch für ein Schadprogramm – Eine Bedeutung kam dazu.; „Selfie“ – Ein neues Wort kam dazu.
 - Erklärung: Erst wenn klar ist, was sich geändert hat, kann man nach dem Grund fragen.
 - Link: [../?via=tutor#was-geaendert](../?via=tutor#was-geaendert)
 
@@ -161,6 +162,18 @@ gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann
 - Lösung: Ein Vorschlag setzt sich nur durch, wenn viele Menschen ihn benutzen.
 - Erklärung: Eine Regel kann die Schreibung in Schule und Ämtern bestimmen. Welche Wörter man im Alltag sagt, lässt sich kaum vorschreiben.
 - Link: [../?via=tutor#fernsprecher-lehre](../?via=tutor#fernsprecher-lehre)
+
+### Aufgabe chillen-deutsch
+
+- Aufgabe: Jemand sagt: „‚chillen‘ ist kein Deutsch.“ Was spricht dagegen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es wird wie ein deutsches Verb gebeugt, etwa „gechillt“. – Die Formen mit ge-…-t zeigen, dass sich das Wort angepasst hat.
+  - ✗ Es ist ein altes Erbwort, das man nur vergessen hatte. – Es kommt von englisch „to chill“.
+  - ✗ Eine Rechtschreibregel hat es zu Deutsch erklärt. – Keine Regel macht ein Wort deutsch. Entscheidend ist, wie man es benutzt.
+- Lösung: Es wird wie ein deutsches Verb gebeugt, etwa „gechillt“.
+- Erklärung: Fremde Herkunft und deutsche Formen schließen sich nicht aus.
+- Link: [../?via=tutor#chillen-deutsch](../?via=tutor#chillen-deutsch)
 
 ### Aufgabe krimi-erklaeren
 

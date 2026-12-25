@@ -71,7 +71,7 @@ man sich leichter. „ging“ und „kam“ hört man täglich, darum bleiben si
 Wanken.
 
 **Nach Präpositionen.** Auch der Fall kann wandern: Nach „trotz“ stand früher der Dativ, er steckt noch in
-„trotz**dem**“. Heute gilt dort als Standard der Genitiv. Nach „**wegen**“ ist der Genitiv Standard („wegen **des
+„trotz**dem**“. Heute gilt dort in Deutschland der Genitiv als Standard. Nach „**wegen**“ ist der Genitiv Standard („wegen **des
 Regens**“), viele sagen aber im Gespräch „wegen **dem Regen**“. Das Wörterbuch nennt das umgangssprachlich. Es ist
 also keine Schlamperei, sondern eine zweite Form für lockere Lagen. Ob sie einmal Standard wird wie „backte“, ist
 offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; Standard ist „das Auto des Opas“.
@@ -99,26 +99,26 @@ offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; St
 - Aufgabe: „daß“ kennst du schon. Welche Stellen klingen außerdem alt, sodass du sie heute eher anders schreiben würdest?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „dessen Töchter waren alle schön“ – Heute steht das Verb hier am Ende: „dessen Töchter alle schön waren“.
+  - ✓ „dessen Töchter waren alle schön“ – Nach „dessen“ schreibt man heute einen Nebensatz mit dem Verb am Ende: „dessen Töchter alle schön waren“.
   - ✓ „die Sonne … sich verwunderte“ – Heute sagt man „sich wunderte“.
   - ✗ „lebte ein König“ – Genau so kannst du es heute schreiben.
   - ✗ „sie ihr ins Gesicht schien“ – Auch das ist heutiges Deutsch.
 - Lösung: „dessen Töchter waren alle schön“; „die Sonne … sich verwunderte“
-- Erklärung: Nicht nur die Schreibung ist anders, auch der Satzbau und eine Verbform.
+- Erklärung: Nicht nur die Schreibung ist anders, auch der Satzbau und ein Verb.
 - Link: [../?via=tutor#alt-merkmale](../?via=tutor#alt-merkmale)
 
 ### Aufgabe formen-art
 
-- Aufgabe: Welche Formen sind heute Standardsprache? Die anderen sind alt oder umgangssprachlich.
+- Aufgabe: Welche Formen sind umgangssprachlich, also heute oft gesprochen, aber weder alt noch Standard?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „sie backte“ – Die heute übliche Form; „buk“ wirkt älter.
-  - ✓ „trotz des Lärms“ – Nach „trotz“ gilt heute der Genitiv.
-  - ✓ „das Fahrrad meiner Tante“ – Genitiv, Standard.
-  - ✗ „sie frug ihn“ – Alt oder landschaftlich. Standard: „sie fragte ihn“.
-  - ✗ „er ward müde“ – Alt. Heute: „er wurde müde“.
-  - ✗ „meiner Tante ihr Fahrrad“ – Umgangssprachlich, wie „dem Opa sein Auto“.
-- Lösung: „sie backte“; „trotz des Lärms“; „das Fahrrad meiner Tante“
+  - ✓ „wegen dem Wetter“ – Umgangssprachlich. Standard: „wegen des Wetters“.
+  - ✓ „meiner Tante ihr Fahrrad“ – Umgangssprachlich. Standard: „das Fahrrad meiner Tante“.
+  - ✓ „das Auto vom Onkel“ – Umgangssprachlich. Standard: „das Auto des Onkels“.
+  - ✗ „er ward müde“ – Alt, das sagt man im Gespräch nicht mehr. Heute: „er wurde müde“.
+  - ✗ „sie sprach also zu ihm“ – Alt, so klingen Märchen und Bibel. Heute: „sie sagte zu ihm“.
+  - ✗ „trotz des Lärms“ – Heutiger Standard: Genitiv nach „trotz“.
+- Lösung: „wegen dem Wetter“; „meiner Tante ihr Fahrrad“; „das Auto vom Onkel“
 - Erklärung: Alte Formen findest du in alten Texten, umgangssprachliche hörst du heute im Gespräch.
 - Link: [../?via=tutor#formen-art](../?via=tutor#formen-art)
 
@@ -126,7 +126,7 @@ offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; St
 
 - Aufgabe: Neu sortiert: Was hat sich jeweils verschoben?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „buk“ → „backte“ – Die Verbform folgt dem häufigen Muster.; „trotz dem Regen“ → „trotz des Regens“ – Nach der Präposition steht ein anderer Fall.; „Töchter waren schön“ → „Töchter schön waren“ – Das Verb steht an anderer Stelle.; „er ward“ → „er wurde“ – Eine alte Form wurde abgelöst.
+- Lösung: „buk“ → „backte“ – Die Verbform folgt dem häufigen Muster.; „trotz dem Regen“ → „trotz des Regens“ – Nach der Präposition steht ein anderer Fall.; „Töchter waren schön“ → „Töchter schön waren“ – Das Verb steht an anderer Stelle.; „sich verwunderte“ → „sich wunderte“ – Ein anderes Verb ist üblich.
 - Erklärung: Wandel trifft Formen, Fälle, Satzbau und Wörter.
 - Link: [../?via=tutor#was-verschoben](../?via=tutor#was-verschoben)
 
@@ -172,9 +172,9 @@ offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; St
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Form) Ich habe klar gesagt, ob ich zustimme, teilweise zustimme oder widerspreche.
-  - P2 (Inhalt) Ich habe ein Beispiel zu Wörtern genannt und erklärt, was es zeigt. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+  - P2 (Inhalt) Ich habe ein Beispiel zu Wörtern genannt und erklärt, was es zeigt. Quelle: [/wandel/ursachen/#schlimm](../../../wandel/ursachen/#schlimm)
   - P3 (Inhalt) Ich habe ein Beispiel zu Formen genannt und erklärt, was es zeigt. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
-  - P4 (Inhalt) Ich habe gesagt, wann ein fremdes Wort oder eine lockere Form trotzdem stören kann. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
+  - P4 (Inhalt) Ich habe gesagt, wann ein fremdes Wort oder eine lockere Form trotzdem stören kann. Quelle: [/wandel/ursachen/#schlimm](../../../wandel/ursachen/#schlimm)
 - Musterantwort: Zum Beispiel: „Ich widerspreche. Fremde Wörter kamen schon immer: ‚Fenster‘ ist lateinisch, und heute merkt das niemand. Auch Formen ändern sich seit Langem, nach ‚trotz‘ stand früher der Dativ. Stören kann ein englisches Wort, wenn die Leser es nicht kennen, und ‚wegen dem‘ in einem Amtsbrief.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#anglizismen-stellung](../?via=tutor#anglizismen-stellung)
