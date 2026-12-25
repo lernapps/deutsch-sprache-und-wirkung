@@ -90,9 +90,9 @@ offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; St
 
 - Aufgabe `freundin-antwort` (unten)
 
-### Verfällt die Sprache?
+### Ein Leserbrief
 
-- Aufgabe `anglizismen-stellung` (unten)
+- Aufgabe `leserbrief-antwort` (unten)
 
 ### Aufgabe alt-merkmale
 
@@ -166,15 +166,15 @@ offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; St
 - Erklärung: Ob eine Form passt, hängt von der Lage ab.
 - Link: [../?via=tutor#freundin-antwort](../?via=tutor#freundin-antwort)
 
-### Aufgabe anglizismen-stellung
+### Aufgabe leserbrief-antwort
 
-- Aufgabe: Zurück zur Frage des Kapitels. Jemand sagt: „Überall Anglizismen und ‚wegen dem‘ – die Sprache verfällt.“ Nimm Stellung. Begründe mit einem Beispiel zu Wörtern und einem zu Formen.
+- Aufgabe: In der Schülerzeitung steht dieser Leserbrief (ausgedacht): „**Uni**, **gechillt**, **wegen dem Wetter** – unsere Sprache verkommt! Früher hat man noch richtig gesprochen.“ Antworte der Redaktion in vier Sätzen: zu jedem der drei Beispiele einen Satz und einen zu „früher“.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Form) Ich habe klar gesagt, ob ich zustimme, teilweise zustimme oder widerspreche.
-  - P2 (Inhalt) Ich habe ein Beispiel zu Wörtern genannt und erklärt, was es zeigt. Quelle: [/wandel/ursachen/#schlimm](../../../wandel/ursachen/#schlimm)
-  - P3 (Inhalt) Ich habe ein Beispiel zu Formen genannt und erklärt, was es zeigt. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
-  - P4 (Inhalt) Ich habe gesagt, wann ein fremdes Wort oder eine lockere Form trotzdem stören kann. Quelle: [/wandel/ursachen/#schlimm](../../../wandel/ursachen/#schlimm)
-- Musterantwort: Zum Beispiel: „Ich widerspreche. Fremde Wörter kamen schon immer: ‚Fenster‘ ist lateinisch, und heute merkt das niemand. Auch Formen ändern sich seit Langem, nach ‚trotz‘ stand früher der Dativ. Stören kann ein englisches Wort, wenn die Leser es nicht kennen, und ‚wegen dem‘ in einem Amtsbrief.“
+  - P1 (Inhalt) „Uni“: Ein langes Wort wurde gekürzt, weil man es oft sagt. „Universität“ gibt es weiter. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+  - P2 (Inhalt) „gechillt“: Es kommt aus dem Englischen und hat sich mit ge-…-t an deutsche Formen angepasst. Quelle: [/wandel/ursachen/#schlimm](../../../wandel/ursachen/#schlimm)
+  - P3 (Inhalt) „wegen dem Wetter“: Im Gespräch ist das üblich. In einem offiziellen Text heißt es „wegen des Wetters“. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
+  - P4 (Inhalt) „Früher“: Auch damals änderte sich die Sprache, etwa von „buk“ zu „backte“. Wandel ist kein Verfall. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
+- Musterantwort: „‚Uni‘ ist nur die kurze Form von ‚Universität‘, weil man das Wort oft braucht. ‚gechillt‘ stammt aus dem Englischen, wird aber wie ein deutsches Verb gebildet. ‚wegen dem Wetter‘ passt ins Gespräch, in einem Brief an ein Amt schreibe ich ‚wegen des Wetters‘. Und auch früher blieb die Sprache nicht stehen, aus ‚buk‘ wurde zum Beispiel ‚backte‘, ohne dass Deutsch daran kaputtging.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#anglizismen-stellung](../?via=tutor#anglizismen-stellung)
+- Link: [../?via=tutor#leserbrief-antwort](../?via=tutor#leserbrief-antwort)

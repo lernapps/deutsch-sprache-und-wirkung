@@ -102,9 +102,9 @@ gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann
 
 - Aufgabe `chillen-deutsch` (unten)
 
-### In deinen Worten
+### Urgroßmutters Tagebuch
 
-- Aufgabe `krimi-erklaeren` (unten)
+- Aufgabe `tagebuch-erklaeren` (unten)
 
 ### Aufgabe postkarte-funde
 
@@ -175,13 +175,15 @@ gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann
 - Erklärung: Fremde Herkunft und deutsche Formen schließen sich nicht aus.
 - Link: [../?via=tutor#chillen-deutsch](../?via=tutor#chillen-deutsch)
 
-### Aufgabe krimi-erklaeren
+### Aufgabe tagebuch-erklaeren
 
-- Aufgabe: Aus „Kriminalroman“ wurde „Krimi“. Erkläre in ein bis zwei Sätzen, was sich geändert hat und warum.
+- Aufgabe: Deine kleine Schwester liest in einem alten Tagebuch (ausgedacht): „Am Sonntag waren wir im **Kinematographen**. Das **Billett** war billig. An der **Thür** stand ein Herr.“ Sie fragt: „Konnte man früher kein richtiges Deutsch?“ Antworte ihr in drei bis vier Sätzen und erkläre alle drei fett gedruckten Wörter.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe gesagt, was sich geändert hat. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
-  - P2 (Inhalt) Ich habe einen Grund genannt und nicht nur das Ergebnis wiederholt. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
-- Musterantwort: Zum Beispiel: Das Wort wurde kürzer, die Sache blieb dieselbe. Man spricht oft über solche Bücher, und was man oft sagt, kürzt man.
+  - P1 (Inhalt) Fehler: Ich habe gesagt, dass das keine Fehler sind. Damals schrieb und sprach man so. Quelle: [/wandel/ursachen/#schlimm](../../../wandel/ursachen/#schlimm)
+  - P2 (Inhalt) „Kinematograph“: Daraus wurde „Kino“. Das lange Wort wurde gekürzt, weil man es oft sagte. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+  - P3 (Inhalt) „Billett“: Dafür sagt man heute „Eintrittskarte“. Hier wurde ein Wort durch ein anderes ersetzt. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+  - P4 (Inhalt) „Thür“: Heute „Tür“. Nur die Schreibung wurde neu geregelt, gesprochen klingt es gleich. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+- Musterantwort: „Das sind keine Fehler, so war es damals richtig. ‚Kinematograph‘ war vielen zu lang, darum sagen wir ‚Kino‘. Statt ‚Billett‘ hat sich ein anderes Wort durchgesetzt, ‚Eintrittskarte‘. Und ‚Thür‘ klingt wie unsere ‚Tür‘, nur die Rechtschreibung wurde geändert.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#krimi-erklaeren](../?via=tutor#krimi-erklaeren)
+- Link: [../?via=tutor#tagebuch-erklaeren](../?via=tutor#tagebuch-erklaeren)
