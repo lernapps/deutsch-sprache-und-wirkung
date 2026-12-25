@@ -217,15 +217,16 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Kapitel Wandel nach der Kritik des Creators neu bauen (Probe für alle Apps), mit Fable-Prüfung
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist (vom Orchestrator weitergegeben)
+- [x] Kapitel Wandel nach der Kritik des Creators neu bauen (Probe für alle Apps), mit Fable-Prüfung
+- [x] (skipped: übernimmt der Orchestrator (PR #1 gemergt, Deploy erfolgreich)) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: übernimmt der Orchestrator) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Push auf main nicht erlaubt; der Plan geht als kleiner PR) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -241,15 +242,21 @@ page, which a link. -->
 
 ### Phases reached
 
-Commit bis zur Vorschau; Checkpoints Recherche, Plan und Musterseite bestätigt (durch den Orchestrator), Veröffentlichen offen.
+Explore, Plan, Code, Commit. Vorschau-PR gemergt und veröffentlicht; Katalogeintrag übernimmt der Orchestrator.
+Checkpoints Recherche, Plan und Musterseite durch den Orchestrator bestätigt; Veröffentlichen durch die weitergegebene
+Entscheidung des Creators.
 
 ### Creator turns after the plan
 
-Keine Nachricht eines Menschen nach der Bestätigung. Eine Antwort des Orchestrators zur Musterseite.
+Keine Nachricht direkt in dieser Session. Über den Orchestrator: Kritik an „Wandel“ (Aufbau unklar, lose Kästen), danach
+„viel besser“, aber offene Aufgaben zu vage, und die Entscheidung zum Merge. Daraus folgten die Umbauten aller Kapitel
+nach Nachtrag 7 (Wozu und roter Faden je Seite; offene Aufgaben mit Lage, Material und inhaltlichen Prüfpunkten) und
+danach neutrale Zuordnungsetiketten.
 
 ### Where I had to guess
 
 - Hürden der Lernenden (außer den im Auftrag genannten) und Suchwörter der App.
 - Reihen statt Einordnen bei fünf Reglern, weil Einordnen mit ±1 ohne Nachdenken lösbar war.
 - Selbsteinschätzung mit 25 Aufgaben (Skill nennt etwa 15 bis 20), damit jede Seite mindestens zwei hat.
-- Zweite Person für die Beispiele in Kapitel 6: noch offen, im PR vermerkt.
+- Watzlawick-Zuschreibung und zwei niederdeutsche Beispielsätze nicht an einer Quelle geprüft.
+- Die letzten Korrekturen nach der Prüfung und an den Zuordnungen hat kein Prüfer gesehen.
