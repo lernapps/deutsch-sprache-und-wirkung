@@ -1,35 +1,51 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Woran erkennst du einen Dialekt?
-description: Merkmale von Dialekten in Wörtern, Lauten und Grammatik mit der Standardsprache vergleichen.
+description: An zwei Nachrichten Unterschiede in Wörtern, Lauten und Grammatik entdecken und erklären.
 competencies: [dialekt]
 scope: |
-  Ein Dialekt ist eine Sprachform einer Region mit eigenen Wörtern, Lauten und Grammatik. Wörter: „Semmel“ (vor allem
-  Bayern), „Schrippe“ (Berlin), „Weck“ oder „Weckle“ (Südwesten), „Rundstück“ (Hamburg, heute selten). Laute: „Water“,
-  „Appel“, „maken“ im Niederdeutschen statt „Wasser“, „Apfel“, „machen“. Grammatik: Von der Mitte Deutschlands nach
-  Süden steht in der Alltagssprache oft der Artikel vor Vornamen („der Simon“). Niederdeutsch ist nach der Europäischen
-  Charta der Regional- oder Minderheitensprachen eine Regionalsprache. Dialekt ist nicht falsch, sondern anders.
+  Regionale Unterschiede liegen auf drei Ebenen: anderes Wort („Weckle“ im Südwesten, „Semmel“ vor allem in Bayern,
+  „Schrippe“ in Berlin), anderer Laut (niederdeutsch „Water“, „Appel“, „maken“, „Dag“) und anderer Bau (Artikel vor
+  Vornamen von der Mitte Deutschlands nach Süden; „ich bin gestanden“ im Süden, „ich habe gestanden“ im Norden, beides
+  Standard). Ein Dialekt hat eigene Laute, Wörter und Grammatik; einzelne regionale Merkmale machen eine Äußerung nur
+  regional gefärbt. Niederdeutsch ist nach der Europäischen Charta der Regional- oder Minderheitensprachen eine
+  Regionalsprache. Dialekt ist kein fehlerhaftes Deutsch.
 blocks:
+  - type: text
+    text: |
+      Alltagssprache, das weißt du, ist die Sprache unter Freunden. Sie klingt aber nicht überall gleich. Kommt jemand
+      neu in deine Klasse und „redet irgendwie anders“, kannst du genau sagen, was anders ist, statt nur zu staunen.
   - type: section
     id: einstieg
-    title: Beim Bäcker
+    title: Zweimal dieselbe Nachricht
     blocks:
-      - type: single-choice
-        id: einstieg-brot
-        text: In Berlin fragt jemand nach einer „Schrippe“. Was bekommt die Person?
+      - type: example
+        title: Zwei Verwandte berichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Aus Freiburg:** „Die Anna ist eine Stunde vor dem Laden gestanden und hat Weckle geholt.“
+
+              **Aus Hamburg:** „Anna hat eine Stunde vor dem Laden gestanden und hat Brötchen geholt.“
+      - type: multiple-choice
+        id: einstieg-nachricht
+        text: "Wo ist nicht einfach ein Wort für eine Sache ausgetauscht, sondern der Satz anders gebaut?"
         options:
-          - text: Ein Brötchen.
+          - text: "„Die Anna“ statt „Anna“"
             correct: true
-            info: "„Schrippe“ sagt man vor allem in Berlin für ein längliches Brötchen."
-          - text: Eine Scheibe Brot.
+            info: "Die Sache bleibt gleich, aber vor dem Namen steht ein Artikel."
+          - text: "„ist gestanden“ statt „hat gestanden“"
+            correct: true
+            info: "Dasselbe Verb, die Vergangenheit wird mit einem anderen Hilfsverb gebildet."
+          - text: "„Weckle“ statt „Brötchen“"
             correct: false
-            info: "Gemeint ist ein kleines Gebäck, keine Scheibe."
-          - text: Ein Stück Kuchen.
+            info: "Hier steht ein anderes Wort für dasselbe Gebäck."
+          - text: "„eine Stunde“"
             correct: false
-            info: "Die Schrippe ist nicht süß."
-        explanation: "Dasselbe Gebäck hat je nach Region verschiedene Namen."
+            info: "Das ist in beiden Nachrichten gleich."
+        explanation: "Die beiden Nachrichten unterscheiden sich nicht nur in einem Wort."
   - type: section
     id: regel
-    title: Drei Arten von Merkmalen
+    title: Wort, Laut, Grammatik
     blocks:
       - type: definition
         term: Dialekt
@@ -39,90 +55,74 @@ blocks:
         explanation: Die Form, die man überall versteht, zum Beispiel in Nachrichten und in Aufsätzen.
       - type: text
         text: |
-          **Wörter** unterscheiden sich: „Semmel“ (vor allem Bayern), „Schrippe“ (Berlin), „Weck“ oder „Weckle“
-          (Südwesten), „Rundstück“ (Hamburg, heute selten). Quelle:
-          [Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/brotchen/).
+          In den Nachrichten stecken zwei Arten von Unterschieden. „Weckle“ ist ein anderes **Wort**: Im Südwesten sagt man
+          „Weck“ oder „Weckle“, vor allem in Bayern „Semmel“, in Berlin „Schrippe“
+          ([Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/brotchen/)). „Die Anna“ und „ist
+          gestanden“ sind **Grammatik**, also ein anderer Bau. Von der Mitte Deutschlands nach Süden steht in der
+          Alltagssprache oft der Artikel vor Vornamen ([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)). Bei
+          „stehen“ sagt man im Süden „ich bin gestanden“, im Norden „ich habe gestanden“, und
+          [beides ist Standard](https://www.atlas-alltagssprache.de/hilfsverb/). Regional heißt also nicht falsch.
 
-          **Laute** unterscheiden sich: Im Niederdeutschen im Norden sagt man „Water“, „Appel“ und „maken“ statt „Wasser“,
-          „Apfel“ und „machen“. Niederdeutsch ist nach der
+          Eine dritte Art fehlt in den Nachrichten: der **Laut**. Im Niederdeutschen im Norden sagt man „Water“, „Appel“,
+          „maken“ und „Dag“ statt „Wasser“, „Apfel“, „machen“ und „Tag“. Das Wort ist dasselbe, nur sein Klang ist anders.
+          Niederdeutsch gilt nach der
           [Europäischen Charta](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Charta_der_Regional-_oder_Minderheitensprachen)
-          der Regional- oder Minderheitensprachen eine **Regionalsprache**.
+          als **Regionalsprache**, viele nennen es auch Dialekt.
 
-          Niederdeutsch gilt rechtlich als Sprache der Region, viele nennen es auch einen Dialekt. An seinen Lauten sieht man
-          gut, wie sich Dialekte unterscheiden.
+          Die Nachricht aus Freiburg ist deshalb noch kein Dialekt: Sie hat keine eigenen Laute. Sie ist **regional
+          gefärbt**. Und ein Dialekt ist kein misslungenes Standarddeutsch, er hat eigene Regeln.
 
-          **Grammatik** unterscheidet sich: Von der Mitte Deutschlands nach Süden steht in der Alltagssprache oft der
-          Artikel vor Vornamen: „**der** Simon“, „**die** Anna“
-          ([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)).
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Dialekt ist schlechtes Deutsch.“ Nein. Dialekte haben eigene Regeln und sind keine Fehler. In einem
-              Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
+          **Merke: Frag bei jedem Unterschied: anderes Wort, anderer Klang oder anderer Bau?**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: matching
         id: woerter-region
-        text: "Wo sagt man vor allem was?"
+        text: "Vier Nachrichten ohne Absender. Woher kommt jede vermutlich?"
         pairs:
-          - { left: "Semmel", right: "Bayern" }
-          - { left: "Schrippe", right: "Berlin" }
-          - { left: "Weckle", right: "Südwesten (Baden, Schwaben)" }
-          - { left: "Rundstück", right: "Hamburg" }
-        explanation: "Die Gebiete sind Schwerpunkte, keine festen Grenzen."
-      - type: matching
-        id: laute-standard
-        text: "Niederdeutsch und Standardsprache: Ordne zu."
-        pairs:
-          - { left: "Water", right: "Wasser" }
-          - { left: "Appel", right: "Apfel" }
-          - { left: "maken", right: "machen" }
-        distractors: ["waschen", "Ampel"]
-        explanation: "Nur die Laute sind anders: t statt ss, pp statt pf, k statt ch."
+          - { left: "„Die Semmeln sind aus.“", right: "Bayern" }
+          - { left: "„Ich hol noch Schrippen.“", right: "Berlin" }
+          - { left: "„Bringst du Weckle mit?“", right: "Südwesten" }
+          - { left: "„Wi maakt Appelmoos.“", right: "Norden" }
+        explanation: "Wörter und Laute geben Hinweise. Die Gebiete sind Schwerpunkte, keine festen Grenzen."
       - type: multiple-choice
         id: merkmale-satz
-        text: "Welche regionalen Merkmale hat der Satz „Die Anna hat beim Bäcker drei Weckle geholt“?"
+        text: "Was ist an diesem Satz regional? „Der Jonas ist am Samstag am Markt gestanden und hat Erdäpfel verkauft.“"
         options:
-          - text: Ein Artikel vor dem Vornamen
+          - text: "„Der Jonas“"
             correct: true
-            info: "„die Anna“ ist vor allem in der Mitte und im Süden üblich."
-          - text: Ein regionales Wort
+            info: "Grammatik: Der Artikel vor dem Vornamen ist vor allem in der Mitte und im Süden üblich."
+          - text: "„ist gestanden“"
             correct: true
-            info: "„Weckle“ steht für Brötchen, im Südwesten."
-          - text: Ein anderer Laut wie in „Water“
+            info: "Grammatik: Im Süden bildet man das Perfekt von „stehen“ mit „sein“."
+          - text: "„Erdäpfel“"
+            correct: true
+            info: "Wort: So heißen Kartoffeln vor allem in Österreich und Teilen Bayerns."
+          - text: "„Samstag“"
             correct: false
-            info: "Im Satz steht keine solche Lautform."
-          - text: Eine regionale Verbform
-            correct: false
-            info: "„hat geholt“ ist überall üblich."
-        explanation: "Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist."
-      - type: multiple-choice
-        id: art-neu
-        text: "Neue Fälle: Bei welchen Paaren liegt der Unterschied im Laut?"
+            info: "„Samstag“ sagt man in den meisten Regionen. Eher im Norden und Osten hört man auch „Sonnabend“."
+        explanation: "Die Stellen liegen auf zwei Ebenen: Wort und Grammatik. Ein anderer Laut kommt nicht vor."
+      - type: matching
+        id: was-anders
+        text: "Was genau ist jeweils anders? Ordne die Erklärung zu."
+        pairs:
+          - { left: "„Kopp“ und „Kopf“", right: "Dasselbe Wort, am Ende anders gesprochen" }
+          - { left: "„Kartoffel“ und „Erdapfel“", right: "Zwei verschiedene Wörter für eine Sache" }
+          - { left: "„ich habe gesessen“ und „ich bin gesessen“", right: "Die Vergangenheit wird anders gebaut" }
+        distractors: ["Nur die Schreibung ist anders"]
+        explanation: "Klingt nur ein Laut anders, bleibt es dasselbe Wort."
+      - type: single-choice
+        id: dag-tag
+        text: "Ein Freund sagt: „‚Dag‘ und ‚Tag‘ sind zwei verschiedene Wörter, so wie ‚Weckle‘ und ‚Brötchen‘.“ Was stimmt?"
         options:
-          - text: "„Dag“ und „Tag“"
+          - text: "„Dag“ ist dasselbe Wort wie „Tag“ mit anderen Lauten, „Weckle“ ist ein anderes Wort."
             correct: true
-            info: "Dasselbe Wort, anderer Anfangslaut."
-          - text: "„Sonnabend“ und „Samstag“"
+            info: "Bei „Dag“ erkennst du „Tag“ noch Laut für Laut, bei „Weckle“ hilft dir „Brötchen“ nicht."
+          - text: "Beide Paare sind dasselbe Wort, nur verschieden ausgesprochen."
             correct: false
-            info: "Zwei verschiedene Wörter."
-          - text: "„größer wie“ und „größer als“"
+            info: "Aus den Lauten von „Brötchen“ wird nicht „Weckle“."
+          - text: "„Dag“ ist ein Schreibfehler, „Weckle“ ein richtiges Wort."
             correct: false
-            info: "Das ist Grammatik: der Bau des Vergleichs."
-          - text: "„Kopp“ und „Kopf“"
-            correct: true
-            info: "Dasselbe Wort mit anderen Lauten."
-          - text: "„wegen dem“ und „wegen des“"
-            correct: false
-            info: "Sieht ähnlich aus, ist aber Grammatik: ein anderer Fall."
-          - text: "„Erdapfel“ und „Kartoffel“"
-            correct: false
-            info: "Zwei verschiedene Wörter für dieselbe Sache."
-          - text: "„Schipp“ und „Schiff“"
-            correct: true
-            info: "„pp“ statt „ff“."
-        explanation: "Frag: Ist es dasselbe Wort mit anderem Klang, ein anderes Wort oder ein anderer Bau?"
+            info: "„Dag“ ist die niederdeutsche Form, kein Fehler."
+        explanation: "Entscheidend ist, ob derselbe Wortkörper anders klingt."

@@ -1,61 +1,61 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Sätze, die lenken
-description: Suggestivfragen, Verallgemeinerungen und Schlagwörter erkennen und sachlich formulieren.
+description: Entdecken, wie eine Frage die Antwort vorgibt, Verallgemeinerungen prüfen und vor einer Abstimmung sachlich urteilen.
 competencies: [manipulation-durch-sprache]
 scope: |
   Sätze können informieren oder beeinflussen. Beeinflussende Mittel sind Suggestivfragen (die die Antwort vorgeben),
-  Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Die Frage zum Entlarven: Was wird
-  mir in den Mund gelegt? Wer genau? Was heißt das Wort? Was passiert wirklich? Je mehr und je stärkere Mittel, desto mehr
-  will ein Satz bewirken.
+  Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Entlarven: Was soll ich glauben, und
+  was weiß ich wirklich? Wer genau? Was passiert wirklich? Ein lenkender Text kann trotzdem für eine gute Sache werben.
 blocks:
+  - type: text
+    text: |
+      Ein einzelnes Wort kann eine Sache färben. Ein ganzer Satz kann noch mehr: dir eine Antwort in den Mund legen, etwa
+      wenn du im Klassenrat abstimmen sollst.
   - type: section
     id: einstieg
-    title: Wollen Sie wirklich …?
+    title: Sag mal Nein
     blocks:
+      - type: example
+        title: Zwei Fragen zum selben Vorschlag (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Mia:** „Sollen wir neue Bänke für den Pausenhof beantragen?“
+
+              **Ben:** „Wollt ihr etwa weiter wie alle anderen auf dem kalten Boden hocken?“
       - type: single-choice
         id: einstieg-frage
-        text: "Was tut diese Frage: „Wollen Sie wirklich, dass unsere Stadt im Müll versinkt?“"
+        text: "Antworte beiden in Gedanken mit „Nein“. Bei wem fühlt sich das seltsam an, und warum?"
         options:
-          - text: Sie legt dir die Antwort „Nein“ in den Mund.
+          - text: "Bei Mia, weil sie genau nach einer Entscheidung fragt."
+            correct: false
+            info: "Hier kannst du ruhig Nein sagen: Dann gibt es keinen Antrag."
+          - text: "Bei Ben, weil ein Nein klingt, als wolltest du auf dem Boden sitzen."
             correct: true
-            info: "Eine Suggestivfrage lässt nur eine Antwort angenehm erscheinen."
-          - text: Sie fragt offen, was du über die Stadt denkst.
+            info: "Ben hat die Antwort schon in die Frage gepackt."
+          - text: "Bei beiden gleich, weil beide etwas mit Bänken wollen."
             correct: false
-            info: "Offen wäre: „Wie finden Sie die Sauberkeit in der Stadt?“"
-          - text: Sie informiert dich, wie viel Müll anfällt.
-            correct: false
-            info: "Eine Menge wird nicht genannt."
-        explanation: "Frag dich: Welche Antwort soll ich geben?"
+            info: "Nur eine Frage beschreibt, was ein Nein angeblich bedeutet."
+        explanation: "Nur eine Frage lässt dir die Wahl."
   - type: section
     id: regel
-    title: Vier Mittel
+    title: Wie ein Satz schiebt
     blocks:
       - type: definition
         term: Suggestivfrage
         explanation: Eine Frage, die eine bestimmte Antwort vorgibt.
       - type: definition
         term: Verallgemeinerung
-        explanation: Aus einzelnen Fällen wird „alle“, „immer“ oder „niemand“.
+        explanation: Eine Aussage über „alle“, „immer“ oder „niemand“, die aus wenigen Fällen oder gar keinen folgt.
       - type: text
         text: |
-          Dazu kommen **Beschönigung** (Euphemismus, „passt die Preise an“) und **Schlagwort** („Zukunft“). Wie ein Kommentar
-          will ein Satz mit diesen Mitteln, dass du etwas meinst.
+          Bens Satz schiebt doppelt. Als **Suggestivfrage** beschreibt er das Nein so unangenehm, dass du Ja sagen sollst.
+          Und „wie alle anderen“ ist eine **Verallgemeinerung**: Wer genau sitzt auf dem Boden, und wie oft? Auch
+          Beschönigungen und Schlagwörter lenken, aber eine Suggestivfrage schiebt **zwei Stufen** weit, die anderen Mittel
+          eine, weil sie dir die Antwort gleich mitliefert. Nicht jede Frage ohne Antwortwunsch ist gleich schlimm:
+          „Wer mag schon Regen?“ ist rhetorisch. Suggestiv wird es, wenn dir so eine Entscheidung untergeschoben wird.
 
-          **Wie stark?** Jedes Mittel schiebt den Satz ein Stück, die **Suggestivfrage zwei Stücke**, weil sie dir die Antwort
-          vorgibt.
-
-          Eine **rhetorische Frage** will keine Antwort. **Suggestiv** ist sie, wenn sie dir eine Meinung unterschiebt wie
-          „Wer will schon ewig im Beton leben?“.
-
-          **Entlarven:** Was wird mir in den Mund gelegt? **Wer genau** sind „alle“? Was **heißt** das Wort? Was
-          **passiert wirklich**?
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Nicht jede Frage ist suggestiv. „Wann beginnt der Kiosk?“ fragt offen. Suggestiv ist sie erst, wenn die
-              Antwort schon darin steckt.
+          **Merke: Frag, was du glauben sollst und was du wirklich weißt.**
   - type: section
     id: uebung
     title: Übung
@@ -92,43 +92,48 @@ blocks:
           rejected: [{ answer: { "werte": [1, 3, 2, 0] }, seed: 1 }]
       - type: multiple-choice
         id: flugblatt
-        text: "Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollen Sie, dass unsere Kinder im Matsch spielen? Stimmen Sie am Sonntag für die Zukunft!“ Welche Mittel stecken darin?"
+        text: "Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollt ihr, dass wir im Matsch spielen? Stimmt für die Zukunft!“ Welche Mittel stecken darin?"
         options:
           - text: Verallgemeinerung
             correct: true
             info: "„Alle wissen“: Wer sind alle?"
-          - text: Suggestivfrage
-            correct: true
-            info: "„Wollen Sie, dass … im Matsch spielen?“ legt „Nein“ in den Mund."
-          - text: Schlagwort
-            correct: true
-            info: "„Zukunft“ sagt nicht, was geschieht."
           - text: Beschönigung
             correct: false
-            info: "Kein Wort lässt etwas Unangenehmes harmloser klingen, im Gegenteil: Es wird dramatisiert."
-          - text: Sachliche Zahlen
-            correct: false
-            info: "Es werden keine Zahlen genannt."
-        explanation: "Ein informierender Text würde sagen, was am Sonntag zur Abstimmung steht."
+            info: "Nichts wird verharmlost, eher im Gegenteil."
+          - text: Suggestivfrage
+            correct: true
+            info: "Ein Nein klänge wie: Ja, spielt im Matsch."
+          - text: Schlagwort
+            correct: true
+            info: "„Zukunft“ sagt nicht, was geschehen soll."
+        explanation: "Informierend wäre: was zur Abstimmung steht."
   - type: section
     id: selbst
-    title: Jetzt sachlich
+    title: Vor der Abstimmung
     blocks:
       - type: open-task
         id: sachlich-schreiben
         task: |
-          Schreib den Text des Flugblatts von oben so um, dass er nur informiert. Du darfst Angaben erfinden, die ein
-          informierender Text braucht. Nenne zu jedem Mittel, das du entfernt hast, warum.
+          Am Dienstag stimmt deine Schule über die Bücherei ab. Alles ausgedacht.
+
+          **Flugblatt:** „Jeder weiß: Unsere Bücherei steht vor dem Aus! Wollt ihr etwa, dass Lesen bei uns keine Zukunft
+          hat? Wir optimieren die Öffnungszeiten. Stimmt mit Ja!“
+
+          **Protokoll des Schülerrats:** Bisher ist die Bücherei an fünf Tagen bis 13 Uhr offen. Vorschlag: nur noch drei
+          Tage, dafür bis 16 Uhr. Bei Nein bleibt alles wie bisher. Befragt wurden 38 von 400, 30 davon wollen längere
+          Zeiten.
+
+          Dein Mitschüler Toni schreibt: „Muss ich mit Ja stimmen, sonst macht die Bücherei zu?“ Antworte Toni in vier bis
+          sechs Sätzen, ohne selbst zu drängen.
         points:
-          - text: Meine Fassung enthält keine Suggestivfrage.
+          - text: "Bei Nein schließt nichts. „Wollt ihr etwa …“ unterstellt das nur."
             source: /beeinflussen/saetze/#regel
-          - text: Ich habe „alle“ und „Zukunft“ entfernt oder genau gesagt, was gemeint ist.
+          - text: "Hinter „optimieren“ steckt: drei statt fünf Tage, dafür bis 16 statt 13 Uhr."
+            source: /beeinflussen/woerter/#regel
+          - text: "Nicht „jeder“: Nur 38 von 400 wurden gefragt."
             source: /beeinflussen/saetze/#regel
-          - text: Meine Fassung sagt, wer was wann entscheidet.
+          - text: "Der Vorschlag kann trotzdem gut sein: längere Nachmittage gegen zwei Tage weniger."
             source: /beeinflussen/saetze/#regel
-          - text: Ich habe zu jedem entfernten Mittel begründet, warum.
-            kind: form
         solution: |
-          Zum Beispiel: „Am Sonntag stimmt die Gemeinde darüber ab, ob der Sportplatz für 40 000 Euro neu befestigt wird.
-          Heute ist er bei Regen matschig.“ Entfernt: „Alle wissen“ (Verallgemeinerung), die Suggestivfrage und das
-          Schlagwort „Zukunft“.
+          „Nein, Toni, die Bücherei macht nicht zu: Bei Nein bleibt alles wie bisher. Beim Ja wäre sie nur noch drei statt
+          fünf Tage offen, dafür bis 16 statt 13 Uhr. Dass jeder das will, stimmt nicht, nur 38 von 400 wurden gefragt. Überleg, was dir wichtiger ist: nachmittags hinzugehen oder an mehr Tagen.“

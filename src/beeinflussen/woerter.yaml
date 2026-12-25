@@ -1,53 +1,66 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wörter, die färben
-description: Beschönigende und abwertende Wörter erkennen und durch sachliche ersetzen.
+description: Entdecken, wie ein Wort eine Sache freundlich oder schlecht aussehen lässt, und nüchtern sagen, was passiert.
 competencies: [manipulation-durch-sprache]
 scope: |
-  Wörter können dieselbe Sache verschieden bewerten: „Preisanpassung“ klingt harmloser als „Preiserhöhung“,
-  „freisetzen“ harmloser als „entlassen“, „Minuswachstum“ harmloser als „Schrumpfung“. Solche Beschönigungen nennt man
-  Euphemismen. Abwertende Wörter („Bruchbude“) machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“
-  wecken Gefühle, ohne genau zu sagen, was gemeint ist. Probe: Was passiert wirklich, und welches nüchterne Wort gibt es?
+  Wörter können dieselbe Sache verschieden bewerten. Ein Euphemismus lässt Unangenehmes harmloser klingen
+  („Preisanpassung“ für eine Preiserhöhung, „Minuswachstum“ für Schrumpfung), abwertende Wörter („Bruchbude“, „Abzocke“)
+  machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“ wecken Gefühle, ohne genau zu sagen, was gemeint
+  ist. Ein Fachwort oder ein langes Wort ist noch keine Beschönigung. Probe: Was passiert wirklich, und wie hieße es
+  nüchtern?
 blocks:
+  - type: text
+    text: |
+      Ein Kommentar sagt offen, was jemand meint. Schwerer zu merken ist eine Meinung, die in einem einzigen Wort steckt,
+      etwa auf einem Aushang, der dein Taschengeld betrifft.
   - type: section
     id: einstieg
-    title: Harmlos?
+    title: Drei Sätze, eine Sache
     blocks:
-      - type: single-choice
-        id: einstieg-preis
-        text: "Im Schwimmbad hängt ein Zettel: „Ab Mai gibt es eine Preisanpassung.“ Was ist wohl gemeint?"
-        options:
-          - text: Der Eintritt wird teurer.
-            correct: true
-            info: "„Preisanpassung“ klingt harmlos, meint hier aber eine Erhöhung. Ein Preis könnte auch sinken, das hätte man eher „Rabatt“ genannt."
-          - text: Der Eintritt wird kostenlos.
-            correct: false
-            info: "Dann hätte der Zettel fröhlich „Eintritt frei“ gesagt."
-          - text: Die Öffnungszeiten ändern sich.
-            correct: false
-            info: "Es geht um Preise."
-        explanation: "Ein beschönigendes Wort lenkt davon ab, dass es teurer wird."
-  - type: section
-    id: regel
-    title: Färbende Wörter
-    blocks:
-      - type: definition
-        term: Euphemismus
-        explanation: Ein beschönigendes Wort, das etwas Unangenehmes harmloser klingen lässt.
-      - type: definition
-        term: Schlagwort
-        explanation: Ein großes Wort wie „Freiheit“ oder „Chaos“, das Gefühle weckt, aber wenig genau sagt.
-      - type: text
-        text: |
-          **Aufwertend oder beschönigend:** „Domizil“. **Neutral:** „Wohnung“, „Auto“. **Abwertend:** „Klapperkiste“.
-          Quelle: [DWDS](https://www.dwds.de/).
-      - type: note
-        title: "Merke: die Probe"
+      - type: example
+        title: Das Freibad verlangt ab Mai 5 € statt 4 € (ausgedacht)
         blocks:
           - type: text
             text: |
-              1. Was passiert **wirklich**?
-              2. Welches **nüchterne** Wort gibt es dafür?
-              3. Wem nützt das **färbende** Wort?
+              **A, Aushang an der Kasse:** „Ab Mai gibt es eine Preisanpassung.“
+
+              **B, Schülerzeitung:** „Ab Mai gibt es eine Preiserhöhung.“
+
+              **C, Zettel am Zaun:** „Ab Mai beginnt die Abzocke!“
+      - type: single-choice
+        id: einstieg-preis
+        text: "Stell dir vor, du liest nur einen der Sätze. Bei welchem weißt du nicht, ob es teurer oder billiger wird?"
+        options:
+          - text: "Bei B"
+            correct: false
+            info: "„Erhöhung“ nennt die Richtung: Es geht nach oben."
+          - text: "Bei A"
+            correct: true
+            info: "Anpassen kann man nach oben oder unten. Das Wort verschweigt, was dich stört."
+          - text: "Bei C"
+            correct: false
+            info: "Wer „Abzocke“ ruft, meint: Du zahlst zu viel. Teurer ist also klar."
+        explanation: "Alle drei Sätze meinen dieselbe Sache, aber jeder lässt dich anders darüber denken."
+  - type: section
+    id: regel
+    title: Was ein Wort mitsagt
+    blocks:
+      - type: definition
+        term: Euphemismus
+        explanation: Ein beschönigendes oder verhüllendes Wort, das etwas Unangenehmes harmloser klingen lässt.
+      - type: definition
+        term: Schlagwort
+        explanation: Ein griffiges Wort wie „Freiheit“ oder „Zukunft“, das Gefühle weckt, aber oft wenig genau sagt.
+      - type: text
+        text: |
+          Ein Wort nennt eine Sache und kann sie gleich mitbewerten. „Preiserhöhung“ ist **neutral**: Du erfährst, was
+          geschieht, und urteilst selbst. „Preisanpassung“ verhüllt, dass du mehr zahlst. Ein solches Wort heißt
+          **Euphemismus**. „Abzocke“ tut das Gegenteil: Es ist **abwertend** und sagt dir gleich, dass du dich ärgern
+          sollst. Manche Wörter verdecken nichts Bestimmtes, sie klingen nur gut: Unter „Fortschritt“ stellt sich jeder
+          etwas anderes vor. Das sind **Schlagwörter**. Ob ein Wort üblicherweise verhüllt oder abwertet, kannst du im
+          [DWDS](https://www.dwds.de/) nachsehen.
+
+          **Merke: Frag, was wirklich passiert und wie man es nüchtern nennen würde.**
   - type: section
     id: uebung
     title: Übung
@@ -63,61 +76,52 @@ blocks:
         examples:
           accepted: [{ answer: ["neutral"], seed: 1 }]
           rejected: [{ answer: ["aufwertend"], seed: 1 }]
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein langes oder fremdes Wort ist noch keine Beschönigung: „Mülldeponie“ ist nüchtern. Beschönigend ist es erst,
-              wenn es etwas Unangenehmes verdeckt. **Gegenbeispiel:** „Der Bus fährt um acht.“ färbt nichts.
+      - type: ordering
+        id: freundlich-bis-boese
+        text: "Die Schule streicht eine AG. Ordne die Sätze: vom freundlichsten Klang (oben) zum feindlichsten (unten)."
+        items:
+          - "„Wir entwickeln unser AG-Angebot weiter.“"
+          - "„Die Schach-AG wird gestrichen.“"
+          - "„Die Schule macht die Schach-AG platt.“"
+        explanation: "Oben wird die Streichung verdeckt, in der Mitte nur genannt, unten als Angriff dargestellt."
       - type: matching
         id: euphemismus-klartext
-        text: "Neue Fälle: Was steckt dahinter? Ordne dem färbenden Ausdruck den nüchternen zu."
+        text: "Neue Fälle: Was steht nüchtern dahinter?"
         pairs:
-          - { left: "Entsorgungspark", right: "Mülldeponie" }
-          - { left: "eine Nullrunde beim Lohn", right: "keine Lohnerhöhung" }
-          - { left: "thermische Verwertung", right: "Verbrennung von Abfall" }
-          - { left: "Stellen abbauen", right: "Stellen werden gestrichen" }
-        distractors: ["Mülltrennung", "neue Stellen schaffen"]
-        explanation: "Das nüchterne Wort sagt, was wirklich geschieht."
+          - { left: "„Entsorgungspark“", right: "eine Mülldeponie" }
+          - { left: "„Nullrunde“ beim Lohn", right: "Der Lohn steigt nicht." }
+          - { left: "„Preiskorrektur nach oben“", right: "Etwas wird teurer." }
+          - { left: "„Freisetzung von Personal“", right: "Menschen verlieren ihre Arbeit." }
+        distractors: ["eine Anlage, die Müll vermeidet", "Der Lohn sinkt auf null."]
+        explanation: "Frag jedes Mal: Was passiert mit den Menschen oder Dingen?"
+      - type: single-choice
+        id: fachwort-oder-schoen
+        text: "Im Arztbericht steht „Lokalanästhesie“. Sami ruft: „Typisch, wieder so ein Beschönigungswort!“ Was stimmt?"
+        options:
+          - text: "Sami hat recht, denn fremde und lange Wörter klingen immer harmloser."
+            correct: false
+            info: "Länge und Herkunft allein verdecken nichts."
+          - text: "Sami hat recht, denn das Wort „Spritze“ kommt darin nicht vor."
+            correct: false
+            info: "Ein Wort muss nicht jedes Ding nennen. Entscheidend ist, ob es Unangenehmes schönt."
+          - text: "Es ist ein Fachwort: Es sagt genau, dass nur eine Stelle betäubt wird."
+            correct: true
+            info: "Es macht die Sache genauer, nicht netter."
+        explanation: "Beschönigend ist ein Wort erst, wenn es etwas Unangenehmes verdeckt."
       - type: multiple-choice
         id: schlagwoerter
-        text: "Schwer: Welche Wörter sind hier Schlagwörter? „Für Gerechtigkeit und Fortschritt: Die Liste Sonne will den Eintritt ins Freibad senken.“"
+        text: "Schwer: Ein Wahlzettel für den Schülerrat: „Für Gerechtigkeit und Fortschritt: Die Liste Sonne will Wasserspender in jedem Stock.“ Welche Wörter sind Schlagwörter?"
         options:
-          - text: Gerechtigkeit
+          - text: "Gerechtigkeit"
             correct: true
-            info: "Ein großes Wort, das offenlässt, was gemeint ist."
-          - text: Fortschritt
+            info: "Was daran gerecht sein soll, bleibt offen."
+          - text: "Wasserspender"
+            correct: false
+            info: "Das Ding kannst du sehen und zählen."
+          - text: "Fortschritt"
             correct: true
-            info: "Fast jeder will Fortschritt, aber was versprochen wird, bleibt offen."
-          - text: Eintritt
+            info: "Fast jeder will Fortschritt, aber was besser wird, sagt das Wort nicht."
+          - text: "Stock"
             correct: false
-            info: "Ein Eintrittspreis lässt sich genau benennen."
-          - text: senken
-            correct: false
-            info: "Es sagt genau, was geschehen soll."
-          - text: Freibad
-            correct: false
-            info: "Ein bestimmter Ort."
-        explanation: "Frag: Kann ich genau sagen, was das Wort verspricht?"
-  - type: section
-    id: selbst
-    title: Nüchtern gesagt
-    blocks:
-      - type: open-task
-        id: aushang
-        task: |
-          Ein Aushang: „Liebe Gäste, unser Wohlfühlbad optimiert sein Angebot: Ab Mai passen wir die Preise an und
-          verschlanken die Öffnungszeiten.“ Schreib ihn nüchtern und erkläre, welches Wort was verdeckt hat.
-        points:
-          - text: Meine Fassung sagt, dass es teurer wird.
-            source: /beeinflussen/woerter/#regel
-          - text: Meine Fassung sagt, dass das Bad kürzer geöffnet ist.
-            source: /beeinflussen/woerter/#regel
-          - text: Ich habe zu mindestens zwei Ausdrücken erklärt, was sie verdecken.
-            source: /beeinflussen/woerter/#regel
-          - text: Meine Fassung wertet nicht selbst ab.
-            kind: form
-        solution: |
-          „Ab Mai kostet der Eintritt mehr, und das Schwimmbad ist kürzer geöffnet.“ „Optimiert sein Angebot“ klingt nach
-          Verbesserung, „passen an“ verdeckt die Erhöhung, „verschlanken“ verdeckt die Kürzung.
+            info: "Der Ort ist genau benannt."
+        explanation: "Frag: Kann ich nachprüfen, ob das Versprochene eingetreten ist?"

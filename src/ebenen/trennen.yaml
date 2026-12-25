@@ -1,57 +1,53 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Zwei Ebenen in einem Satz
-description: In einer Äußerung Sachebene und Beziehungsebene unterscheiden und Signale benennen.
+description: An einem Satz in zwei Szenen Sachebene und Beziehungsebene entdecken, unterscheiden und Signale deuten.
 competencies: [sach-und-beziehungsebene]
 scope: |
   Jede Äußerung hat eine Sachebene (was gesagt wird) und eine Beziehungsebene (was sie über das Verhältnis zeigt: Ärger,
-  Sorge, Nähe, Abstand). Die Beziehungsebene erkennt man an Wörtern wie „schon wieder“, an Ton, Anrede und
-  Körpersprache. Dieselben Wörter können je nach Signal etwas anderes zeigen.
+  Sorge, Nähe, Abstand). Die Unterscheidung geht auf den Inhalts- und Beziehungsaspekt bei Paul Watzlawick und
+  Kollegen zurück. Die Beziehungsebene erkennt man an Wörtern wie „schon wieder“, an Ton, Anrede und Körpersprache.
+  Dieselben Wörter können je nach Signal etwas anderes zeigen. Ohne Signale bleibt die Deutung unsicher.
 blocks:
+  - type: text
+    text: |
+      Im Kommunikationsmodell kommt beim Empfänger manchmal etwas anderes an, als gemeint war, obwohl er jedes Wort
+      versteht. Wie geht das? Die Antwort hilft dir, wenn dich zu Hause ein harmlos klingender Satz kränkt und du nicht
+      sagen kannst, warum.
   - type: section
     id: einstieg
-    title: Das Licht
+    title: Ein Satz, zwei Szenen
     blocks:
-      - type: single-choice
-        id: einstieg-licht
-        text: "Dein Vater sagt genervt: „Du hast schon wieder das Licht angelassen.“ Was kommt bei dir an?"
-        options:
-          - text: Dass das Licht an ist und dass er sich ärgert.
-            correct: true
-            info: "Ein Satz sagt etwas über die Sache und etwas über euch."
-          - text: Nur, dass das Licht an ist.
-            correct: false
-            info: "Der Ärger steckt in „schon wieder“ und im Ton."
-          - text: Nur, dass er sich ärgert, die Sache ist egal.
-            correct: false
-            info: "Die Sache (das Licht) wird auch gesagt."
-        explanation: "Beides steckt in einem Satz."
+      - type: matching
+        id: einstieg-gekocht
+        text: "Noors Vater sagt: „Du hast ja gekocht.“ Szene 1: Er strahlt. Szene 2: Er zieht die Augenbrauen hoch und schiebt den Teller weg. Was erfährt Noor wann?"
+        pairs:
+          - { left: "in beiden Szenen", right: "Noor hat gekocht." }
+          - { left: "nur in Szene 1", right: "Der Vater freut sich über Noor." }
+          - { left: "nur in Szene 2", right: "Der Vater hält wenig von dem Essen." }
+        explanation: "Dieselben Wörter, aber nicht dieselbe Botschaft."
   - type: section
     id: regel
-    title: Sache und Beziehung
+    title: Was der Satz noch sagt
     blocks:
       - type: definition
         term: Sachebene
-        explanation: Das, was der Sender dem Empfänger über die Sache sagt.
+        explanation: Das, was eine Äußerung über die Sache mitteilt.
       - type: definition
         term: Beziehungsebene
-        explanation: Das, was die Äußerung darüber zeigt, wie jemand zum anderen steht.
-      - type: note
-        title: "Merke: Signale der Beziehungsebene"
-        blocks:
-          - type: text
-            text: |
-              - **Wörter** wie „schon wieder“, „etwa“, „immer“, „typisch“
-              - **Ton** und Lautstärke
-              - **kleine Wörter** wie „also“, „ach so“, „doch“
-              - **Anrede** (plötzlich „Herr …“)
-              - **Körpersprache** (Augen verdrehen, Arme verschränken, Hand auflegen)
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Die Beziehungsebene ist immer Ärger.“ Nein. Sie kann auch Sorge oder ein freundliches Necken zeigen. Schau
-              auf die Signale.
+        explanation: Das, was eine Äußerung darüber zeigt, wie jemand zum anderen steht.
+      - type: text
+        text: |
+          Die Wörter sind in beiden Szenen gleich, darum bleibt die **Sachebene** gleich: Noor hat gekocht. Verschieden
+          sind Gesicht und Geste. Sie zeigen, wie der Vater gerade zu Noor und zu dem steht, was Noor getan hat. Das ist
+          die **Beziehungsebene**. Der Forscher Paul Watzlawick und seine Kollegen haben beschrieben, dass jede Mitteilung
+          einen Inhalts- und einen Beziehungsaspekt hat. In der Schule spricht man meist von Sache und Beziehung.
+
+          Die Beziehungsebene kann Ärger zeigen, aber auch Sorge, Nähe oder Abstand. Du erkennst sie an **Signalen**: an
+          Ton und Körpersprache, an Wörtern wie „schon wieder“ oder „etwa“ und an einer Anrede, die plötzlich förmlich
+          wird. In geschriebenen Nachrichten fehlen Ton und Gesicht. Dann vermutest du leicht etwas, das niemand gemeint
+          hat.
+
+          **Merke: Frag zweimal: Was wird über die Sache gesagt? Und was zeigt das über uns beide?**
   - type: section
     id: uebung
     title: Übung
@@ -65,31 +61,42 @@ blocks:
         examples:
           accepted: [{ answer: { "werte": [1, 0] }, seed: 1 }]
           rejected: [{ answer: { "werte": [2, 1] }, seed: 1 }]
-      - type: multiple-choice
-        id: signale-finden
-        text: "Schwerer: Welche Signale der Beziehungsebene stecken hier? Anna guckt weg und sagt leise: „Ach so. Du hast also ohne mich angefangen.“"
-        options:
-          - text: Das Wort „also“
-            correct: true
-            info: "„also“ zeigt: Sie hat etwas daraus geschlossen, was sie trifft."
-          - text: Die leise Stimme und das Wegsehen
-            correct: true
-            info: "Körpersprache und Ton zeigen Enttäuschung."
-          - text: Das Wort „angefangen“
-            correct: false
-            info: "Das ist die Sache: Man hat etwas begonnen."
-          - text: Das „Ach so.“
-            correct: true
-            info: "Es zeigt, dass ihr gerade etwas klar wird, das sie trifft."
-          - text: Das Wort „du“
-            correct: false
-            info: "Eine normale Anrede zeigt noch nichts über das Verhältnis."
-        explanation: "Sache: Ihr habt begonnen. Beziehung: Anna fühlt sich ausgeschlossen."
       - type: matching
         id: signal-wirkung
-        text: "Dieselbe Sache, anderes Signal: Was kommt an? „Du hast das Fenster offen gelassen.“"
+        text: "Jemand sagt zu dir: „Du hast das Fenster offen gelassen.“ Welches Signal passt zu welcher Botschaft über euch?"
         pairs:
-          - { left: "besorgte Stimme, du bist erkältet", right: "Ich mache mir Sorgen, dass dir kalt wird." }
-          - { left: "Augen verdrehen, „schon wieder“", right: "Ich ärgere mich über dich." }
-          - { left: "Lachen und Zwinkern", right: "Ich necke dich ein bisschen." }
-        explanation: "Die Wörter bleiben gleich, die Signale ändern die Beziehungsebene."
+          - { left: "leise Stimme, Blick auf deine laufende Nase", right: "Pass auf dich auf, du bist mir wichtig." }
+          - { left: "Augen verdrehen und stöhnen", right: "Du gehst mir gerade auf die Nerven." }
+          - { left: "Grinsen und ein Stups in die Seite", right: "Ich ziehe dich auf, alles gut zwischen uns." }
+        explanation: "Die Sache ist dreimal dieselbe. Erst die Signale sagen etwas über euch."
+      - type: multiple-choice
+        id: signale-finden
+        text: "Anna sieht, dass ihre Gruppe schon arbeitet. Sie guckt weg und sagt leise: „Ach so. Ihr habt also ohne mich angefangen.“ Woran merkt man, dass es Anna nicht nur um den Beginn geht?"
+        options:
+          - text: "An „Ach so“ und „also“"
+            correct: true
+            info: "Beides klingt, als ziehe Anna gerade einen Schluss, der sie trifft."
+          - text: An der leisen Stimme und am Wegsehen
+            correct: true
+            info: "Ton und Körpersprache sprechen hier über das Verhältnis."
+          - text: An dem Wort „angefangen“
+            correct: false
+            info: "Es benennt, was geschehen ist, gehört also zur Sache."
+          - text: An dem Wort „Ihr“
+            correct: false
+            info: "So spricht man eine Gruppe ganz gewöhnlich an."
+        explanation: "Zur Sache: Die Gruppe hat begonnen. Zur Beziehung: Anna fühlt sich wohl ausgeschlossen."
+      - type: single-choice
+        id: nur-okay
+        text: "Du sagst Ben per Chat ab: „Muss lernen.“ Er schreibt nur: „ok.“ Deine Schwester meint: „Der ist beleidigt!“ Was hältst du davon?"
+        options:
+          - text: Das kann sein, aber aus diesem Wort allein lässt es sich nicht sicher lesen.
+            correct: true
+            info: "Ton und Gesicht fehlen. Kurz schreiben kann viele Gründe haben, eine Nachfrage hilft."
+          - text: Das stimmt, denn wer so kurz antwortet, zeigt damit immer seinen Ärger.
+            correct: false
+            info: "Manche schreiben immer so, oder sie haben es eilig."
+          - text: Das ist falsch, denn eine Chatnachricht hat gar keine Beziehungsebene.
+            correct: false
+            info: "Auch Geschriebenes zeigt etwas über euch, nur oft weniger deutlich."
+        explanation: "Wo Signale fehlen, ist deine Deutung eine Vermutung."

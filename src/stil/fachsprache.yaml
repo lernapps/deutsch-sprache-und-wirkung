@@ -8,6 +8,10 @@ scope: |
   Sätze („man“, „es kommt zu“) und Nominalstil häufig. Unter Fachleuten ist sie genau, für andere oft schwer. Ein
   Fremdwort allein macht noch keine Fachsprache.
 blocks:
+  - type: text
+    text: |
+      Nominalstil begegnet dir besonders dort, wo Fachleute schreiben: beim Arzt, im Biologiebuch, in der Werkstatt.
+      Wenn du weißt, was solche Texte besonders macht, kannst du gezielt nachfragen und sie anderen erklären.
   - type: section
     id: einstieg
     title: Zum Arzt
@@ -28,88 +32,56 @@ blocks:
         explanation: "Fachsprache nennt Dinge genau, damit Fachleute nichts verwechseln."
   - type: section
     id: regel
-    title: So erkennst du Fachsprache
+    title: Warum Fachleute anders schreiben
     blocks:
       - type: definition
         term: Fachsprache
         explanation: Die Sprache eines Fachs wie Medizin, Technik oder Recht, mit genau festgelegten Wörtern.
       - type: text
         text: |
-          **Merkmale im Wortschatz**
+          „Arm gebrochen“ reicht zu Hause. In der Praxis muss klar sein, welcher Knochen auf welcher Seite gemeint ist,
+          damit niemand etwas verwechselt. Darum hat jedes Fach Wörter mit **genau festgelegter Bedeutung**, etwa
+          „Fraktur“ oder „Algorithmus“. Viele sind Fremdwörter oder lange Zusammensetzungen wie „Herzmuskulatur“. Ein
+          Fremdwort allein macht aber noch keine Fachsprache: „cool“ ist Alltagssprache.
 
-          - Fachwörter: **Fraktur**, **Algorithmus**
-          - Fremdwörter: **Anästhesie**
-          - lange Zusammensetzungen: **Herzmuskulatur**
+          Auch der Satzbau ist oft besonders. Fachtexte beschreiben Vorgänge, bei denen es weniger darauf ankommt, wer
+          sie ausführt. Deshalb stehen dort häufig das **Passiv** („Die Probe wird erwärmt.“), Sätze mit **man** („Man
+          misst die Temperatur.“) und der **Nominalstil** („Nach Erwärmung der Probe …“).
 
-          **Merkmale im Satzbau**
+          Für Fachleute ist das knapp und genau. Wer die Wörter nicht kennt, braucht eine Erklärung.
 
-          - **Passiv**: „Die Probe wird erwärmt.“
-          - **unpersönlich**: „Man misst …“, „Es kommt zu …“
-          - **Nominalstil**: „Nach Erwärmung der Probe …“
+          **Merke: Frag bei einem Fachtext immer, wer ihn verstehen soll.**
+  - type: section
+    id: uebung
+    title: Fachtexte durchschauen
+    blocks:
       - type: multiple-choice
         id: merkmale-bericht
-        text: "Welche Merkmale von Fachsprache hat dieser Satz? „Die Wundversorgung erfolgt unter Lokalanästhesie.“"
+        text: "„Die Wundversorgung erfolgt unter Lokalanästhesie.“ Was macht daraus Fachsprache?"
         options:
           - text: Ein Fachwort
             correct: true
-            info: "„Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin."
+            info: "„Lokalanästhesie“ ist in der Medizin festgelegt."
           - text: Nominalstil
             correct: true
-            info: "Das Nomen „Wundversorgung“ trägt die Handlung, „erfolgt“ sagt wenig."
+            info: "„Wundversorgung“ trägt die Handlung."
           - text: Passiv
             correct: false
-            info: "„erfolgt“ ist kein Passiv: Es fehlt „wird“ mit einem Partizip."
-          - text: Unpersönlicher Satz mit „man“
+            info: "Es fehlt „wird“ mit Partizip."
+          - text: Ein Satz mit „man“
             correct: false
-            info: "Das Wort „man“ kommt nicht vor."
-        explanation: "Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz."
-      - type: example
-        title: Beispiel
-        blocks:
-          - type: text
-            text: |
-              „Nach der **Entnahme** der **Blutprobe** wird die **Einstichstelle** mit einem **Tupfer** abgedrückt.“
-              Fachwörter und lange Zusammensetzungen, Passiv („wird abgedrückt“) und Nominalstil („Entnahme“).
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Fremdwort macht noch keine Fachsprache: „Das Konzert war **cool**.“ ist Alltagssprache. Auch ein
-              langer Satz allein ist keine Fachsprache. Suche nach **genau festgelegten Wörtern** und nach den Merkmalen
-              im Satzbau.
-      - type: note
-        title: "Merke: die Probe"
-        blocks:
-          - type: text
-            text: |
-              1. Wortschatz: Gibt es Fachwörter, deren Bedeutung genau festgelegt ist?
-              2. Satzbau: Passiv, „man“ oder „es“, Nomen statt Verben?
-              3. Für wen ist der Text? Unter Fachleuten ist Fachsprache genau. Wer die Wörter nicht kennt, braucht eine
-                 Erklärung.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: multiple-choice
-        id: merkmale-labor
-        text: "Und dieser Text? „Die Proben werden bei vier Grad gelagert. Man entnimmt sie erst kurz vor der Messung.“"
-        options:
-          - text: Passiv
-            correct: true
-            info: "„werden gelagert“ ist Passiv: Wer lagert, bleibt offen."
-          - text: Unpersönlicher Satz mit „man“
-            correct: true
-            info: "„Man entnimmt“ nennt niemanden Bestimmtes."
-          - text: Lange Zusammensetzungen aus Fachwörtern
-            correct: false
-            info: "„Proben“, „Grad“ und „Messung“ sind keine langen Zusammensetzungen."
-          - text: Nominalstil mit „erfolgt“
-            correct: false
-            info: "Hier tragen die Verben „lagern“ und „entnehmen“ die Handlung."
-        explanation: "Fachtexte beschreiben oft Vorgänge, ohne zu sagen, wer sie ausführt."
+            info: "„man“ kommt nicht vor."
+        explanation: "Wortschatz und Satzbau wirken zusammen."
+      - type: matching
+        id: satzbau
+        text: "Drei Sätze aus einem Laborheft (ausgedacht): Was ist am Satzbau besonders?"
+        pairs:
+          - { left: "Die Lösung wird zwei Minuten gerührt.", right: "Passiv" }
+          - { left: "Danach gibt man drei Tropfen Essig dazu.", right: "Satz mit „man“" }
+          - { left: "Nun erfolgt die Messung der Temperatur.", right: "Nominalstil" }
+        explanation: "Alle drei rücken den Vorgang nach vorn, nicht die Person."
       - type: text
-        text: "Gleiches Ding, anderes Wort: Das Fachwort ist genauer festgelegt. Welches passt genau?"
+        text: "Das Fachwort ist genauer festgelegt als das Alltagswort. Lies, was geschieht, und wähle."
       - type: vue-component
         id: fach-netz
         component: Wortnetz
@@ -137,24 +109,26 @@ blocks:
           rejected: [{ answer: { "werte": [0, 1, 2] }, seed: 1 }]
   - type: section
     id: selbst
-    title: Dein Fachtext
+    title: Eine Nachricht für Opa
     blocks:
       - type: open-task
         id: erklaeren
         task: |
-          1. Nimm ein Fach, das du kennst (Sport, Musik, Kochen, Computer). Schreib zwei Sätze in Fachsprache.
-          2. Schreib dasselbe so, dass es jemand ohne Vorwissen versteht.
-          3. Nenne zwei Merkmale, die du verändert hast.
+          Dein Opa zeigt dir eine Meldung auf seinem Tablet (ausgedacht): „Vor der Installation des Updates ist eine
+          Datensicherung durchzuführen. Anschließend wird das Endgerät neu gestartet.“ Er schimpft: „Die können kein
+          normales Deutsch!“
+
+          Schreib ihm, was er der Reihe nach wissen muss und was du von seinem Vorwurf hältst.
         points:
-          - text: Meine Fachsätze enthalten mindestens ein Fachwort und ein Merkmal im Satzbau.
+          - text: "„Datensicherung“: Er soll zuerst eine Kopie seiner Dateien oder Fotos anderswo speichern."
             source: /stil/fachsprache/#regel
-          - text: Die verständliche Fassung sagt dasselbe.
+          - text: "Reihenfolge: erst sichern, dann Update installieren, dann neu starten."
+            source: /stil/umformen/#regel
+          - text: "Neustart: Die Meldung lässt offen, ob Opa oder das Gerät ihn ausführt."
             source: /stil/fachsprache/#regel
-          - text: Ich habe zwei Merkmale benannt, die sich geändert haben.
+          - text: "Vorwurf: Das Deutsch ist nicht falsch. „Endgerät“ passt für alle Geräte, für Opa wäre „Tablet“ verständlicher."
             source: /stil/fachsprache/#regel
-          - text: Ich habe geprüft, für wen welche Fassung passt.
-            kind: form
         solution: |
-          Zum Beispiel Kochen. Fach: „Die Zwiebeln werden angedünstet, anschließend erfolgt das Ablöschen.“
-          Verständlich: „Brate die Zwiebeln kurz an und gieße dann etwas Flüssigkeit dazu.“ Verändert: Passiv und
-          Nominalstil sind weg, „Ablöschen“ ist erklärt. Unter Köchinnen ist die erste Fassung genau genug.
+          „Opa, speichere zuerst eine Kopie deiner Fotos woanders. Installiere dann das Update. Danach wird das Tablet neu
+          gestartet. Ob es das selbst macht, steht nicht da. Wenn nichts passiert, starte es neu. Falsch ist das Deutsch
+          nicht: ‚Endgerät‘ meint Tablet, Handy und Laptop zugleich. Für dich wäre ‚Tablet‘ aber leichter gewesen.“

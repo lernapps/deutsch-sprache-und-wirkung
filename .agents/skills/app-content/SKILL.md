@@ -30,17 +30,16 @@ Strang `deutsch/sprache`, je Lernseite genau ein Baustein („Ich kann …“-Wo
 ## Content structure
 
 Kapitel mit Wiederholungsseite (`recap`, höchstens zwei Fragen) für fremde Voraussetzungen, dann Lernseiten.
-Jede Lernseite: `einstieg` (Ratefrage zu einem Beispiel), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler,
-Probe), `uebung` (mindestens vier Übungen, von leicht zu schwer), am Kapitelende `selbst` (open-task mit
-Checkliste und Musterlösung). `scope` in app.yaml und auf jeder Seite.
+Jede Lernseite: `einstieg` (Fund oder Rätsel), `regel` (ein Fließtext), `uebung` (mit dem Einstieg mindestens vier
+Übungen, von leicht zu schwer), am Kapitelende `selbst` (open-task). `scope` in app.yaml und auf jeder Seite.
 
-Probe nach der Kritik des Creators (zunächst nur `wandel`): Die Seite knüpft im ersten Satz an die vorige an und
-sagt, wozu das Wissen nützt; Einstieg ist ein Fund, an dem das Kind selbst etwas bemerkt; eine zusammenhängende
-Erklärung im Fließtext erklärt genau diesen Fund, höchstens ein Merksatz, keine zweite Box mit demselben Inhalt; Üben
-heißt Erklärungen abwägen, ohne Spur, die die Lösung nennt; am Kapitelende Bezug zum Wozu. Was sich ändert und warum
-bleiben getrennt. Die anderen Kapitel folgen noch dem alten Muster, bis der Creator die Probe gesehen hat.
+Aufbau jeder Seite (Nachtrag 7 der Regeln, alle Kapitel): Sie knüpft im ersten Absatz an die vorige an und sagt an
+einer Lage aus dem Leben, wozu das Wissen nützt; Einstieg ist ein Fund, an dem das Kind selbst etwas bemerkt; eine
+zusammenhängende Erklärung im Fließtext erklärt genau diesen Fund, höchstens ein Merksatz, keine zweite Box mit
+demselben Inhalt; Kategorien zum Zuordnen überlappen nicht (oder die Überlappung ist das Thema); Üben heißt begründen
+und anwenden, ohne Hinweis, der die Lösung nennt.
 
-Offene Aufgaben (Probe in `wandel`): echte Lage mit Adressat und Material (ausgedacht), Transfer auf neue Fälle statt
+Offene Aufgaben (eine starke am Kapitelende): echte Lage mit Adressat und Material (ausgedacht), Transfer auf neue Fälle statt
 Wiederholung einer geschlossenen Aufgabe, drei bis vier Prüfpunkte, die den konkreten Inhalt an diesem Material nennen
 (nicht die Form), und eine Musterlösung, die genau diese Punkte erfüllt.
 
@@ -78,7 +77,7 @@ Keine Bilder. Wenn doch, selbst gezeichnet mit alt-Text.
 - Sprachwandel: DWDS (Herkunft und Wertung der Wörter), Stand 12/2026. „Nullwachstum“ hat dort keinen Eintrag,
   darum „Minuswachstum“ (verhüllend).
 - Dialekt: [Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/) (Brötchenwörter, Artikel vor
-  Vornamen), DWDS-Etymologie (niederdeutsche Formen), Europäische Charta der Regional- oder Minderheitensprachen.
+  Vornamen, „ich bin/habe gestanden“, Kartoffelwörter), DWDS-Etymologie (niederdeutsche Formen), Europäische Charta der Regional- oder Minderheitensprachen.
 - Alter Text: Brüder Grimm, „Der Froschkönig“ (1857), Wikisource, gemeinfrei.
 - Alle Situationen, Gruppen und Beispielsätze sind erfunden.
 

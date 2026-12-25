@@ -25,8 +25,8 @@
 - {
     botschaft: brot,
     stufe: 2,
-    text: "Der Paul holt beim Bäck noch zwei Weckle, gell?",
-    zuLinks: "„beim Bäck“, „Weckle“, „gell“ und der Artikel vor dem Namen",
+    text: "Der Paul holt halt beim Bäcker noch zwei Weckle, gell?",
+    zuLinks: "„halt“, „Weckle“, „gell“ und der Artikel vor dem Namen",
     zuRechts: "die sonst verständlichen Wörter",
   }
 - {
@@ -81,28 +81,28 @@
 - {
     botschaft: regen,
     stufe: 2,
-    text: "Wegen dem Regen bleibt der Paul halt daheim, gell?",
-    zuLinks: "„wegen dem“, „halt“, „daheim“ und „gell“",
+    text: "Bei Regen bleibt der Paul halt daheim, gell?",
+    zuLinks: "„halt“, „daheim“, „gell“ und der Artikel vor dem Namen",
     zuRechts: "die sonst verständlichen Wörter",
   }
 - {
     botschaft: regen,
     stufe: 3,
-    text: "Wegen dem Regen bleibt der Paul daheim.",
-    zuLinks: "„wegen dem“, der Artikel vor dem Namen und „daheim“",
+    text: "Bei Regen bleibt der Paul daheim.",
+    zuLinks: "der Artikel vor dem Namen und das Wort „daheim“",
     zuRechts: "die sonst standardnahe Sprache",
   }
 - {
     botschaft: regen,
     stufe: 4,
-    text: "Wegen des Regens bleibt der Paul zu Hause.",
+    text: "Bei Regen bleibt der Paul zu Hause.",
     zuLinks: "der Artikel vor dem Namen",
-    zuRechts: "der Genitiv und „zu Hause“",
+    zuRechts: "das überall übliche „zu Hause“",
   }
 - {
     botschaft: regen,
     stufe: 5,
-    text: "Wegen des Regens bleibt Paul zu Hause.",
+    text: "Bei Regen bleibt Paul zu Hause.",
     zuLinks: "-",
-    zuRechts: "der Genitiv und überregionale Wörter",
+    zuRechts: "überall gebräuchliche Wörter ohne Artikel vor dem Namen",
   }

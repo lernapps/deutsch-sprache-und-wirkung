@@ -6,44 +6,49 @@ scope: |
   Fair ist eine Aussage, die genau sagt, was wann geschah und wen sie betrifft, ohne „alle“, „immer“, „typisch“ und ohne
   abwertende Bilder. So wird aus „Die sind alle unordentlich“: „Nach der Pause lag gestern Papier unter drei Tischen.“
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt erkennen, wann ein Satz eine Gruppe abwertet. Ärgern darfst du dich trotzdem: wenn jemand beim Film
+      redet oder sich vordrängelt. Dann willst du, dass sich etwas ändert, ohne Unbeteiligte zu verletzen.
   - type: section
     id: einstieg
-    title: Weg vom „die“
+    title: Du singst selbst mit
     blocks:
       - type: single-choice
         id: einstieg-genau
-        text: "Welche Fassung ist fair? Ausgangssatz: „Die vom Chor Nebelhorn sind alle so nervig.“"
+        text: "Du liest: „Die vom Chor Nebelhorn sind alle so nervig.“ Welche Fassung sagt dir, was gemeint ist?"
         options:
-          - text: "„Heute haben zwei aus dem Chor vorne gedrängelt.“"
-            correct: true
-            info: "Wann, wer, was: eine prüfbare Tat ohne Urteil über alle."
           - text: "„Manche aus dem Chor sind halt nervig, so sind sie eben.“"
             correct: false
             info: "„so sind sie“ bleibt ein starres Bild."
+          - text: "„Heute haben zwei aus dem Chor vorne gedrängelt.“"
+            correct: true
+            info: "Wann, wer, was: eine prüfbare Tat."
           - text: "„Der Chor Nebelhorn ist gar nicht ganz so schlimm.“"
             correct: false
             info: "Auch das bewertet die ganze Gruppe."
         explanation: "Genau werden hilft: Zeit, Personen, Tat."
   - type: section
     id: regel
-    title: Fair in drei Schritten
+    title: Etwas, das man ändern kann
     blocks:
       - type: text
         text: |
-          1. **Genau:** wann, wer, was.
-          2. **Keine Gruppenwörter mit „alle“ oder „immer“**, keine abwertenden Bilder.
-          3. **Sache statt Person:** Sag, was dich stört, und was du dir wünschst.
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „**Manche** von denen sind halt laut“ klingt vorsichtig, bleibt aber ein Urteil über die Gruppe. **Gegenbeispiel:**
-              „Gestern haben zwei beim Film geredet.“
+          Mit „alle so nervig“ kann niemand etwas anfangen: Du erfährst nicht, was passiert ist, und wer nichts getan hat,
+          ist mitgemeint. Bei „zwei haben heute vorne gedrängelt“ lässt sich prüfen, ob es stimmt, und die zwei können es
+          anders machen. Ein fairer Satz nennt deshalb, **wann wer was** getan hat. Er kommt ohne Urteil mit „alle“ oder
+          „immer“ und ohne abwertende Bilder aus. Er bleibt bei der **Sache**: was dich stört und was du dir wünschst.
+
+          Vorsicht: „**Manche** von denen sind halt laut“ klingt vorsichtig, bleibt aber ein Urteil über die Gruppe. „Gestern
+          haben zwei beim Film geredet.“ berichtet dagegen, was geschehen ist.
+
+          **Merke: Sag, was geschehen ist und was du dir wünschst, nicht, wie jemand angeblich ist.**
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: "Zwischen sachlich und abwertend liegen Stufen. Wie viel behauptet jeder Satz, und über wen?"
       - type: vue-component
         id: abwertung-regler
         component: Regler
@@ -59,57 +64,57 @@ blocks:
           rejected: [{ answer: { "werte": [1, 0, 2, 3] }, seed: 1 }]
       - type: multiple-choice
         id: faire-fassungen
-        text: "Schwerer: Welche Sätze sind faire Fassungen von „Die Zorkianer sind immer so laut!“?"
+        text: "Welche Sätze sind faire Fassungen von „Die Zorkianer sind immer so laut!“?"
         options:
           - text: "„Gestern haben zwei Gäste aus Zork beim Film laut geredet. Bitte seid leiser.“"
             correct: true
-            info: "Zeit, Beteiligte, Tat und eine Bitte."
+            info: "Zeit, Tat und Bitte."
           - text: "„Die meisten Zorkianer sind halt ziemlich laut, das weiß man doch.“"
             correct: false
-            info: "„die meisten“ und „das weiß man“ bleiben ein Urteil über die Gruppe."
+            info: "„die meisten“ und „das weiß man“ bleiben ein Urteil."
           - text: "„Mich hat gestern das Reden beim Film gestört. Könnt ihr nächstes Mal leise sein?“"
             correct: true
-            info: "Eine Ich-Botschaft mit Bitte, ohne Urteil über eine Gruppe."
+            info: "Eine Ich-Botschaft mit Bitte."
           - text: "„Nichts gegen Zorkianer, aber leise können die einfach nicht.“"
             correct: false
             info: "„Nichts gegen …, aber“ kündigt genau das Urteil an."
-        explanation: "Fair ist, was eine prüfbare Tat beschreibt und niemandem eine Eigenschaft zuschreibt."
+        explanation: "Fair beschreibt eine Tat, keine Eigenschaft."
       - type: single-choice
         id: hilfe-einspruch
-        text: "Jemand sagt: „Die aus der Parallelklasse sind eben so.“ Wie kannst du widersprechen, ohne selbst abzuwerten?"
+        text: "Jemand sagt: „Die aus der Parallelklasse sind eben so.“ Wie widersprichst du fair?"
         options:
-          - text: "„Das weiß ich nicht. Wer genau war es, und was ist passiert?“"
-            correct: true
-            info: "Die Nachfrage bringt die Rede zurück zu Personen und Taten."
           - text: "„Ihr aus unserer Klasse urteilt ja immer so!“"
             correct: false
-            info: "Auch das verallgemeinert, nur über eine andere Gruppe."
+            info: "Auch das verallgemeinert."
           - text: "„Stimmt, das habe ich auch schon immer über die gedacht.“"
             correct: false
             info: "Das stimmt dem Klischee zu."
+          - text: "„Das weiß ich nicht. Wer genau war es, und was ist passiert?“"
+            correct: true
+            info: "Zurück zu Personen und Taten."
         explanation: "Nachfragen statt mitmachen."
   - type: section
     id: selbst
-    title: Schreib es fair
+    title: Kann Toni das abschicken?
     blocks:
       - type: open-task
         id: fair-schreiben
         task: |
-          Schreib diese Sätze fair um und nenne bei jedem das Muster:
-          1. „Die Zorkianer sind doch alle Angeber.“ (Anlass: Ein Gast aus Zork sagte beim Turnier, er sei der Beste.)
-          2. „Die vom Chor Nebelhorn sind eine Herde Schafe.“ (Anlass: Alle im Chor haben gestern sofort zugestimmt.)
-          3. Schwerer: „Nett sind die Zorkianer ja, nur singen können sie nicht.“ (Anlass: Ein Gast aus Zork traf beim Fest gestern den Ton nicht.)
+          Toni will Kim aus dem Chor Nebelhorn schreiben (ausgedacht):
+
+          „Gestern habt ihr bis halb sechs geprobt, obwohl wir ab fünf dran waren. Chorleuten ist es eben egal, ob andere
+          üben. Du bist ja nett, gar nicht wie die vom Chor. Hört bitte um fünf auf.“
+
+          Antworte Toni: Was kann bleiben, was muss raus, warum?
         points:
-          - text: In meinen Sätzen kommen kein „alle“, „immer“, „typisch“ und kein Tiervergleich vor.
+          - text: "„Bis halb sechs geprobt“ bleibt: eine Tat mit Zeit."
             source: /abwertung/muster/#regel
-          - text: Ich habe gesagt, was wann geschah oder was ich mir wünsche.
+          - text: "„Chorleuten ist es egal“ muss raus: Es trifft alle."
+            source: /abwertung/muster/#regel
+          - text: "„Gar nicht wie die vom Chor“ muss raus: Es macht die anderen schlecht."
+            source: /abwertung/muster/#regel
+          - text: "Die Bitte um fünf bleibt: Sie ist erfüllbar."
             source: /abwertung/vermeiden/#regel
-          - text: Ich habe zu jedem Satz das Muster genannt, auch beim netten Anfang von Satz 3.
-            source: /abwertung/muster/#regel
-          - text: Meine Sätze sagen nichts Neues gegen die Gruppe.
-            kind: form
         solution: |
-          Zum Beispiel: 1. (Verallgemeinerung) „Ein Gast aus Zork hat beim Turnier gesagt, er sei der Beste. Das hat mich
-          gestört.“ 2. (Tiervergleich) „Gestern habt ihr im Chor sofort zugestimmt. Mich interessiert, was jeder selbst
-          meint.“ 3. (Klischee mit nettem Vorspann) „Gestern beim Fest hat ein Gast den
-          Ton nicht getroffen. Wollen wir vorher zusammen üben?“
+          „Die lange Probe darfst du ansprechen, so war es gestern. ‚Chorleuten ist es egal‘ trifft alle, streich das.
+          ‚Gar nicht wie die vom Chor‘ macht die anderen schlecht. Die Bitte kann bleiben, der Chor kann sie erfüllen.“
