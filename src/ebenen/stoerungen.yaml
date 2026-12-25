@@ -47,8 +47,7 @@ blocks:
         text: |
           Mia fragt nach einer Sache. Paul hört auf der Beziehungsebene „Du verdächtigst mich“ und antwortet darauf. Mia
           antwortet nun auf Pauls Ton, und so geht es weiter. Eine solche **Störung** entsteht, wenn die eine Person die
-          Sache meint und die andere vor allem etwas über die Beziehung hört, oder umgekehrt. Das muss an niemandem allein
-          liegen: an Wörtern und Ton des Senders oder an dem, was der Empfänger erwartet.
+          Sache meint und die andere vor allem etwas über die Beziehung hört, oder umgekehrt. Schuld muss niemand allein sein: Es kann an Wörtern und Ton des Senders liegen oder an dem, was der Empfänger erwartet.
 
           Zurück kommst du, wenn du zuerst kurz die Beziehung klärst („Ich will dir nichts vorwerfen.“) und dann die
           **Sache** ohne „immer“ oder „typisch“ nennst. Dazu passt eine **Ich-Botschaft**, die sagt, wie es dir geht:
@@ -84,12 +83,12 @@ blocks:
             right: "Nach der Sache gefragt, Misstrauen gehört."
           - left: "Besorgt: „Du siehst müde aus.“ – „Danke, du auch nicht gerade frisch.“"
             right: "Sorge gezeigt, Spott gehört."
-          - left: "Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Heute ist Dienstag.“"
+          - left: "Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Ich habe um sechs geschrieben.“"
             right: "Vorwurf gezeigt, nur zur Sache geantwortet."
         explanation: "Auch eine rein sachliche Antwort kann stören."
       - type: single-choice
         id: tims-entwurf
-        text: "Tims Entwurf: „Meine Kopfhörer sind weg. Ich finde, du bist echt dreist. Gibst du sie zurück?“ Was sollte Tim ändern?"
+        text: "Tims Entwurf: „Meine Kopfhörer sind weg. Ich finde, du bist echt dreist. Hast du sie gesehen?“ Was sollte Tim ändern?"
         options:
           - text: Den zweiten Satz
             correct: true
@@ -99,7 +98,7 @@ blocks:
             info: "Er nennt ohne Vorwurf die Sache."
           - text: Den dritten Satz
             correct: false
-            info: "Er bittet um etwas Bestimmtes."
+            info: "Er fragt, ohne zu unterstellen."
         explanation: "Eine Ich-Botschaft sagt, wie es Tim geht."
   - type: section
     id: selbst

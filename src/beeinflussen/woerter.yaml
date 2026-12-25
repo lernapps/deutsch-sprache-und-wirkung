@@ -88,7 +88,7 @@ blocks:
         id: euphemismus-klartext
         text: "Neue Fälle: Was steht nüchtern dahinter?"
         pairs:
-          - { left: "„Entsorgungspark“", right: "eine Mülldeponie" }
+          - { left: "„Entsorgungspark“", right: "eine Anlage, in der Abfall gelagert wird" }
           - { left: "„Nullrunde“ beim Lohn", right: "Der Lohn steigt nicht." }
           - { left: "„Preiskorrektur nach oben“", right: "Etwas wird teurer." }
           - { left: "„Freisetzung von Personal“", right: "Menschen verlieren ihre Arbeit." }

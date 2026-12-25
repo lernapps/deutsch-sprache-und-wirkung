@@ -24,7 +24,7 @@
     - "Ich möchte wissen, ob du die Aufgabe verstehst."
   signal: "„etwa immer noch“ und das Augenverdrehen"
 - id: essen
-  situation: "Beim Abendessen legt Jonas seiner Schwester die Hand auf die Schulter und fragt leise:"
+  situation: "Beim Abendessen legt Jonas seiner Schwester die Hand auf die Schulter und sagt leise:"
   satz: "Du isst ja gar nichts."
   sach:
     - "Die Schwester hat noch nichts gegessen."
@@ -43,8 +43,8 @@
     - "Die Hecke steht zu nah am Spielfeld."
     - "Der Trainer ärgert sich über den Schuss."
   beziehung:
-    - "Ich bin unzufrieden mit deinem Schuss."
-    - "Ich glaube, du hast heute keine Lust auf das Training."
+    - "Ich bin gerade unzufrieden mit dir."
+    - "Ich finde es lustig, wenn du danebenschießt."
     - "Der Schuss ist nicht ins Tor gegangen."
   signal: "die verschränkten Arme und der laute Ruf"
 - id: tuer
@@ -60,7 +60,7 @@
     - "Die Tür ist offen, mehr nicht."
   signal: "die ungewohnte förmliche Anrede und der kühle Ton"
 - id: bus
-  situation: "Lea kommt zehn Minuten nach dem Treffpunkt an. Ihr Freund winkt lachend und ruft:"
+  situation: "Lea kommt zehn Minuten zu spät zum Treffpunkt. Ihr Freund winkt lachend und ruft:"
   satz: "Na, auch schon da?"
   sach:
     - "Lea ist später angekommen als verabredet."

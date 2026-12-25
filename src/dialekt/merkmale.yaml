@@ -88,7 +88,7 @@ blocks:
         explanation: "Wörter und Laute geben Hinweise. Die Gebiete sind Schwerpunkte, keine festen Grenzen."
       - type: multiple-choice
         id: merkmale-satz
-        text: "Was ist an diesem Satz regional? „Der Jonas ist am Samstag am Markt gestanden und hat Erdäpfel verkauft.“"
+        text: "Was ist an diesem Satz regional? „Der Jonas ist am Samstag auf dem Markt gestanden und hat Erdäpfel verkauft.“"
         options:
           - text: "„Der Jonas“"
             correct: true

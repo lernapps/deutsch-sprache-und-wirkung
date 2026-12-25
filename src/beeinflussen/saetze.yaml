@@ -22,7 +22,7 @@ blocks:
             text: |
               **Mia:** „Sollen wir neue Bänke für den Pausenhof beantragen?“
 
-              **Ben:** „Wollt ihr etwa weiter wie alle anderen auf dem kalten Boden hocken?“
+              **Ben:** „Jeder sieht doch, dass es so nicht weitergeht. Wollt ihr etwa weiter auf dem kalten Boden hocken?“
       - type: single-choice
         id: einstieg-frage
         text: "Antworte beiden in Gedanken mit „Nein“. Bei wem fühlt sich das seltsam an, und warum?"
@@ -46,13 +46,11 @@ blocks:
         explanation: Eine Frage, die eine bestimmte Antwort vorgibt.
       - type: definition
         term: Verallgemeinerung
-        explanation: Eine Aussage über „alle“, „immer“ oder „niemand“, die aus wenigen Fällen oder gar keinen folgt.
+        explanation: Eine Aussage über „alle“, „immer“ oder „niemand“, die sich nur auf wenige Fälle stützt oder auf gar keine.
       - type: text
         text: |
           Bens Satz schiebt doppelt. Als **Suggestivfrage** beschreibt er das Nein so unangenehm, dass du Ja sagen sollst.
-          Und „wie alle anderen“ ist eine **Verallgemeinerung**: Wer genau sitzt auf dem Boden, und wie oft? Auch
-          Beschönigungen und Schlagwörter lenken, aber eine Suggestivfrage schiebt **zwei Stufen** weit, die anderen Mittel
-          eine, weil sie dir die Antwort gleich mitliefert. Nicht jede Frage ohne Antwortwunsch ist gleich schlimm:
+          Und „Jeder sieht doch“ ist eine **Verallgemeinerung**: Wer genau, und woher weiß Ben das? Auch Beschönigungen und Schlagwörter lenken. Am stärksten schiebt die Suggestivfrage, denn sie liefert die Antwort gleich mit; in den Übungen zählt sie darum doppelt. Nicht jede Frage ohne Antwortwunsch ist gleich schlimm:
           „Wer mag schon Regen?“ ist rhetorisch. Suggestiv wird es, wenn dir so eine Entscheidung untergeschoben wird.
 
           **Merke: Frag, was du glauben sollst und was du wirklich weißt.**
@@ -116,7 +114,7 @@ blocks:
         task: |
           Am Dienstag stimmt deine Schule über die Bücherei ab. Alles ausgedacht.
 
-          **Flugblatt:** „Jeder weiß: Unsere Bücherei steht vor dem Aus! Wollt ihr etwa, dass Lesen bei uns keine Zukunft
+          **Flugblatt:** „Alle wollen längere Öffnungszeiten! Wollt ihr etwa, dass Lesen bei uns keine Zukunft
           hat? Wir optimieren die Öffnungszeiten. Stimmt mit Ja!“
 
           **Protokoll des Schülerrats:** Bisher ist die Bücherei an fünf Tagen bis 13 Uhr offen. Vorschlag: nur noch drei
@@ -130,10 +128,10 @@ blocks:
             source: /beeinflussen/saetze/#regel
           - text: "Hinter „optimieren“ steckt: drei statt fünf Tage, dafür bis 16 statt 13 Uhr."
             source: /beeinflussen/woerter/#regel
-          - text: "Nicht „jeder“: Nur 38 von 400 wurden gefragt."
+          - text: "Nicht „alle“: Gefragt wurden nur 38 von 400, und 8 davon wollten es nicht."
             source: /beeinflussen/saetze/#regel
           - text: "Der Vorschlag kann trotzdem gut sein: längere Nachmittage gegen zwei Tage weniger."
             source: /beeinflussen/saetze/#regel
         solution: |
           „Nein, Toni, die Bücherei macht nicht zu: Bei Nein bleibt alles wie bisher. Beim Ja wäre sie nur noch drei statt
-          fünf Tage offen, dafür bis 16 statt 13 Uhr. Dass jeder das will, stimmt nicht, nur 38 von 400 wurden gefragt. Überleg, was dir wichtiger ist: nachmittags hinzugehen oder an mehr Tagen.“
+          fünf Tage offen, dafür bis 16 statt 13 Uhr. Dass alle das wollen, stimmt nicht: Nur 38 von 400 wurden gefragt, 30 waren dafür. Überleg, was dir wichtiger ist: nachmittags hinzugehen oder an mehr Tagen.“

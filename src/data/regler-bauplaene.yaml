@@ -46,7 +46,7 @@
     - {
         stelle: frage,
         ohne: " Die Kosten stehen noch nicht fest.",
-        mit: " Wer will schon ewig im Beton leben?",
+        mit: "  Wollen Sie etwa weiter auf Beton schauen?",
         name: "die Suggestivfrage (Frag: Welche Antwort soll ich geben?)",
         gewicht: 2,
       }

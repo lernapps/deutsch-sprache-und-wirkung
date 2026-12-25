@@ -88,7 +88,7 @@ blocks:
         id: gestanden-fehler
         text: "Jonas sagt zu einem Mitschüler aus dem Süden: „‚Ich bin gestanden‘ ist falsch!“ Was antwortest du?"
         options:
-          - text: "„Im Süden ist das Standard, so wie bei uns ‚habe gestanden‘.“"
+          - text: "„Im Süden ist das Standard, so wie im Norden ‚habe gestanden‘.“"
             correct: true
             info: "Regional und trotzdem Standard."
           - text: "„Stimmt, das darf man nur sprechen, nie schreiben.“"
@@ -120,7 +120,7 @@ blocks:
         id: besuch-nachricht
         task: |
           Deine Klasse in Niederbayern bekommt Besuch aus Hamburg. Mira hat für die Gäste entworfen (ausgedacht): „Am
-          Samstag holt euch der Felix ab. Er ist schon öfter eine Stunde am Bahnhof gestanden, also keine Sorge. Es gibt
+          Samstag holt euch der Felix ab. Er ist letztes Mal eine Stunde am Bahnhof gestanden, also schreibt bitte, wann ihr ankommt. Es gibt
           Semmeln und Erdäpfelsalat, gell?“ Tom meint: „‚Ist gestanden‘ ist ein Fehler. Und alles Bayerische ist
           peinlich.“
 

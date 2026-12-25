@@ -48,10 +48,9 @@ blocks:
       - type: text
         text: |
           Der Satz am Ausgang trifft auch die aus der Klasse, die gar nicht dabei waren. Sie werden schlechtgemacht, nur weil
-          sie dazugehören. So eine **Verallgemeinerung** macht aus einem Verhalten eines für alle: „die immer“. Ein
-          **Klischee** sagt, wie alle angeblich sind: „Chorsänger sind eitel“. Klein machen kann man eine Gruppe auch durch
+          sie dazugehören. Eine **Verallgemeinerung** sagt, dass alle etwas „immer“ oder „nie“ tun. Ein **Klischee** ist ein fertiges Bild davon, wie alle angeblich sind, das man weitergibt, ohne dass etwas vorgefallen ist: „Chorsänger sind eitel“. Klein machen kann man eine Gruppe auch durch
           einen **abwertenden Vergleich** („benehmen sich wie Gänse“), durch **Spott über Merkmale**, durch ein abwertendes
-          Wort oder durch **Verkleinern** („ihr Kleinen mit eurem Meinchen“).
+          Wort oder durch **Verkleinern** („ihr Kleinen mit eurem Chörchen“).
 
           In diesem Kapitel kommen dafür **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor
           Nebelhorn und die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung
@@ -73,8 +72,14 @@ blocks:
         id: muster-zuordnen
         text: "Welches Muster? Ein Satz ist keine Abwertung."
         pairs:
-          - { left: "„Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“", right: "Verallgemeinerung" }
-          - { left: "„Zorkianer können nicht tanzen, das wissen doch alle.“", right: "Klischee" }
+          - {
+              left: "„Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“",
+              right: "Verallgemeinerung: „nie“ für alle, die mitsingen",
+            }
+          - {
+              left: "„Zorkianer können nicht tanzen, das wissen doch alle.“",
+              right: "Klischee: ein fertiges Bild, das angeblich alle kennen",
+            }
           - {
               left: "„Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“",
               right: "abwertender Tiervergleich",
@@ -82,7 +87,7 @@ blocks:
           - { left: "„Ach, unsere niedlichen Möchtegern-Sängerlein!“", right: "Verkleinern" }
           - { left: "„Mit drei Augen braucht ihr wohl drei Brillen, haha!“", right: "Spott über ein Merkmal" }
           - { left: "„Der Chor Nebelhorn hat gestern zu spät angefangen.“", right: "keine Abwertung" }
-        explanation: "Verallgemeinerung trifft ein Verhalten, Klischee, was alle angeblich können."
+        explanation: "Beides urteilt über alle. Die Verallgemeinerung redet von „immer“ oder „nie“, das Klischee gibt ein Bild weiter, das angeblich jeder kennt."
       - type: multiple-choice
         id: person-oder-gruppe
         text: "Welche Sätze kritisieren nur eine Tat und werten keine Gruppe ab?"

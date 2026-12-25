@@ -73,7 +73,7 @@
     botschaft: computer,
     stufe: 3,
     text: "Mein Computer reagiert oft nicht mehr.",
-    zuLinks: "die Ich-Form",
+    zuLinks: "„mein“ und der einfache Wortschatz",
     zuRechts: "die sachliche Beschreibung",
   }
 - {
@@ -94,7 +94,7 @@
     botschaft: goldfisch,
     stufe: 3,
     text: "Mein Goldfisch will sein Frühstück nicht fressen.",
-    zuLinks: "die Ich-Perspektive",
+    zuLinks: "„mein“ und der einfache Wortschatz",
     zuRechts: "die sachliche Beschreibung",
   }
 - {

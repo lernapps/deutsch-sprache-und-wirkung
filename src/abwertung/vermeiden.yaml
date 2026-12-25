@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: single-choice
         id: einstieg-genau
-        text: "Du liest: „Die vom Chor Nebelhorn sind alle so nervig.“ Welche Fassung sagt dir, was gemeint ist?"
+        text: "Du singst im Chor Nebelhorn und liest im Klassenchat: „Die vom Chor Nebelhorn sind alle so nervig.“ Welche Fassung sagt dir, was gemeint ist?"
         options:
           - text: "„Manche aus dem Chor sind halt nervig, so sind sie eben.“"
             correct: false
