@@ -89,6 +89,8 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` unter `
 
 ## Rules learned from mistakes
 
+- Zuordnungen: rechts neutrale, gleich gebaute Etiketten ohne Wörter aus dem passenden Satz; Begründung in die
+  Rückmeldung. Personen, die etwas falsch machen, ohne Namen mit Herkunftsbezug.
 - Regeln des Epics (Nachtrag 5): richtige Option nicht immer an derselben Stelle; gleich viele Optionen; Generator
   nimmt jede richtige Variante an; nichts vormarkiert.
 - Beispiele, die eine Regel erklären, sind alltäglich; Absurdes nur in generierten Übungen (etwa 1 von 7).

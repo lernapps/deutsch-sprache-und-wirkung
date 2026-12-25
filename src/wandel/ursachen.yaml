@@ -91,11 +91,11 @@ blocks:
         id: was-geaendert
         text: "Neue Fälle. Was hat sich jeweils geändert?"
         pairs:
-          - { left: "„Schiffahrt“ → „Schifffahrt“", right: "Nur die Schreibung ist anders." }
-          - { left: "„Fotografie“ → „Foto“", right: "Das Wort wurde gekürzt." }
-          - { left: "Am Bahnhof: „Perron“ → „Bahnsteig“", right: "Ein Wort wurde durch ein anderes ersetzt." }
-          - { left: "„Virus“ auch für ein Schadprogramm", right: "Eine Bedeutung kam dazu." }
-          - { left: "„Selfie“", right: "Ein neues Wort kam dazu." }
+          - { left: "„Schiffahrt“ → „Schifffahrt“", right: "Schreibung" }
+          - { left: "„Fotografie“ → „Foto“", right: "Kürzung" }
+          - { left: "Am Bahnhof: „Perron“ → „Bahnsteig“", right: "Ersatz durch ein anderes Wort" }
+          - { left: "„Virus“ auch für ein Schadprogramm", right: "neue Bedeutung" }
+          - { left: "„Selfie“", right: "neues Wort" }
         explanation: "Erst wenn klar ist, was sich geändert hat, kann man nach dem Grund fragen."
       - type: single-choice
         id: warum-streamen

@@ -77,13 +77,12 @@ blocks:
           rejected: [{ answer: { "werte": [2, 1, 0, 3] }, seed: 1 }]
       - type: matching
         id: wann-dialekt
-        text: "Was wählst du, und warum? Ordne zu."
+        text: "Was passt jeweils am besten? Überlege zu jeder Lage, warum."
         pairs:
-          - { left: "Anruf bei der Großtante, die mit dir Platt spricht", right: "Dialekt, eure gemeinsame Sprache" }
-          - { left: "Durchsage beim Schulfest mit Gästen von weit her", right: "Standardsprache, damit alle hinfinden" }
-          - { left: "Bewerbung um einen Ferienjob", right: "Standardsprache, weil es offiziell ist" }
-          - { left: "Anfeuern im Verein", right: "Regionale Färbung, die Zugehörigkeit zeigt" }
-        explanation: "Entscheidend sind Empfänger und Ziel."
+          - { left: "Anruf bei der Großtante, die mit dir Platt spricht", right: "Dialekt" }
+          - { left: "Durchsage beim Schulfest mit Gästen von weit her", right: "Standardsprache" }
+          - { left: "Anfeuern im Verein", right: "Alltagssprache mit regionaler Färbung" }
+        explanation: "Dialekt ist eure gemeinsame Sprache. Bei der Durchsage sollen auch Gäste von weit her alles verstehen. Beim Anfeuern zeigt die Färbung, dass ihr zusammengehört."
       - type: single-choice
         id: gestanden-fehler
         text: "Jonas sagt zu einem Mitschüler aus dem Süden: „‚Ich bin gestanden‘ ist falsch!“ Was antwortest du?"

@@ -92,10 +92,10 @@ blocks:
         id: was-verschoben
         text: "Neu sortiert: Was hat sich jeweils verschoben?"
         pairs:
-          - { left: "„buk“ → „backte“", right: "Die Verbform folgt dem häufigen Muster." }
-          - { left: "„trotz dem Regen“ → „trotz des Regens“", right: "Nach der Präposition steht ein anderer Fall." }
-          - { left: "„Töchter waren schön“ → „Töchter schön waren“", right: "Das Verb steht an anderer Stelle." }
-          - { left: "„sich verwunderte“ → „sich wunderte“", right: "Ein anderes Verb ist üblich." }
+          - { left: "„buk“ → „backte“", right: "die Verbform" }
+          - { left: "„trotz dem Regen“ → „trotz des Regens“", right: "der Fall" }
+          - { left: "„Töchter waren schön“ → „Töchter schön waren“", right: "der Satzbau" }
+          - { left: "„sich verwunderte“ → „sich wunderte“", right: "die Wortwahl" }
         explanation: "Wandel trifft Formen, Fälle, Satzbau und Wörter."
       - type: single-choice
         id: warum-backte

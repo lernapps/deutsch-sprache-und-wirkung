@@ -80,11 +80,11 @@ blocks:
         text: "Drei Gespräche, drei Störungen. Was ist jeweils geschehen?"
         pairs:
           - left: "„Wann kommst du heim?“ – „Kontrollier mich nicht!“"
-            right: "Nach der Sache gefragt, Misstrauen gehört."
+            right: "Sachlich gemeint, als Vorwurf gehört."
           - left: "Besorgt: „Du siehst müde aus.“ – „Danke, du auch nicht gerade frisch.“"
-            right: "Sorge gezeigt, Spott gehört."
+            right: "Freundlich gemeint, als Kritik gehört."
           - left: "Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Ich habe um sechs geschrieben.“"
-            right: "Vorwurf gezeigt, nur zur Sache geantwortet."
+            right: "Als Vorwurf gemeint, nur sachlich verstanden."
         explanation: "Auch eine rein sachliche Antwort kann stören."
       - type: single-choice
         id: tims-entwurf

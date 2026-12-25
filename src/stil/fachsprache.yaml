@@ -77,7 +77,7 @@ blocks:
         text: "Drei Sätze aus einem Laborheft (ausgedacht): Was ist am Satzbau besonders?"
         pairs:
           - { left: "Die Lösung wird zwei Minuten gerührt.", right: "Passiv" }
-          - { left: "Danach gibt man drei Tropfen Essig dazu.", right: "Satz mit „man“" }
+          - { left: "Danach gibt man drei Tropfen Essig dazu.", right: "unbestimmte Person" }
           - { left: "Nun erfolgt die Messung der Temperatur.", right: "Nominalstil" }
         explanation: "Alle drei rücken den Vorgang nach vorn, nicht die Person."
       - type: text

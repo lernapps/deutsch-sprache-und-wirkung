@@ -67,16 +67,26 @@ blocks:
     id: uebung
     title: Finde die Handlung
     blocks:
-      - type: matching
+      - type: multiple-choice
         id: handlungswort
-        text: "Welches Wort sagt, was geschieht?"
-        pairs:
-          - { left: "Die Abfahrt des Busses erfolgt um acht Uhr.", right: "Abfahrt" }
-          - { left: "Um acht Uhr startet der Bus an der Haltestelle.", right: "startet" }
-          - { left: "Eine Prüfung der Räder findet jeden Monat statt.", right: "Prüfung" }
-          - { left: "In der Werkstatt ölt die Mechanikerin die Kette.", right: "ölt" }
-        distractors: ["erfolgt", "findet"]
-        explanation: "Nomen: Nominalstil. Verb: Verbalstil."
+        text: "„Nach der Reinigung des Bodens erfolgt die Öffnung der Halle.“ Welche Wörter sagen, was geschieht?"
+        options:
+          - text: Reinigung
+            correct: true
+            info: "Jemand reinigt: Das Geschehen steckt im Nomen."
+          - text: erfolgt
+            correct: false
+            info: "Das Verb sagt fast nichts. Frag: Was wird getan?"
+          - text: Boden
+            correct: false
+            info: "Der Boden ist die Sache, die behandelt wird."
+          - text: Öffnung
+            correct: true
+            info: "Jemand öffnet: auch das ist ein Geschehen im Nomen."
+          - text: Halle
+            correct: false
+            info: "Die Halle wird geöffnet, sie ist nicht das Geschehen."
+        explanation: "Im Nominalstil tragen Nomen die Handlung."
       - type: multiple-choice
         id: nominal-ohne-erfolgt
         text: "Nicht überall steht „erfolgt“. Welche Sätze stehen im Nominalstil?"

@@ -107,9 +107,9 @@ blocks:
         id: was-anders
         text: "Was genau ist jeweils anders? Ordne die Erklärung zu."
         pairs:
-          - { left: "„Kopp“ und „Kopf“", right: "Dasselbe Wort, am Ende anders gesprochen" }
-          - { left: "„Kartoffel“ und „Erdapfel“", right: "Zwei verschiedene Wörter für eine Sache" }
-          - { left: "„ich habe gesessen“ und „ich bin gesessen“", right: "Die Vergangenheit wird anders gebaut" }
+          - { left: "„Kopp“ und „Kopf“", right: "Aussprache" }
+          - { left: "„Kartoffel“ und „Erdapfel“", right: "Wortschatz" }
+          - { left: "„ich habe gesessen“ und „ich bin gesessen“", right: "Grammatik" }
         distractors: ["Nur die Schreibung ist anders"]
         explanation: "Klingt nur ein Laut anders, bleibt es dasselbe Wort."
       - type: single-choice
