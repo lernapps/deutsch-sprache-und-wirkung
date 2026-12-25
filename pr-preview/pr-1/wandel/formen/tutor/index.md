@@ -126,7 +126,7 @@ offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; St
 
 - Aufgabe: Neu sortiert: Was hat sich jeweils verschoben?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „buk“ → „backte“ – Die Verbform folgt dem häufigen Muster.; „trotz dem Regen“ → „trotz des Regens“ – Nach der Präposition steht ein anderer Fall.; „Töchter waren schön“ → „Töchter schön waren“ – Das Verb steht an anderer Stelle.; „sich verwunderte“ → „sich wunderte“ – Ein anderes Verb ist üblich.
+- Lösung: „buk“ → „backte“ – die Verbform; „trotz dem Regen“ → „trotz des Regens“ – der Fall; „Töchter waren schön“ → „Töchter schön waren“ – der Satzbau; „sich verwunderte“ → „sich wunderte“ – die Wortwahl
 - Erklärung: Wandel trifft Formen, Fälle, Satzbau und Wörter.
 - Link: [../?via=tutor#was-verschoben](../?via=tutor#was-verschoben)
 

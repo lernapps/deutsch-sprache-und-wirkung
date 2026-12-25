@@ -184,7 +184,7 @@ Bei welcher Fassung einer Botschaft ist die Störung am ehesten zu erwarten? Ord
 
 - Aufgabe: Drei Gespräche, drei Störungen. Was ist jeweils geschehen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Wann kommst du heim?“ – „Kontrollier mich nicht!“ – Nach der Sache gefragt, Misstrauen gehört.; Besorgt: „Du siehst müde aus.“ – „Danke, du auch nicht gerade frisch.“ – Sorge gezeigt, Spott gehört.; Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Ich habe um sechs geschrieben.“ – Vorwurf gezeigt, nur zur Sache geantwortet.
+- Lösung: „Wann kommst du heim?“ – „Kontrollier mich nicht!“ – Sachlich gemeint, als Vorwurf gehört.; Besorgt: „Du siehst müde aus.“ – „Danke, du auch nicht gerade frisch.“ – Freundlich gemeint, als Kritik gehört.; Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Ich habe um sechs geschrieben.“ – Als Vorwurf gemeint, nur sachlich verstanden.
 - Erklärung: Auch eine rein sachliche Antwort kann stören.
 - Link: [../?via=tutor#wo-abgebogen](../?via=tutor#wo-abgebogen)
 

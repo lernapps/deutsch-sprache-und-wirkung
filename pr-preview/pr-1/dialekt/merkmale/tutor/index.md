@@ -133,7 +133,7 @@ gefärbt**. Und ein Dialekt ist kein misslungenes Standarddeutsch, er hat eigene
 
 - Aufgabe: Was genau ist jeweils anders? Ordne die Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Kopp“ und „Kopf“ – Dasselbe Wort, am Ende anders gesprochen; „Kartoffel“ und „Erdapfel“ – Zwei verschiedene Wörter für eine Sache; „ich habe gesessen“ und „ich bin gesessen“ – Die Vergangenheit wird anders gebaut
+- Lösung: „Kopp“ und „Kopf“ – Aussprache; „Kartoffel“ und „Erdapfel“ – Wortschatz; „ich habe gesessen“ und „ich bin gesessen“ – Grammatik
 - Erklärung: Klingt nur ein Laut anders, bleibt es dasselbe Wort.
 - Link: [../?via=tutor#was-anders](../?via=tutor#was-anders)
 

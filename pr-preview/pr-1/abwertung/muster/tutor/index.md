@@ -108,8 +108,8 @@ Achte auch darauf, ob ein Satz beschreibt oder wertet: „Er kam zu spät.“ be
 
 - Aufgabe: Welches Muster? Ein Satz ist keine Abwertung.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung: „nie“ für alle, die mitsingen; „Zorkianer können nicht tanzen, das wissen doch alle.“ – Klischee: ein fertiges Bild, das angeblich alle kennen; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
-- Erklärung: Beides urteilt über alle. Die Verallgemeinerung redet von „immer“ oder „nie“, das Klischee gibt ein Bild weiter, das angeblich jeder kennt.
+- Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung; „Zorkianer können nicht tanzen, das wissen doch alle.“ – Klischee; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Vergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
+- Erklärung: Verallgemeinerung: „nie“ für alle, die mitsingen. Klischee: ein fertiges Bild, das angeblich alle kennen. Vergleich: die Entenfamilie. Verkleinern: „-lein“ und „niedlich“. Spott: über die drei Augen. Keine Abwertung: eine Tat zu einer Zeit.
 - Link: [../?via=tutor#muster-zuordnen](../?via=tutor#muster-zuordnen)
 
 ### Aufgabe person-oder-gruppe

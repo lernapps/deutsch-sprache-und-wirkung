@@ -135,7 +135,7 @@ gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann
 
 - Aufgabe: Neue Fälle. Was hat sich jeweils geändert?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Schiffahrt“ → „Schifffahrt“ – Nur die Schreibung ist anders.; „Fotografie“ → „Foto“ – Das Wort wurde gekürzt.; Am Bahnhof: „Perron“ → „Bahnsteig“ – Ein Wort wurde durch ein anderes ersetzt.; „Virus“ auch für ein Schadprogramm – Eine Bedeutung kam dazu.; „Selfie“ – Ein neues Wort kam dazu.
+- Lösung: „Schiffahrt“ → „Schifffahrt“ – Schreibung; „Fotografie“ → „Foto“ – Kürzung; Am Bahnhof: „Perron“ → „Bahnsteig“ – Ersatz durch ein anderes Wort; „Virus“ auch für ein Schadprogramm – neue Bedeutung; „Selfie“ – neues Wort
 - Erklärung: Erst wenn klar ist, was sich geändert hat, kann man nach dem Grund fragen.
 - Link: [../?via=tutor#was-geaendert](../?via=tutor#was-geaendert)
 

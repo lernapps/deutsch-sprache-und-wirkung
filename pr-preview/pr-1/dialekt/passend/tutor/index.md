@@ -183,10 +183,10 @@ Dieselbe Aussage in mehreren Fassungen: Ordne sie vom Dialekt oder der stärkste
 
 ### Aufgabe wann-dialekt
 
-- Aufgabe: Was wählst du, und warum? Ordne zu.
+- Aufgabe: Was passt jeweils am besten? Überlege zu jeder Lage, warum.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Anruf bei der Großtante, die mit dir Platt spricht – Dialekt, eure gemeinsame Sprache; Durchsage beim Schulfest mit Gästen von weit her – Standardsprache, damit alle hinfinden; Bewerbung um einen Ferienjob – Standardsprache, weil es offiziell ist; Anfeuern im Verein – Regionale Färbung, die Zugehörigkeit zeigt
-- Erklärung: Entscheidend sind Empfänger und Ziel.
+- Lösung: Anruf bei der Großtante, die mit dir Platt spricht – Dialekt; Durchsage beim Schulfest mit Gästen von weit her – Standardsprache; Anfeuern im Verein – Alltagssprache mit regionaler Färbung
+- Erklärung: Dialekt ist eure gemeinsame Sprache. Bei der Durchsage sollen auch Gäste von weit her alles verstehen. Beim Anfeuern zeigt die Färbung, dass ihr zusammengehört.
 - Link: [../?via=tutor#wann-dialekt](../?via=tutor#wann-dialekt)
 
 ### Aufgabe gestanden-fehler

@@ -108,10 +108,16 @@ Viele Sätze liegen dazwischen. Ordne die Fassungen einer Aussage vom Verbalstil
 
 ### Aufgabe handlungswort
 
-- Aufgabe: Welches Wort sagt, was geschieht?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Abfahrt des Busses erfolgt um acht Uhr. – Abfahrt; Um acht Uhr startet der Bus an der Haltestelle. – startet; Eine Prüfung der Räder findet jeden Monat statt. – Prüfung; In der Werkstatt ölt die Mechanikerin die Kette. – ölt
-- Erklärung: Nomen: Nominalstil. Verb: Verbalstil.
+- Aufgabe: „Nach der Reinigung des Bodens erfolgt die Öffnung der Halle.“ Welche Wörter sagen, was geschieht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Reinigung – Jemand reinigt: Das Geschehen steckt im Nomen.
+  - ✗ erfolgt – Das Verb sagt fast nichts. Frag: Was wird getan?
+  - ✗ Boden – Der Boden ist die Sache, die behandelt wird.
+  - ✓ Öffnung – Jemand öffnet: auch das ist ein Geschehen im Nomen.
+  - ✗ Halle – Die Halle wird geöffnet, sie ist nicht das Geschehen.
+- Lösung: Reinigung; Öffnung
+- Erklärung: Im Nominalstil tragen Nomen die Handlung.
 - Link: [../?via=tutor#handlungswort](../?via=tutor#handlungswort)
 
 ### Aufgabe nominal-ohne-erfolgt

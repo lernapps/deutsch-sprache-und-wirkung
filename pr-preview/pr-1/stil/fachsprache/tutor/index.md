@@ -118,7 +118,7 @@ Ordne die Fassungen einer Aussage von der Alltagssprache zur Fachsprache.
 
 - Aufgabe: Drei Sätze aus einem Laborheft (ausgedacht): Was ist am Satzbau besonders?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Lösung wird zwei Minuten gerührt. – Passiv; Danach gibt man drei Tropfen Essig dazu. – Satz mit „man“; Nun erfolgt die Messung der Temperatur. – Nominalstil
+- Lösung: Die Lösung wird zwei Minuten gerührt. – Passiv; Danach gibt man drei Tropfen Essig dazu. – unbestimmte Person; Nun erfolgt die Messung der Temperatur. – Nominalstil
 - Erklärung: Alle drei rücken den Vorgang nach vorn, nicht die Person.
 - Link: [../?via=tutor#satzbau](../?via=tutor#satzbau)
 
