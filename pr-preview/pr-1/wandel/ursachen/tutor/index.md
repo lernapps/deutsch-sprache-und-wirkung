@@ -26,11 +26,11 @@ Hilf dem Kind, die Probe selbst zu machen, statt die Antwort zu nennen. Nimm kei
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?ursache-netz=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=postkarte-funde`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wandel/ursachen/?ursache-netz=12&via=tutor#ursache-netz`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wandel/ursachen/?via=tutor#postkarte-funde`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -45,101 +45,130 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Warum ändert sich Sprache?“
 
-Gründe für Sprachwandel an Beispielwörtern erkennen und begründen.
+An einer alten Postkarte entdecken, was sich an Wörtern ändert, und erklären, warum.
 
-### Gestern noch ohne
+Du weißt: Wörter können ihre Bedeutung ändern und aus anderen Sprachen kommen. Jetzt fragst du: **Warum** passiert
+das? Wenn du es weißt, kannst du mitreden, wenn jemand schimpft: „Überall Anglizismen, die Sprache verfällt!“ (**Anglizismen** sind englische Wörter.)
 
-- Aufgabe `einstieg-wort` (unten)
+### Eine Postkarte von 1905
 
-### Fünf Gründe
+**Beispiel: Zweimal dieselbe Nachricht (ausgedacht)**
 
-- **Sprachwandel**: Die Veränderung einer Sprache im Lauf der Zeit, in Wörtern, Bedeutungen und Grammatik.
+**Postkarte, 1905:** „Liebe Grete, der Onkel holte mich mit dem Automobil ab. Er hat jetzt einen
+Fernsprecher! Zurück nehme ich den Omnibus. Schön, daß wir uns bald sehen. Deine Frieda“
 
-1. **Kontakt mit anderen Sprachen:** Man übernimmt Wörter („Fenster“ aus dem Lateinischen).
-2. **Neue Sachen oder Technik:** Sie brauchen Namen („Smartphone“).
-3. **Sprachökonomie:** Man macht es kürzer („Kindertagesstätte“ wird „Kita“).
-4. **Digitale Kommunikation:** Im Netz entstehen Wörter („liken“).
-5. **Wandel der Norm:** Eine Regel oder Bezeichnung ändert sich („daß“ wird „dass“).
+**So klänge sie heute:** „Liebe Grete, der Onkel hat mich mit dem Auto abgeholt. Er hat jetzt Telefon!
+Zurück nehme ich den Bus. Schön, dass wir uns bald sehen. Deine Frieda“
 
-**Merke: Merke: fünf Fragen**
+- Aufgabe `postkarte-funde` (unten)
 
-- Kam das Wort **von außen**?
-- Gab es die **Sache vorher nicht**?
-- Ist es **kürzer** geworden?
-- Entstand es **im Netz** oder am Handy?
-- Wurde eine **Regel oder Bezeichnung** geändert?
+### Was sich ändert und warum
 
-Oft passen mehrere Gründe. Dann zählt jeder, der wirklich mitwirkt.
+- **Sprachwandel**: Die Veränderung einer Sprache im Lauf der Zeit, in Wörtern, Bedeutungen, Schreibung und Grammatik.
 
-**Beispiel: Vorsicht, typischer Fehler**
+**Was** hat sich geändert, und **warum**?
 
-„Kommt das Wort aus dem Englischen, ist immer Kontakt der Grund.“ Nicht immer: Bei „Smartphone“ ist vor allem
-die **neue Sache** der Grund. Bei „chillen“ war das Entspannen nicht neu, hier ist es der Kontakt. Oft wirken
-mehrere Gründe zusammen.
+**Gekürzt** wurden „Automobil“ und „Omnibus“. Die Sache blieb, das Wort wurde bequemer: Was man oft sagt, sagt man
+knapp. 
 
-### Übung
+**Ersetzt** wurde der „Fernsprecher“. Die Post hatte das deutsche Wort in den 1870er-Jahren eingeführt, um „Telefon“
+zu verdrängen. Im Alltag kam der Ersatz aber nicht durch, vermutlich auch, weil „Telefon“ kürzer ist und in vielen
+Sprachen ähnlich klingt. Ob ein festgelegtes Wort bleibt, entscheiden die Sprechenden.
 
-- Aufgabe `ursache-netz` (unten)
+**Anders geschrieben** wird „daß“, weil die Rechtschreibung neu geregelt wurde
+(beschlossen 1996, gültig seit 1998).
 
-- Aufgabe `grund-zuordnen` (unten)
+Nicht auf der Karte: Ein **neues Wort** braucht man vor allem für eine **neue
+Sache**, und oft kommt es durch **Kontakt** mit einer anderen Sprache. Bei „Podcast“ wirken beide Gründe zusammen:
+Die Sache war neu, und ihr Name kam aus dem Englischen. Und manchmal bekommt ein altes Wort eine **zweite
+Bedeutung**: Die „Maus“ am Computer heißt so, weil ihre Form an das Tier erinnert.
 
-- Aufgabe `zwei-gruende` (unten)
+**Merke: Frag zuerst, was sich geändert hat, und dann, warum.**
 
-### Aufgabe einstieg-wort
+### Erkläre den Wandel
 
-- Aufgabe: Als deine Großeltern jung waren, gab es das Wort „streamen“ bei uns noch nicht. Warum gibt es es heute?
+- Aufgabe `warum-uni` (unten)
+
+- Aufgabe `was-geaendert` (unten)
+
+- Aufgabe `warum-streamen` (unten)
+
+- Aufgabe `fernsprecher-lehre` (unten)
+
+### Ist das schlimm?
+
+Wandel ist nicht **Verfall**: Die Karte von 1905 ist kein besseres Deutsch. Fremde Wörter kamen schon immer. „Fenster“ stammt aus dem Lateinischen und ist längst ein
+Lehnwort, das niemandem auffällt. Auch neue Wörter passen sich an: Aus englisch „to chill“ wird „ich habe
+gechillt“, mit deutschen Formen (ge-…-t). Stören kann ein fremdes Wort dann, wenn deine Leser es nicht kennen.
+
+### In deinen Worten
+
+- Aufgabe `krimi-erklaeren` (unten)
+
+### Aufgabe postkarte-funde
+
+- Aufgabe: Frieda hat damals nichts falsch gemacht. Vergleiche die beiden Fassungen: Wo wurde ein Wort nur kürzer?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Automobil“ → „Auto“ – Dasselbe Wort, nur das Ende fehlt.
+  - ✓ „Omnibus“ → „Bus“ – Auch hier dasselbe Wort, diesmal fehlt der Anfang.
+  - ✗ „Fernsprecher“ → „Telefon“ – Das ist kein kürzeres Stück desselben Wortes, sondern ein anderes Wort.
+  - ✗ „daß“ → „dass“ – Gesprochen klingt es gleich, und es ist nicht kürzer. Nur die Schreibung ist anders.
+- Lösung: „Automobil“ → „Auto“; „Omnibus“ → „Bus“
+- Erklärung: Wenige Zeilen, drei Arten von Änderung: gekürzt, ersetzt, anders geschrieben.
+- Link: [../?via=tutor#postkarte-funde](../?via=tutor#postkarte-funde)
+
+### Aufgabe warum-uni
+
+- Aufgabe: Aus „Universität“ ist im Alltag „Uni“ geworden. Welche Erklärung überzeugt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte. – Mit der neuen Technik kam die neue Tätigkeit, und die brauchte einen Namen.
-  - ✗ Weil „telefonieren“ aus dem Deutschen verschwunden ist. – „telefonieren“ gibt es noch. Beides steht nebeneinander.
-  - ✗ Weil „streamen“ ein uraltes Erbwort ist. – Das Abspielen aus dem Netz gibt es erst seit wenigen Jahrzehnten, das Wort ist jung.
-- Lösung: Weil man Filme aus dem Netz abspielt und ein Wort dafür brauchte.
-- Erklärung: Neue Wörter entstehen oft, weil es etwas Neues gibt.
-- Link: [../?via=tutor#einstieg-wort](../?via=tutor#einstieg-wort)
+  - ✓ Wer ein langes Wort sehr oft sagt, macht es sich kürzer. – Wie bei Omnibus und Automobil: Die Sache blieb, die Form wurde kürzer.
+  - ✗ Die Hochschulen wurden neu, darum brauchten sie neue Namen. – „Uni“ meint dieselbe Einrichtung wie „Universität“. Neu ist nur die Form.
+  - ✗ Eine Rechtschreibregel hat lange Wörter am Ende beschnitten. – Regeln legen fest, wie man ein Wort schreibt. Sie haben „Universität“ nicht gekürzt.
+- Lösung: Wer ein langes Wort sehr oft sagt, macht es sich kürzer.
+- Erklärung: „Universität“ gibt es weiter, in Briefen und Zeugnissen.
+- Link: [../?via=tutor#warum-uni](../?via=tutor#warum-uni)
 
-### Aufgabe ursache-netz
+### Aufgabe was-geaendert
 
-- Was zu tun ist: Verbindungen im Wortnetz bestimmen (Wortfeld, Synonym, Gegenwort, Ober- und Unterbegriff, Bedeutung eines mehrdeutigen Wortes), in einen Satz das genau passende Wort setzen oder ein Wort aus Bausteinen bauen.
-- Antwortformat: Je Wort eine Verbindung oder ein Wort für die Lücke wählen, dann „Prüfen“.
-- Was als richtig zählt: Jede Verbindung stimmt, oder das gewählte Wort passt genau in den Satz.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: ein Wort vom gleichen Thema für ein Wort mit gleicher Art oder Bedeutung halten
-  - F2: Synonym und Gegenwort verwechseln
-- Link zu Nummer n: `../?ursache-netz=n&via=tutor#ursache-netz`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welcher Grund steckt hinter „Akku“? „Mein Akku ist leer.“ Im Fachbuch steht „Akkumulator“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Aus einem langen Wort wurde ein kurzes.
-  - Nr. 2: Welcher Grund steckt hinter „dass“? In einem Buch von 1980 steht „daß“, in einem neuen „dass“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Eine Regel wurde neu festgelegt.
-  - Nr. 3: Welcher Grund steckt hinter „Smartphone“? Vor einigen Jahrzehnten trug niemand ein Gerät mit Internet und Apps bei sich. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Das Gerät selbst war neu.
-  - Nr. 4: Welcher Grund steckt hinter „posten“? Jemand stellt ein Foto oder eine Nachricht in ein soziales Netzwerk. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es beschreibt etwas, das man im Netz tut.
-  - Nr. 5: Welcher Grund steckt hinter „Drohne“? „Die Drohne fliegt über das Feld.“ Ein Imker und ein Fotograf meinen damit Verschiedenes. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache neue Sache oder Technik Eine neue Technik brauchte einen Namen, und ein altes Wort bekam eine zweite Bedeutung, auch nach dem englischen „drone“.
-  - Nr. 6: Welcher Grund steckt hinter „Joghurt“? Auf Türkisch heißt gegorene Milch „yoğurt“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kam mit dem Lebensmittel aus einer anderen Sprache.
-  - Nr. 7: Welcher Grund steckt hinter „Fräulein“? In alten Briefen steht „Fräulein Meier“. Heute schreibt man „Frau Meier“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Die Gesellschaft findet die Unterscheidung nach Heirat nicht mehr richtig.
-  - Nr. 8: Welcher Grund steckt hinter „googeln“? „Ich google schnell, wann der Bus fährt.“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch das Suchen im Internet.
-  - Nr. 9: Welcher Grund steckt hinter „Uni“? Im 20. Jahrhundert taucht „Uni“ neben „Universität“ auf. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Die Kurzform spart Silben.
-  - Nr. 10: Welcher Grund steckt hinter „chillen“? Aus dem englischen „to chill out“ wurde „chillen“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Das Wort kommt aus dem Englischen. Entspannen konnte man auch vorher.
-  - Nr. 11: Welcher Grund steckt hinter „Fenster“? Die Römer bauten Häuser aus Stein mit Öffnungen in der Wand, die sie „fenestra“ nannten. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Ein Wort aus dem Lateinischen wurde übernommen.
-  - Nr. 12: Welcher Grund steckt hinter „Bus“? „Omnibus“ wurde auf die letzte Silbe gekürzt. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Das Wort ist kürzer geworden.
-  - Nr. 13: Welcher Grund steckt hinter „liken“? „Hast du mein Foto gelikt?“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache digitale Kommunikation Es entstand durch die Kommunikation in sozialen Netzwerken.
-  - Nr. 14: Welcher Grund steckt hinter „Auszubildende“? Im Ausbildungsvertrag steht „Auszubildende“, nicht „Lehrling“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Wandel der Norm Ein Gesetz legte eine neue Bezeichnung fest.
-  - Nr. 15: Welcher Grund steckt hinter „Kita“? An der Tür steht „Kindertagesstätte“, gesagt wird: „Ich hole Ben aus der Kita.“ Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Sprachökonomie (kürzer) Das Wort ist kürzer geworden, die Sache blieb gleich.
-  - Nr. 16: Welcher Grund steckt hinter „Balkon“? Ende des 17. Jahrhunderts übernahm man das französische „balcon“. Ursache Kontakt mit einer anderen Sprache, neue Sache oder Technik, Sprachökonomie (kürzer), digitale Kommunikation, Wandel der Norm. → Lösung: Ursache Kontakt mit einer anderen Sprache Ein französisches Wort wurde übernommen.
-
-### Aufgabe grund-zuordnen
-
-- Aufgabe: Schwerer, neue Fälle: Ordne jedem Wandel seinen wichtigsten Grund zu.
+- Aufgabe: Neue Fälle. Was hat sich jeweils geändert?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Restaurant“ – Kontakt mit einer anderen Sprache; „Wärmepumpe“ – neue Sache oder Technik; „Labor“ für „Laboratorium“ – Sprachökonomie; „entfolgen“ – digitale Kommunikation; „Känguru“ ohne h am Ende – Wandel der Norm
-- Erklärung: Frag bei jedem: von außen, neue Sache, kürzer, im Netz oder neu geregelt?
-- Link: [../?via=tutor#grund-zuordnen](../?via=tutor#grund-zuordnen)
+- Lösung: „Schiffahrt“ → „Schifffahrt“ – Nur die Schreibung ist anders.; „Fotografie“ → „Foto“ – Das Wort wurde gekürzt.; „Perron“ → „Bahnsteig“ – Ein Wort wurde durch ein anderes ersetzt.; „Virus“ auch für ein Schadprogramm – Eine Bedeutung kam dazu.; „Selfie“ – Ein neues Wort kam dazu.
+- Erklärung: Erst wenn klar ist, was sich geändert hat, kann man nach dem Grund fragen.
+- Link: [../?via=tutor#was-geaendert](../?via=tutor#was-geaendert)
 
-### Aufgabe zwei-gruende
+### Aufgabe warum-streamen
 
-- Aufgabe: Jemand behauptet: „Bei ‚liken‘ ist nur Kontakt mit dem Englischen der Grund.“ Was stimmt?
+- Aufgabe: Schwerer: Warum sagt heute fast jeder „streamen“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Woher das Wort kommt und wozu man es braucht, sind zwei Gründe. – Herkunft und Anlass sind zwei Fragen: woher das Wort kommt und wozu man es braucht.
-  - ✗ Es ist ein Erbwort, darum spielt der Kontakt gar keine Rolle. – „to like“ ist englisch. Das Wort wurde übernommen.
-  - ✗ Es ist Sprachökonomie, weil „liken“ kürzer ist als „mögen“. – „liken“ ist nicht kürzer als „mögen“, und es meint etwas anderes: auf den Daumen drücken.
-- Lösung: Woher das Wort kommt und wozu man es braucht, sind zwei Gründe.
-- Erklärung: Die Frage nach der Herkunft und die nach dem Anlass gehören zusammen.
-- Link: [../?via=tutor#zwei-gruende](../?via=tutor#zwei-gruende)
+  - ✓ Die Tätigkeit war neu, und ihr Name kam gleich aus dem Englischen mit. – Zwei Gründe zusammen: neue Sache und Kontakt.
+  - ✗ Ein altes deutsches Wort dafür war zu lang und wurde abgekürzt. – „streamen“ ist keine Kurzform eines deutschen Wortes, es kommt von englisch „to stream“.
+  - ✗ Eine Behörde hat das deutsche Wort durch ein englisches ersetzt. – Niemand hat es vorgeschrieben. Es verbreitete sich, weil Menschen es benutzten.
+- Lösung: Die Tätigkeit war neu, und ihr Name kam gleich aus dem Englischen mit.
+- Erklärung: „Woher kommt das Wort?“ und „Wozu brauchte man eines?“ sind zwei Fragen. Beide Antworten zählen.
+- Link: [../?via=tutor#warum-streamen](../?via=tutor#warum-streamen)
+
+### Aufgabe fernsprecher-lehre
+
+- Aufgabe: Ein Verein will, dass alle statt „Laptop“ nur noch „Klapprechner“ sagen. Was lehrt der „Fernsprecher“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein Vorschlag setzt sich nur durch, wenn viele Menschen ihn benutzen. – Die Post führte „Fernsprecher“ ein, im Alltag blieb trotzdem „Telefon“.
+  - ✗ Deutsche Ersatzwörter verschwinden immer nach wenigen Jahren wieder. – „Immer“ stimmt nicht: „Bahnsteig“ hat „Perron“ in Deutschland abgelöst.
+  - ✗ Was einmal festgelegt wurde, sagen danach alle Menschen im Alltag. – Gerade das ist beim „Fernsprecher“ nicht passiert.
+- Lösung: Ein Vorschlag setzt sich nur durch, wenn viele Menschen ihn benutzen.
+- Erklärung: Eine Regel kann die Schreibung in Schule und Ämtern bestimmen. Welche Wörter man im Alltag sagt, lässt sich kaum vorschreiben.
+- Link: [../?via=tutor#fernsprecher-lehre](../?via=tutor#fernsprecher-lehre)
+
+### Aufgabe krimi-erklaeren
+
+- Aufgabe: Aus „Kriminalroman“ wurde „Krimi“. Erkläre in ein bis zwei Sätzen, was sich geändert hat und warum.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe gesagt, was sich geändert hat. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+  - P2 (Inhalt) Ich habe einen Grund genannt und nicht nur das Ergebnis wiederholt. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+- Musterantwort: Zum Beispiel: Das Wort wurde kürzer, die Sache blieb dieselbe. Man spricht oft über solche Bücher, und was man oft sagt, kürzt man.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#krimi-erklaeren](../?via=tutor#krimi-erklaeren)

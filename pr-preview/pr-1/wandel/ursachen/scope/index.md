@@ -1,9 +1,9 @@
 # Warum ändert sich Sprache?
 
-Sprache ändert sich aus Gründen: Kontakt mit anderen Sprachen (Wörter werden übernommen), neue Sachen oder Technik
-(sie brauchen Namen), Sprachökonomie (kürzer ist bequemer), digitale Kommunikation (Wörter entstehen im Netz) und
-Wandel der Norm (Regeln und Bezeichnungen werden neu festgelegt). Drei Probefragen helfen: Kam das Wort von außen?
-Gab es die Sache vorher nicht? Ist es kürzer geworden? Oft wirken mehrere Gründe zusammen.
+Zwei Fragen werden getrennt. Was ändert sich? Ein neues Wort kommt dazu, ein Wort wird durch ein anderes ersetzt, eine
+Form wird gekürzt, eine Bedeutung kommt dazu oder verschiebt sich, eine Schreibung wird neu geregelt. Warum? Neue Sachen
+brauchen Namen, Kontakt mit anderen Sprachen bringt Wörter, häufig Gebrauchtes wird aus Bequemlichkeit kürzer, und
+manches wird von einer Stelle festgelegt. Gründe können zusammenwirken. Wandel ist kein Verfall.
 
 ## Gehört nicht dazu
 

@@ -45,9 +45,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/bedeutungswandel/, https://lernapps.net/apps/map/deutsch/c/erbwort-lehnwort-fremdwort/
 
-**Bedeutungswandel:** Ich kann an Beispielen zeigen, wie sich die Bedeutung von Wörtern im Lauf der Zeit verändert
-hat. „geil“ hieß früher etwas anderes als heute.
+In diesem Kapitel gehst du zwei Fragen nach: **Warum verändert sich Deutsch?** Und ist das schlimm? Dafür brauchst du
+zwei Dinge, die du hier auffrischen kannst.
 
-**Erbwort, Lehnwort, Fremdwort:** Ich kann Erbwörter, Lehnwörter und Fremdwörter unterscheiden und Wörter aus
-anderen Sprachen erkennen. Ein **Erbwort** ist alt und heimisch (Haus). Ein **Lehnwort** wurde übernommen und hat
-sich angepasst (Fenster). Ein **Fremdwort** sieht noch fremd aus (Smartphone).
+Erstens: Wörter können ihre **Bedeutung** ändern. „geil“ hieß früher „übermütig, froh“. Zweitens: Wörter haben
+verschiedene **Herkunft**. Ein **Erbwort** ist alt und heimisch (Haus). Ein **Lehnwort** wurde aus einer anderen
+Sprache übernommen und hat sich angepasst (Fenster). Ein **Fremdwort** sieht noch fremd aus (Smartphone).

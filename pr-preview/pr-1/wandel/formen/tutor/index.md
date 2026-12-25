@@ -26,11 +26,11 @@ Hilf dem Kind, die Probe selbst zu machen, statt die Antwort zu nennen. Nimm kei
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=einstieg-buk`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=alt-merkmale`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wandel/formen/?via=tutor#einstieg-buk`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wandel/formen/?via=tutor#alt-merkmale`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -45,114 +45,136 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Auch Grammatik wandelt sich“
 
-Wandel in Formen und Satzbau erkennen und einen alten Text mit heute vergleichen.
+An einem Märchensatz Unterschiede in Formen und Satzbau finden und erklären, welche Form in welchen Text passt.
 
-### Buk oder backte?
+Bisher ging es um Wörter. Sprache ändert sich aber auch dort, wo du es kaum merkst: bei **Formen** und **Satzbau**.
+Wenn du das verstehst, weißt du beim Schreiben, welche Form in welchen Text gehört, und kannst erklären, warum
+„wegen dem Regen“ nicht einfach Schlamperei ist. Schau zuerst, was sich in über 150 Jahren verschoben hat.
 
-- Aufgabe `einstieg-buk` (unten)
-
-### Formen ändern sich
-
-**Starke Verben** ändern den Stamm (singen, sang). **Schwache** hängen **-te** an (lachen, lachte). Manche Verben
-wechseln: **buk → backte**. Das Wörterbuch führt beide Formen.
-
-**Nach „wegen“** steht in der Standardsprache der Genitiv: „wegen **des Regens**“. Umgangssprachlich und im Süden
-oft der Dativ: „wegen **dem Regen**“. In einem Bewerbungsschreiben nimmst du den Genitiv.
-
-**Umgangssprachlich** sind auch „von dem“ statt Genitiv („das Auto **von dem** Opa“) und „dem Opa **sein** Auto“.
-**Alt** sind Formen wie „**ward**“ (wurde) oder „**molk**“ (neben „melkte“).
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-„Sprache wird immer schlechter.“ Wandel ist nicht Verfall. Sprache ändert sich, weil Menschen sie benutzen.
-Trotzdem gelten in Aufsätzen die Formen der Standardsprache.
+### Ein Satz von 1857
 
 > In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien.
 >
 > – Brüder Grimm, Der Froschkönig oder der eiserne Heinrich, 1857
 
-### Übung
-
 - Aufgabe `alt-merkmale` (unten)
 
-- Aufgabe `formen-zuordnen` (unten)
+### Zwei Formen nebeneinander
+
+Im Märchensatz haben sich der **Satzbau** und ein **Verb** verändert. So etwas geschieht langsam: Niemand stellt die
+Grammatik an einem Tag um. Eine Zeit lang gibt es **zwei Formen nebeneinander**, und eine davon wirkt alt oder
+locker. Das kannst du heute noch beobachten.
+
+**Beim Backen.** „Die Mutter **buk** einen Kuchen“ ist die ältere Form, „**backte**“ die neuere. Die neue folgt dem
+häufigsten Muster: lachen, lachte; kaufen, kaufte. Der Grund ist wieder Bequemlichkeit: Was regelmäßig ist, merkt
+man sich leichter. „ging“ und „kam“ hört man täglich, darum bleiben sie. Seltenere Formen wie „buk“ geraten eher ins
+Wanken.
+
+**Nach Präpositionen.** Auch der Fall kann wandern: Nach „trotz“ stand früher der Dativ, er steckt noch in
+„trotz**dem**“. Heute gilt dort als Standard der Genitiv. Nach „**wegen**“ ist der Genitiv Standard („wegen **des
+Regens**“), viele sagen aber im Gespräch „wegen **dem Regen**“. Das Wörterbuch nennt das umgangssprachlich. Es ist
+also keine Schlamperei, sondern eine zweite Form für lockere Lagen. Ob sie einmal Standard wird wie „backte“, ist
+offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; Standard ist „das Auto des Opas“.
+
+**Merke: Frag bei einer Form: alt, umgangssprachlich oder Standard? Danach richtet sich, wohin sie passt.**
+
+### Übung
 
 - Aufgabe `formen-art` (unten)
 
+- Aufgabe `was-verschoben` (unten)
+
+- Aufgabe `warum-backte` (unten)
+
 - Aufgabe `standard-wahl` (unten)
 
-### Früher und heute
+- Aufgabe `freundin-antwort` (unten)
 
-- Aufgabe `maerchen-vergleich` (unten)
+### Verfällt die Sprache?
 
-### Aufgabe einstieg-buk
-
-- Aufgabe: In einem alten Buch steht „Die Mutter buk einen Kuchen“, deine Freundin sagt „backte“. Was stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beide Formen gibt es, „backte“ ist heute üblicher. – Aus der starken Form „buk“ wird nach und nach die schwache „backte“. Das Wörterbuch nennt beide.
-  - ✗ „Buk“ war schon immer ein Fehler im Buch. – „buk“ ist eine alte, richtige Form, kein Fehler.
-  - ✗ „Backte“ ist falsch, richtig bleibt nur „buk“. – „backte“ steht ebenso im Wörterbuch.
-- Lösung: Beide Formen gibt es, „backte“ ist heute üblicher.
-- Erklärung: Viele Verben wechseln im Lauf der Zeit von starken zu schwachen Formen.
-- Link: [../?via=tutor#einstieg-buk](../?via=tutor#einstieg-buk)
+- Aufgabe `anglizismen-stellung` (unten)
 
 ### Aufgabe alt-merkmale
 
-- Aufgabe: Was ist im Märchensatz anders, als man es heute schriebe?
+- Aufgabe: „daß“ kennst du schon. Welche Stellen klingen außerdem alt, sodass du sie heute eher anders schreiben würdest?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „daß“ mit ß – Die Rechtschreibreform (beschlossen 1996, gültig seit 1998) schreibt „dass“.
-  - ✓ „dessen Töchter waren alle schön“ als Wortstellung – Heute stünde das Verb am Ende: „dessen Töchter alle schön waren“.
-  - ✗ „die Sonne selber“ – „selber“ sagt man auch heute, vor allem im Gespräch.
-  - ✗ „die Sonne“ mit dem Artikel „die“ – Der Artikel ist heute derselbe.
-- Lösung: „daß“ mit ß; „dessen Töchter waren alle schön“ als Wortstellung
-- Erklärung: Alte Texte unterscheiden sich in Schreibung, Satzbau und Formen.
+  - ✓ „dessen Töchter waren alle schön“ – Heute steht das Verb hier am Ende: „dessen Töchter alle schön waren“.
+  - ✓ „die Sonne … sich verwunderte“ – Heute sagt man „sich wunderte“.
+  - ✗ „lebte ein König“ – Genau so kannst du es heute schreiben.
+  - ✗ „sie ihr ins Gesicht schien“ – Auch das ist heutiges Deutsch.
+- Lösung: „dessen Töchter waren alle schön“; „die Sonne … sich verwunderte“
+- Erklärung: Nicht nur die Schreibung ist anders, auch der Satzbau und eine Verbform.
 - Link: [../?via=tutor#alt-merkmale](../?via=tutor#alt-merkmale)
-
-### Aufgabe formen-zuordnen
-
-- Aufgabe: Neue Fälle: Welche Formen sind heutige Standardsprache? Die anderen sind alt oder umgangssprachlich.
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ trotz des Lärms – Nach „trotz“ steht in der Standardsprache meist der Genitiv.
-  - ✗ der Hut von dem Lehrer – Umgangssprachlich. Standard: „der Hut des Lehrers“.
-  - ✗ er ward müde – Alt. Heute: „er wurde müde“.
-  - ✓ sie melkte die Kuh – Heute üblich, neben dem älteren „molk“.
-  - ✗ meiner Mutter ihr Fahrrad – Umgangssprachlich. Standard: „das Fahrrad meiner Mutter“.
-  - ✓ der Sinn des Textes – Genitiv, Standardsprache.
-- Lösung: trotz des Lärms; sie melkte die Kuh; der Sinn des Textes
-- Erklärung: Manche Formen sind alt, andere nur umgangssprachlich.
-- Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
 
 ### Aufgabe formen-art
 
-- Aufgabe: Alt, umgangssprachlich oder heutiger Standard?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: er ward müde – alte Form; dem Lehrer sein Hut – umgangssprachlich; die Farbe des Hauses – heutiger Standard
-- Erklärung: Alte Formen stehen in alten Texten, umgangssprachliche hört man heute im Gespräch.
+- Aufgabe: Welche Formen sind heute Standardsprache? Die anderen sind alt oder umgangssprachlich.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „sie backte“ – Die heute übliche Form; „buk“ wirkt älter.
+  - ✓ „trotz des Lärms“ – Nach „trotz“ gilt heute der Genitiv.
+  - ✓ „das Fahrrad meiner Tante“ – Genitiv, Standard.
+  - ✗ „sie frug ihn“ – Alt oder landschaftlich. Standard: „sie fragte ihn“.
+  - ✗ „er ward müde“ – Alt. Heute: „er wurde müde“.
+  - ✗ „meiner Tante ihr Fahrrad“ – Umgangssprachlich, wie „dem Opa sein Auto“.
+- Lösung: „sie backte“; „trotz des Lärms“; „das Fahrrad meiner Tante“
+- Erklärung: Alte Formen findest du in alten Texten, umgangssprachliche hörst du heute im Gespräch.
 - Link: [../?via=tutor#formen-art](../?via=tutor#formen-art)
+
+### Aufgabe was-verschoben
+
+- Aufgabe: Neu sortiert: Was hat sich jeweils verschoben?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „buk“ → „backte“ – Die Verbform folgt dem häufigen Muster.; „trotz dem Regen“ → „trotz des Regens“ – Nach der Präposition steht ein anderer Fall.; „Töchter waren schön“ → „Töchter schön waren“ – Das Verb steht an anderer Stelle.; „er ward“ → „er wurde“ – Eine alte Form wurde abgelöst.
+- Erklärung: Wandel trifft Formen, Fälle, Satzbau und Wörter.
+- Link: [../?via=tutor#was-verschoben](../?via=tutor#was-verschoben)
+
+### Aufgabe warum-backte
+
+- Aufgabe: Viele sagen „backte“ statt „buk“. Welche Erklärung überzeugt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Form auf -te ist das häufigere Muster und darum leichter. – Seltene Sonderformen gleichen sich oft an die vielen regelmäßigen Verben an.
+  - ✗ Die Form „buk“ ist heute falsch, darum brauchte man Ersatz. – „buk“ ist nicht falsch, das Wörterbuch führt die Form weiter.
+  - ✗ Die Form „backte“ klingt kindlich und wurde darum beliebt. – Sie ist nach demselben Muster gebildet wie „lachte“ und klingt nicht kindlich.
+- Lösung: Die Form auf -te ist das häufigere Muster und darum leichter.
+- Erklärung: Bequemlichkeit wirkt nicht nur auf Wörter, auch auf Formen.
+- Link: [../?via=tutor#warum-backte](../?via=tutor#warum-backte)
 
 ### Aufgabe standard-wahl
 
 - Aufgabe: Du schreibst an die Stadtverwaltung, warum euer Straßenfest ausgefallen ist. Welcher Satz passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wegen des Regens musste das Fest ausfallen. – „wegen des Regens“ ist Genitiv, das gilt in der Standardsprache.
-  - ✗ Wegen dem Regen musste das Fest ausfallen. – Der Dativ ist umgangssprachlich. In einem Brief an ein Amt nimmst du den Genitiv.
-  - ✗ Wegen den Regen musste das Fest ausfallen. – Nach „wegen“ steht kein Akkusativ.
-- Lösung: Wegen des Regens musste das Fest ausfallen.
-- Erklärung: Im Gespräch hörst du „wegen dem“ oft. In offiziellen Schreiben gilt der Genitiv.
+  - ✓ „Wegen des schlechten Wetters fiel das Fest aus.“ – Genitiv: die Standardform, die ein Amt erwartet.
+  - ✗ „Wegen dem schlechten Wetter fiel das Fest aus.“ – Der Dativ ist umgangssprachlich. Im Gespräch passt er, im Brief an ein Amt nicht.
+  - ✗ „Wegen das schlechte Wetter fiel das Fest aus.“ – Nach „wegen“ steht kein Akkusativ.
+- Lösung: „Wegen des schlechten Wetters fiel das Fest aus.“
+- Erklärung: Entscheidend ist, wem du schreibst.
 - Link: [../?via=tutor#standard-wahl](../?via=tutor#standard-wahl)
 
-### Aufgabe maerchen-vergleich
+### Aufgabe freundin-antwort
 
-- Aufgabe: Lies den Märchensatz oben noch einmal und den folgenden aus demselben Märchen: „Wenn nun der Tag recht heiß war, so ging das Königskind hinaus in den Wald und setzte sich an den Rand des kühlen Brunnens.“ Schreib beide Sätze so, wie man sie heute schreiben würde. Nenne drei Unterschiede und begründe jeden.
+- Aufgabe: Schwerer: Ein Freund sagt im Bus „wegen dem Stau“. Jemand ruft: „Du kannst kein Deutsch!“ Was antwortest du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Im Gespräch ist das üblich. In einem Amtsbrief würde er den Genitiv nehmen.“ – Du trennst die Lage: lockeres Gespräch oder offizieller Text.
+  - ✗ „Das ist neues Deutsch, darum ist der Genitiv jetzt überall veraltet.“ – Der Genitiv ist weiter Standard.
+  - ✗ „Jede Form ist überall gleich gut, auch in seiner Bewerbung.“ – In offiziellen Texten erwarten die Leser die Standardsprache.
+- Lösung: „Im Gespräch ist das üblich. In einem Amtsbrief würde er den Genitiv nehmen.“
+- Erklärung: Ob eine Form passt, hängt von der Lage ab.
+- Link: [../?via=tutor#freundin-antwort](../?via=tutor#freundin-antwort)
+
+### Aufgabe anglizismen-stellung
+
+- Aufgabe: Zurück zur Frage des Kapitels. Jemand sagt: „Überall Anglizismen und ‚wegen dem‘ – die Sprache verfällt.“ Nimm Stellung. Begründe mit einem Beispiel zu Wörtern und einem zu Formen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe drei Unterschiede genannt, nicht nur die Länge oder den Inhalt. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
-  - P2 (Inhalt) Ich habe zu jedem Unterschied gesagt, ob er Schreibung, Satzbau, Form oder Wortwahl betrifft. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
-  - P3 (Form) Meine heutige Fassung sagt dasselbe wie das Original.
-- Musterantwort: Zum Beispiel: „In alten Zeiten, als das Wünschen noch half, lebte ein König, dessen Töchter alle schön waren, aber die jüngste war so schön, dass die Sonne selber, die doch so viel gesehen hat, staunte, sooft sie ihr ins Gesicht schien.“ „Wenn der Tag sehr heiß war, ging das Königskind in den Wald und setzte sich an den Rand des kühlen Brunnens.“ Unterschiede: „daß“ wird „dass“ (Schreibung). „wo“ für die Zeit wird „als“ (Wortwahl). „Töchter waren alle schön“ wird „alle schön waren“ (Satzbau).
+  - P1 (Form) Ich habe klar gesagt, ob ich zustimme, teilweise zustimme oder widerspreche.
+  - P2 (Inhalt) Ich habe ein Beispiel zu Wörtern genannt und erklärt, was es zeigt. Quelle: [/wandel/ursachen/#regel](../../../wandel/ursachen/#regel)
+  - P3 (Inhalt) Ich habe ein Beispiel zu Formen genannt und erklärt, was es zeigt. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
+  - P4 (Inhalt) Ich habe gesagt, wann ein fremdes Wort oder eine lockere Form trotzdem stören kann. Quelle: [/wandel/formen/#regel](../../../wandel/formen/#regel)
+- Musterantwort: Zum Beispiel: „Ich widerspreche. Fremde Wörter kamen schon immer: ‚Fenster‘ ist lateinisch, und heute merkt das niemand. Auch Formen ändern sich seit Langem, nach ‚trotz‘ stand früher der Dativ. Stören kann ein englisches Wort, wenn die Leser es nicht kennen, und ‚wegen dem‘ in einem Amtsbrief.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#maerchen-vergleich](../?via=tutor#maerchen-vergleich)
+- Link: [../?via=tutor#anglizismen-stellung](../?via=tutor#anglizismen-stellung)

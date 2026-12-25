@@ -86,7 +86,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe ursache-netz der Seite „Warum ändert sich Sprache?“
-- A2: Aufgabe ursache-netz der Seite „Warum ändert sich Sprache?“
+- A1: Aufgabe warum-uni der Seite „Warum ändert sich Sprache?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe was-geaendert der Seite „Warum ändert sich Sprache?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe standard-wahl der Seite „Auch Grammatik wandelt sich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe formen-zuordnen der Seite „Auch Grammatik wandelt sich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe formen-art der Seite „Auch Grammatik wandelt sich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

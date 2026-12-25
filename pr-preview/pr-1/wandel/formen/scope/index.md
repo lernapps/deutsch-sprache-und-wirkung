@@ -1,9 +1,9 @@
 # Auch Grammatik wandelt sich
 
-Nicht nur Wörter, auch Formen und Satzbau ändern sich. Starke Verbformen werden schwach („buk“ wird „backte“, beides
-gibt es). Umgangssprachlich steht nach „wegen“ oft der Dativ („wegen dem Regen“), in der Standardsprache der Genitiv
-(„wegen des Regens“). Alte Texte zeigen weitere Unterschiede in Rechtschreibung („daß“, „fieng“) und Formen („in dem
-Walde“).
+Nicht nur Wörter, auch Formen und Satzbau ändern sich, aber langsam: Eine Zeit lang stehen alte und neue Form
+nebeneinander. Starke Verbformen werden oft schwach, weil das Muster auf -te häufig und leicht ist („buk“ und „backte“).
+Nach „wegen“ steht in der Standardsprache der Genitiv, umgangssprachlich oft der Dativ. In offiziellen Texten zählt die
+Standardsprache. Wandel ist kein Verfall.
 
 ## Gehört nicht dazu
 

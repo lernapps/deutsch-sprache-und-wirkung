@@ -13,17 +13,17 @@ Lehnwörter wurden übernommen und angepasst, Fremdwörter haben die fremde Form
 
 ### Warum ändert sich Sprache?
 
-Sprache ändert sich aus Gründen: Kontakt mit anderen Sprachen (Wörter werden übernommen), neue Sachen oder Technik
-(sie brauchen Namen), Sprachökonomie (kürzer ist bequemer), digitale Kommunikation (Wörter entstehen im Netz) und
-Wandel der Norm (Regeln und Bezeichnungen werden neu festgelegt). Drei Probefragen helfen: Kam das Wort von außen?
-Gab es die Sache vorher nicht? Ist es kürzer geworden? Oft wirken mehrere Gründe zusammen.
+Zwei Fragen werden getrennt. Was ändert sich? Ein neues Wort kommt dazu, ein Wort wird durch ein anderes ersetzt, eine
+Form wird gekürzt, eine Bedeutung kommt dazu oder verschiebt sich, eine Schreibung wird neu geregelt. Warum? Neue Sachen
+brauchen Namen, Kontakt mit anderen Sprachen bringt Wörter, häufig Gebrauchtes wird aus Bequemlichkeit kürzer, und
+manches wird von einer Stelle festgelegt. Gründe können zusammenwirken. Wandel ist kein Verfall.
 
 ### Auch Grammatik wandelt sich
 
-Nicht nur Wörter, auch Formen und Satzbau ändern sich. Starke Verbformen werden schwach („buk“ wird „backte“, beides
-gibt es). Umgangssprachlich steht nach „wegen“ oft der Dativ („wegen dem Regen“), in der Standardsprache der Genitiv
-(„wegen des Regens“). Alte Texte zeigen weitere Unterschiede in Rechtschreibung („daß“, „fieng“) und Formen („in dem
-Walde“).
+Nicht nur Wörter, auch Formen und Satzbau ändern sich, aber langsam: Eine Zeit lang stehen alte und neue Form
+nebeneinander. Starke Verbformen werden oft schwach, weil das Muster auf -te häufig und leicht ist („buk“ und „backte“).
+Nach „wegen“ steht in der Standardsprache der Genitiv, umgangssprachlich oft der Dativ. In offiziellen Texten zählt die
+Standardsprache. Wandel ist kein Verfall.
 
 ## Dialekt und Standardsprache
 
