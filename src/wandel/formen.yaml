@@ -28,7 +28,7 @@ blocks:
         options:
           - text: "„dessen Töchter waren alle schön“"
             correct: true
-            info: "Heute steht das Verb hier am Ende: „dessen Töchter alle schön waren“."
+            info: "Nach „dessen“ schreibt man heute einen Nebensatz mit dem Verb am Ende: „dessen Töchter alle schön waren“."
           - text: "„die Sonne … sich verwunderte“"
             correct: true
             info: "Heute sagt man „sich wunderte“."
@@ -38,7 +38,7 @@ blocks:
           - text: "„sie ihr ins Gesicht schien“"
             correct: false
             info: "Auch das ist heutiges Deutsch."
-        explanation: "Nicht nur die Schreibung ist anders, auch der Satzbau und eine Verbform."
+        explanation: "Nicht nur die Schreibung ist anders, auch der Satzbau und ein Verb."
   - type: section
     id: regel
     title: Zwei Formen nebeneinander
@@ -55,7 +55,7 @@ blocks:
           Wanken.
 
           **Nach Präpositionen.** Auch der Fall kann wandern: Nach „trotz“ stand früher der Dativ, er steckt noch in
-          „trotz**dem**“. Heute gilt dort als Standard der Genitiv. Nach „**wegen**“ ist der Genitiv Standard („wegen **des
+          „trotz**dem**“. Heute gilt dort in Deutschland der Genitiv als Standard. Nach „**wegen**“ ist der Genitiv Standard („wegen **des
           Regens**“), viele sagen aber im Gespräch „wegen **dem Regen**“. Das Wörterbuch nennt das umgangssprachlich. Es ist
           also keine Schlamperei, sondern eine zweite Form für lockere Lagen. Ob sie einmal Standard wird wie „backte“, ist
           offen. Ebenso locker sind „dem Opa sein Auto“ und „das Auto vom Opa“; Standard ist „das Auto des Opas“.
@@ -67,26 +67,26 @@ blocks:
     blocks:
       - type: multiple-choice
         id: formen-art
-        text: "Welche Formen sind heute Standardsprache? Die anderen sind alt oder umgangssprachlich."
+        text: "Welche Formen sind umgangssprachlich, also heute oft gesprochen, aber weder alt noch Standard?"
         options:
-          - text: "„sie backte“"
+          - text: "„wegen dem Wetter“"
             correct: true
-            info: "Die heute übliche Form; „buk“ wirkt älter."
-          - text: "„trotz des Lärms“"
+            info: "Umgangssprachlich. Standard: „wegen des Wetters“."
+          - text: "„meiner Tante ihr Fahrrad“"
             correct: true
-            info: "Nach „trotz“ gilt heute der Genitiv."
-          - text: "„das Fahrrad meiner Tante“"
+            info: "Umgangssprachlich. Standard: „das Fahrrad meiner Tante“."
+          - text: "„das Auto vom Onkel“"
             correct: true
-            info: "Genitiv, Standard."
-          - text: "„sie frug ihn“"
-            correct: false
-            info: "Alt oder landschaftlich. Standard: „sie fragte ihn“."
+            info: "Umgangssprachlich. Standard: „das Auto des Onkels“."
           - text: "„er ward müde“"
             correct: false
-            info: "Alt. Heute: „er wurde müde“."
-          - text: "„meiner Tante ihr Fahrrad“"
+            info: "Alt, das sagt man im Gespräch nicht mehr. Heute: „er wurde müde“."
+          - text: "„sie sprach also zu ihm“"
             correct: false
-            info: "Umgangssprachlich, wie „dem Opa sein Auto“."
+            info: "Alt, so klingen Märchen und Bibel. Heute: „sie sagte zu ihm“."
+          - text: "„trotz des Lärms“"
+            correct: false
+            info: "Heutiger Standard: Genitiv nach „trotz“."
         explanation: "Alte Formen findest du in alten Texten, umgangssprachliche hörst du heute im Gespräch."
       - type: matching
         id: was-verschoben
@@ -95,7 +95,7 @@ blocks:
           - { left: "„buk“ → „backte“", right: "Die Verbform folgt dem häufigen Muster." }
           - { left: "„trotz dem Regen“ → „trotz des Regens“", right: "Nach der Präposition steht ein anderer Fall." }
           - { left: "„Töchter waren schön“ → „Töchter schön waren“", right: "Das Verb steht an anderer Stelle." }
-          - { left: "„er ward“ → „er wurde“", right: "Eine alte Form wurde abgelöst." }
+          - { left: "„sich verwunderte“ → „sich wunderte“", right: "Ein anderes Verb ist üblich." }
         explanation: "Wandel trifft Formen, Fälle, Satzbau und Wörter."
       - type: single-choice
         id: warum-backte
@@ -152,11 +152,11 @@ blocks:
           - text: Ich habe klar gesagt, ob ich zustimme, teilweise zustimme oder widerspreche.
             kind: form
           - text: Ich habe ein Beispiel zu Wörtern genannt und erklärt, was es zeigt.
-            source: /wandel/ursachen/#regel
+            source: /wandel/ursachen/#schlimm
           - text: Ich habe ein Beispiel zu Formen genannt und erklärt, was es zeigt.
             source: /wandel/formen/#regel
           - text: Ich habe gesagt, wann ein fremdes Wort oder eine lockere Form trotzdem stören kann.
-            source: /wandel/formen/#regel
+            source: /wandel/ursachen/#schlimm
         solution: |
           Zum Beispiel: „Ich widerspreche. Fremde Wörter kamen schon immer: ‚Fenster‘ ist lateinisch, und heute merkt das
           niemand. Auch Formen ändern sich seit Langem, nach ‚trotz‘ stand früher der Dativ. Stören kann ein englisches Wort,
