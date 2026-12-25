@@ -45,7 +45,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/standard-und-bildungssprache/
 
-**Standard- und Bildungssprache:** Ich kann Alltagssprache, Standardsprache und Bildungssprache unterscheiden.
+In „Sprache wandelt sich“ hast du gesehen, dass „wegen dem Regen“ in ein lockeres Gespräch passt und „wegen des
+Regens“ in einen Brief an ein Amt. Sprache unterscheidet sich also nicht nur zwischen früher und heute, sondern auch
+zwischen Lagen. Und zwischen Orten: Darum geht es jetzt. Das brauchst du, wenn du bei Verwandten ein Wort nicht
+verstehst oder selbst Menschen schreibst, die anders reden als du.
 
-**Alltagssprache** sprichst du mit Freunden („Ich hab keinen Bock.“). **Standardsprache** versteht man überall
-(„Ich habe keine Lust.“). **Bildungssprache** ist genau und förmlich, wie in Sachtexten („Mir fehlt die Motivation.“).
+Dafür hilft eine Unterscheidung. **Alltagssprache** sprichst du mit Freunden („Ich hab keinen Bock.“).
+**Standardsprache** versteht man überall („Ich habe keine Lust.“). **Bildungssprache** ist genau und förmlich, wie
+in Sachtexten („Mir fehlt die Motivation.“).

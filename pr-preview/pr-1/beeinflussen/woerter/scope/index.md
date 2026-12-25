@@ -1,9 +1,10 @@
 # Wörter, die färben
 
-Wörter können dieselbe Sache verschieden bewerten: „Preisanpassung“ klingt harmloser als „Preiserhöhung“,
-„freisetzen“ harmloser als „entlassen“, „Minuswachstum“ harmloser als „Schrumpfung“. Solche Beschönigungen nennt man
-Euphemismen. Abwertende Wörter („Bruchbude“) machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“
-wecken Gefühle, ohne genau zu sagen, was gemeint ist. Probe: Was passiert wirklich, und welches nüchterne Wort gibt es?
+Wörter können dieselbe Sache verschieden bewerten. Ein Euphemismus lässt Unangenehmes harmloser klingen
+(„Preisanpassung“ für eine Preiserhöhung, „Minuswachstum“ für Schrumpfung), abwertende Wörter („Bruchbude“, „Abzocke“)
+machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“ wecken Gefühle, ohne genau zu sagen, was gemeint
+ist. Ein Fachwort oder ein langes Wort ist noch keine Beschönigung. Probe: Was passiert wirklich, und wie hieße es
+nüchtern?
 
 ## Gehört nicht dazu
 

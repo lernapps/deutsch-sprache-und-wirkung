@@ -1,9 +1,8 @@
 # Sätze, die lenken
 
 Sätze können informieren oder beeinflussen. Beeinflussende Mittel sind Suggestivfragen (die die Antwort vorgeben),
-Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Die Frage zum Entlarven: Was wird
-mir in den Mund gelegt? Wer genau? Was heißt das Wort? Was passiert wirklich? Je mehr und je stärkere Mittel, desto mehr
-will ein Satz bewirken.
+Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Entlarven: Was soll ich glauben, und
+was weiß ich wirklich? Wer genau? Was passiert wirklich? Ein lenkender Text kann trotzdem für eine gute Sache werben.
 
 ## Gehört nicht dazu
 

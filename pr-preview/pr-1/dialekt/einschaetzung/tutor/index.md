@@ -87,6 +87,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe merkmale-satz der Seite „Woran erkennst du einen Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe art-neu der Seite „Woran erkennst du einen Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe was-anders der Seite „Woran erkennst du einen Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe dialekt-regler der Seite „Wann passt Dialekt?“
 - A4: Aufgabe wann-dialekt der Seite „Wann passt Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

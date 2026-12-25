@@ -34,17 +34,19 @@ Beispiel in Nachrichten. Bildungssprache ist die genaue Sprache von Sachtexten u
 
 ### Woran erkennst du einen Dialekt?
 
-Ein Dialekt ist eine Sprachform einer Region mit eigenen Wörtern, Lauten und Grammatik. Wörter: „Semmel“ (vor allem
-Bayern), „Schrippe“ (Berlin), „Weck“ oder „Weckle“ (Südwesten), „Rundstück“ (Hamburg, heute selten). Laute: „Water“,
-„Appel“, „maken“ im Niederdeutschen statt „Wasser“, „Apfel“, „machen“. Grammatik: Von der Mitte Deutschlands nach
-Süden steht in der Alltagssprache oft der Artikel vor Vornamen („der Simon“). Niederdeutsch ist nach der Europäischen
-Charta der Regional- oder Minderheitensprachen eine Regionalsprache. Dialekt ist nicht falsch, sondern anders.
+Regionale Unterschiede liegen auf drei Ebenen: anderes Wort („Weckle“ im Südwesten, „Semmel“ vor allem in Bayern,
+„Schrippe“ in Berlin), anderer Laut (niederdeutsch „Water“, „Appel“, „maken“, „Dag“) und anderer Bau (Artikel vor
+Vornamen von der Mitte Deutschlands nach Süden; „ich bin gestanden“ im Süden, „ich habe gestanden“ im Norden, beides
+Standard). Ein Dialekt hat eigene Laute, Wörter und Grammatik; einzelne regionale Merkmale machen eine Äußerung nur
+regional gefärbt. Niederdeutsch ist nach der Europäischen Charta der Regional- oder Minderheitensprachen eine
+Regionalsprache. Dialekt ist kein fehlerhaftes Deutsch.
 
 ### Wann passt Dialekt?
 
-Dialekt zeigt Herkunft und schafft Nähe, unter Freunden und in der Familie passt er oft. In Aufsätzen, Bewerbungen und
-überregional braucht man die Standardsprache, weil sie alle verstehen. Zwischen beiden gibt es Stufen: Standardsprache
-mit einzelnen regionalen Wörtern. Keine Stufe ist besser, sie passt zu Situation und Empfänger.
+Dialekt und regionale Färbung zeigen Herkunft und schaffen Nähe, unter Vertrauten passen sie oft. In Bewerbungen,
+Aufsätzen und gegenüber Menschen aus anderen Regionen sorgt die Standardsprache dafür, dass alle alles verstehen.
+Zwischen beiden gibt es Stufen. Keine Stufe ist besser, sie passt zu Empfänger und Ziel. Manche regionale Grammatik,
+etwa „ich bin gestanden“, ist selbst Standard.
 
 ## Nominalstil, Verbalstil, Fachsprache
 
@@ -87,14 +89,16 @@ Empfänger etwas anderes versteht, als der Sender meint.
 ### Zwei Ebenen in einem Satz
 
 Jede Äußerung hat eine Sachebene (was gesagt wird) und eine Beziehungsebene (was sie über das Verhältnis zeigt: Ärger,
-Sorge, Nähe, Abstand). Die Beziehungsebene erkennt man an Wörtern wie „schon wieder“, an Ton, Anrede und
-Körpersprache. Dieselben Wörter können je nach Signal etwas anderes zeigen.
+Sorge, Nähe, Abstand). Die Unterscheidung geht auf den Inhalts- und Beziehungsaspekt bei Paul Watzlawick und
+Kollegen zurück. Die Beziehungsebene erkennt man an Wörtern wie „schon wieder“, an Ton, Anrede und Körpersprache.
+Dieselben Wörter können je nach Signal etwas anderes zeigen. Ohne Signale bleibt die Deutung unsicher.
 
 ### Wenn es knirscht
 
-Eine Störung entsteht, wenn der Empfänger vor allem die Beziehungsebene hört, obwohl die Sache gemeint war, oder
-umgekehrt. Dann streitet man über Ärger statt über die Sache. Helfen: die Sache nennen, ohne Vorwurf („schon wieder“,
-„immer“, „typisch“), eine Ich-Botschaft und eine Bitte.
+Eine Störung entsteht, wenn jemand vor allem auf der Beziehungsebene hört oder antwortet, obwohl die Sache gemeint
+war, oder umgekehrt. Dann streitet man über das Verhältnis, und die Sache bleibt offen. Es hilft, kurz die Beziehung
+zu klären, die Sache ohne Vorwurfswörter („immer“, „typisch“) zu nennen, eine Ich-Botschaft zu sagen und zu bitten
+oder zu fragen. Eine Gewähr ist das nicht.
 
 ## Sprache, die beeinflusst
 
@@ -105,17 +109,17 @@ rhetorische Frage oder die Antithese sind sprachliche Mittel, die wirken sollen.
 
 ### Wörter, die färben
 
-Wörter können dieselbe Sache verschieden bewerten: „Preisanpassung“ klingt harmloser als „Preiserhöhung“,
-„freisetzen“ harmloser als „entlassen“, „Minuswachstum“ harmloser als „Schrumpfung“. Solche Beschönigungen nennt man
-Euphemismen. Abwertende Wörter („Bruchbude“) machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“
-wecken Gefühle, ohne genau zu sagen, was gemeint ist. Probe: Was passiert wirklich, und welches nüchterne Wort gibt es?
+Wörter können dieselbe Sache verschieden bewerten. Ein Euphemismus lässt Unangenehmes harmloser klingen
+(„Preisanpassung“ für eine Preiserhöhung, „Minuswachstum“ für Schrumpfung), abwertende Wörter („Bruchbude“, „Abzocke“)
+machen eine Sache schlecht. Schlagwörter wie „Freiheit“ oder „Zukunft“ wecken Gefühle, ohne genau zu sagen, was gemeint
+ist. Ein Fachwort oder ein langes Wort ist noch keine Beschönigung. Probe: Was passiert wirklich, und wie hieße es
+nüchtern?
 
 ### Sätze, die lenken
 
 Sätze können informieren oder beeinflussen. Beeinflussende Mittel sind Suggestivfragen (die die Antwort vorgeben),
-Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Die Frage zum Entlarven: Was wird
-mir in den Mund gelegt? Wer genau? Was heißt das Wort? Was passiert wirklich? Je mehr und je stärkere Mittel, desto mehr
-will ein Satz bewirken.
+Verallgemeinerungen („alle“, „immer“, „niemand“), Schlagwörter und Beschönigungen. Entlarven: Was soll ich glauben, und
+was weiß ich wirklich? Wer genau? Was passiert wirklich? Ein lenkender Text kann trotzdem für eine gute Sache werben.
 
 ## Diskriminierende Sprache
 

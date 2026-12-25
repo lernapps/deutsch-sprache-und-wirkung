@@ -45,56 +45,63 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wenn es knirscht“
 
-Störungen mit den zwei Ebenen erklären und eine Äußerung so umschreiben, dass sie die Beziehung schont.
+Störungen mit den zwei Ebenen erklären und aus einem Streit zur Sache zurückfinden.
 
-### Ein Streit um nichts
+An einem einzelnen Satz kannst du jetzt Sache und Beziehung trennen. Im Gespräch folgt aber Antwort auf Antwort,
+und plötzlich streitet ihr, ohne zu wissen, worüber. Wer sieht, wo das Gespräch abgebogen ist, kann es
+zurückholen.
 
-- Aufgabe `einstieg-streit` (unten)
+### Wo ist das Ladekabel?
 
-### Sache sagen, ohne zu verletzen
+Ein ausgedachtes Gespräch:
 
-Ein **Empfänger** hört manchmal nur den Vorwurf, obwohl der **Sender** vor allem die Sache meinte. Dann streitet
-man über den Ärger statt über die Sache. So wird ein Vorwurf zur Bitte:
+1. Mia: „Hast du mein Ladekabel?“
+2. Paul: „Immer bin ich schuld!“
+3. Mia: „Du bist vielleicht empfindlich.“
+4. Paul: „Und du nervst.“
 
-1. Nenne die **Sache** ohne „immer“, „schon wieder“, „typisch“.
-2. Sag, wie es **dir** geht: eine **Ich-Botschaft** („Ich …“).
-3. Äußere eine **Bitte**.
+- Aufgabe `einstieg-kabel` (unten)
 
-Statt „Du hast schon wieder das Licht angelassen!“: „Das Licht in der Küche ist noch an. Ich möchte Strom sparen.
-Machst du es aus?“
+### Abgebogen und zurück
 
-**Beispiel: Vorsicht, typischer Fehler**
+Mia fragt nach einer Sache. Paul hört auf der Beziehungsebene „Du verdächtigst mich“ und antwortet darauf. Mia
+antwortet nun auf Pauls Ton, und so geht es weiter. Eine solche **Störung** entsteht, wenn die eine Person die
+Sache meint und die andere vor allem etwas über die Beziehung hört, oder umgekehrt. Das muss an niemandem allein
+liegen: an Wörtern und Ton des Senders oder an dem, was der Empfänger erwartet.
 
-„Ich finde, du bist rücksichtslos“ beginnt mit „Ich“, ist aber **keine** Ich-Botschaft, sondern ein Urteil.
-Eine Ich-Botschaft sagt, wie es dir geht: „Ich kann so nicht lernen.“
+Zurück kommst du, wenn du zuerst kurz die Beziehung klärst („Ich will dir nichts vorwerfen.“) und dann die
+**Sache** ohne „immer“ oder „typisch“ nennst. Dazu passt eine **Ich-Botschaft**, die sagt, wie es dir geht:
+„Mein Akku ist fast leer, ich werde nervös.“ „Ich finde, du bist stur“ beginnt zwar mit „Ich“, ist aber ein
+Urteil über den anderen. Am Ende steht eine Bitte oder Frage: „Hast du das Kabel gesehen?“ Eine Garantie ist das
+nicht, aber die andere Person kann so wieder auf die Sache antworten.
+
+**Merke: Streitet ihr über euch statt über die Sache, klär kurz die Beziehung und geh zur Sache zurück.**
 
 ### Übung
 
-Jeder Satz hat beide Ebenen. Ordne die Fassungen danach, wie **laut** die Beziehung klingt, wenn du nur die Wörter liest.
+Bei welcher Fassung einer Botschaft ist die Störung am ehesten zu erwarten? Ordne, wie deutlich schon die Wörter über das Verhältnis sprechen.
 
 - Aufgabe `ebenen-regler` (unten)
 
-- Aufgabe `dialog-fahrrad` (unten)
+- Aufgabe `wo-abgebogen` (unten)
 
-- Aufgabe `dialog-suppe` (unten)
+- Aufgabe `tims-entwurf` (unten)
 
-- Aufgabe `beste-umformung` (unten)
+### Neles Frage
 
-### Dein Satz
+- Aufgabe `chat-klaeren` (unten)
 
-- Aufgabe `umschreiben` (unten)
+### Aufgabe einstieg-kabel
 
-### Aufgabe einstieg-streit
-
-- Aufgabe: Sie: „Der Müll steht noch da.“ Er: „Ja, ich bin ja nicht dein Diener!“ Warum streiten sie?
+- Aufgabe: In welchen Zeilen geht es noch um das Ladekabel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er hört einen Vorwurf, wo sie vielleicht nur die Sache meinte. – Er antwortet auf das, was er über das Verhältnis herausgehört hat.
-  - ✗ Er hat nicht verstanden, dass es um den Müll geht. – Er weiß, dass es um den Müll geht.
-  - ✗ Der Müll ist zu schwer, und er will ihn nicht tragen. – Davon ist nicht die Rede.
-- Lösung: Er hört einen Vorwurf, wo sie vielleicht nur die Sache meinte.
-- Erklärung: Störungen entstehen, wenn die Ebenen verwechselt werden.
-- Link: [../?via=tutor#einstieg-streit](../?via=tutor#einstieg-streit)
+  - ✓ Nur in Zeile 1 – Danach reden beide nur noch übereinander.
+  - ✗ In den Zeilen 1 und 2 – Zeile 2 sagt nichts über das Kabel.
+  - ✗ In allen vier Zeilen – Niemand spricht später davon.
+- Lösung: Nur in Zeile 1
+- Erklärung: Die Frage bleibt offen.
+- Link: [../?via=tutor#einstieg-kabel](../?via=tutor#einstieg-kabel)
 
 ### Aufgabe ebenen-regler
 
@@ -174,52 +181,35 @@ Jeder Satz hat beide Ebenen. Ordne die Fassungen danach, wie **laut** die Bezieh
   - Nr. 66: Ordne von „Sachebene“ (oben) nach „Beziehungsebene“ (unten). 1. „Der Ball liegt in der Hecke. Holst du ihn?“ 2. „Musst du den Ball schon wieder in die Hecke schießen?“ 3. „Mit dir will keiner mehr in einer Mannschaft sein!“ 4. „Der Ball liegt in der Hecke.“ → Lösung: 1. „Der Ball liegt in der Hecke.“: Stufe 1 von 5, ganz bei „Sachebene“ 2. „Der Ball liegt in der Hecke. Holst du ihn?“: Stufe 2 von 5, näher an „Sachebene“ 3. „Musst du den Ball schon wieder in die Hecke schießen?“: Stufe 4 von 5, näher an „Beziehungsebene“ 4. „Mit dir will keiner mehr in einer Mannschaft sein!“: Stufe 5 von 5, ganz bei „Beziehungsebene“
   - Nr. 67: Ordne von „Sachebene“ (oben) nach „Beziehungsebene“ (unten). 1. „Musst du den Ball schon wieder in die Hecke schießen?“ 2. „Der Ball liegt in der Hecke. Holst du ihn?“ 3. „Der Ball liegt in der Hecke.“ 4. „Mit dir will keiner mehr in einer Mannschaft sein!“ → Lösung: 1. „Der Ball liegt in der Hecke.“: Stufe 1 von 5, ganz bei „Sachebene“ 2. „Der Ball liegt in der Hecke. Holst du ihn?“: Stufe 2 von 5, näher an „Sachebene“ 3. „Musst du den Ball schon wieder in die Hecke schießen?“: Stufe 4 von 5, näher an „Beziehungsebene“ 4. „Mit dir will keiner mehr in einer Mannschaft sein!“: Stufe 5 von 5, ganz bei „Beziehungsebene“
 
-### Aufgabe dialog-fahrrad
+### Aufgabe wo-abgebogen
 
-- Aufgabe: A: „Hast du mein Rad benutzt?“ B: „Immer verdächtigst du mich!“ Wo liegt die Störung?
+- Aufgabe: Drei Gespräche, drei Störungen. Was ist jeweils geschehen?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Wann kommst du heim?“ – „Kontrollier mich nicht!“ – Nach der Sache gefragt, Misstrauen gehört.; Besorgt: „Du siehst müde aus.“ – „Danke, du auch nicht gerade frisch.“ – Sorge gezeigt, Spott gehört.; Gekränkt: „Du hast nicht angerufen!“ – „Stimmt. Heute ist Dienstag.“ – Vorwurf gezeigt, nur zur Sache geantwortet.
+- Erklärung: Auch eine rein sachliche Antwort kann stören.
+- Link: [../?via=tutor#wo-abgebogen](../?via=tutor#wo-abgebogen)
+
+### Aufgabe tims-entwurf
+
+- Aufgabe: Tims Entwurf: „Meine Kopfhörer sind weg. Ich finde, du bist echt dreist. Gibst du sie zurück?“ Was sollte Tim ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ B antwortet nur auf einen gehörten Vorwurf, die Frage zur Sache bleibt offen. – A fragt nach dem Rad. B hört „Ich traue dir nicht“ und antwortet darauf.
-  - ✗ A hat gar keine Sache angesprochen, sondern B bloß beschimpft. – Die Sache ist da: Wurde das Rad benutzt?
-  - ✗ B antwortet genau auf der Sachebene, nur eben etwas zu laut und heftig. – Auf der Sachebene hieße die Antwort „Ja“ oder „Nein“.
-- Lösung: B antwortet nur auf einen gehörten Vorwurf, die Frage zur Sache bleibt offen.
-- Erklärung: Eine Störung entsteht, wenn jemand auf einer anderen Ebene antwortet, als gefragt war.
-- Link: [../?via=tutor#dialog-fahrrad](../?via=tutor#dialog-fahrrad)
+  - ✓ Den zweiten Satz – Er beginnt mit „Ich“, urteilt aber über die andere Person.
+  - ✗ Den ersten Satz – Er nennt ohne Vorwurf die Sache.
+  - ✗ Den dritten Satz – Er bittet um etwas Bestimmtes.
+- Lösung: Den zweiten Satz
+- Erklärung: Eine Ich-Botschaft sagt, wie es Tim geht.
+- Link: [../?via=tutor#tims-entwurf](../?via=tutor#tims-entwurf)
 
-### Aufgabe dialog-suppe
+### Aufgabe chat-klaeren
 
-- Aufgabe: A: „Die Suppe ist aber salzig.“ (besorgt, denn B soll wenig Salz essen) B: „Dann koch doch selbst!“ Was ist geschehen?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ A meinte Sorge, B hat Kritik am Kochen gehört. – Die Sorge lag auf der Beziehungsebene, B hat dort etwas anderes gehört.
-  - ✗ B hat die Sorge verstanden und bedankt sich. – „Koch doch selbst“ ist kein Dank.
-  - ✗ A wollte B kränken, und B hat das richtig erkannt. – Die Klammer sagt: A war besorgt.
-- Lösung: A meinte Sorge, B hat Kritik am Kochen gehört.
-- Erklärung: Sag die Sorge dazu: „Ich denke an dein Herz.“
-- Link: [../?via=tutor#dialog-suppe](../?via=tutor#dialog-suppe)
-
-### Aufgabe beste-umformung
-
-- Aufgabe: Welche Fassung behält die Sache und schont die Beziehung? Ausgangssatz: „Du kommst ja immer zu spät!“
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Wir wollten um vier anfangen. Ich warte ungern. Kommst du pünktlich?“ – Sache, Ich-Botschaft und Bitte, ohne „immer“.
-  - ✗ „Schön, dass du es heute auch noch geschafft hast, bei uns zu sein.“ – Ironie verletzt: „auch noch geschafft“ ist ein Vorwurf.
-  - ✗ „Ist nicht schlimm, komm einfach irgendwann, wir warten sowieso gern.“ – Die Sache (wann beginnen wir?) geht verloren.
-- Lösung: „Wir wollten um vier anfangen. Ich warte ungern. Kommst du pünktlich?“
-- Erklärung: Gute Umformungen verschweigen die Sache nicht.
-- Link: [../?via=tutor#beste-umformung](../?via=tutor#beste-umformung)
-
-### Aufgabe umschreiben
-
-- Aufgabe: Schreib diese Äußerungen so, dass die Sache bleibt und die Beziehung nicht verletzt wird: 1. „Hast du etwa schon wieder dein Heft vergessen?“ 2. „Immer lässt du deine Jacke liegen!“ Erkläre bei einer, was vorher auf der Beziehungsebene ankam. 3. Erkläre die Störung: „Kommst du heute auch mal?“ – „Du hast mir gar nichts zu sagen!“
+- Aufgabe: Nele und Deniz halten zusammen ein Referat. Letzte Woche hat Nele vor der Klasse gefragt: „Machst du überhaupt mit, Deniz?“ Heute will Nele alle Folien zusammenfügen. Der Chat (ausgedacht): - Nele: „Hast du deine Folien schon hochgeladen?“ - Deniz: „Du tust immer so, als ob ich nichts mache!“ - Nele: „Typisch, gleich beleidigt.“ Nele fragt dich: „Ich habe doch nur gefragt! Was ist passiert, und was schreibe ich jetzt?“ Erkläre es und entwirf die Nachricht.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beide neuen Sätze nennen die Sache. Quelle: [/ebenen/stoerungen/#regel](../../../ebenen/stoerungen/#regel)
-  - P2 (Inhalt) Ich habe „schon wieder“, „immer“ und „etwa“ weggelassen oder ersetzt. Quelle: [/ebenen/stoerungen/#regel](../../../ebenen/stoerungen/#regel)
-  - P3 (Inhalt) Mindestens ein Satz hat eine Bitte oder eine Ich-Botschaft. Quelle: [/ebenen/stoerungen/#regel](../../../ebenen/stoerungen/#regel)
-  - P4 (Inhalt) Ich habe erklärt, was vorher auf der Beziehungsebene ankam. Quelle: [/ebenen/trennen/#regel](../../../ebenen/trennen/#regel)
-  - P5 (Inhalt) Zu Satz 3 habe ich gesagt, auf welcher Ebene die Antwort reagiert und was die Sache wäre. Quelle: [/ebenen/stoerungen/#uebung](../../../ebenen/stoerungen/#uebung)
-- Musterantwort: 1. „Du brauchst heute dein Heft. Hast du es dabei? Ich kann dir sonst ein Blatt geben.“ 2. „Deine Jacke liegt noch hier. Ich möchte Platz haben. Hängst du sie auf?“ Vorher kam bei 1 an: „Ich traue dir nichts zu“ („etwa schon wieder“). Zu 3: Die Antwort reagiert nur auf den Vorwurf in „auch mal“. Zur Sache (kommst du heute?) sagt sie nichts.
+  - P1 (Inhalt) Deniz hört in der Frage nach den Folien Misstrauen, wohl wegen letzter Woche. Quelle: [/ebenen/stoerungen/#regel](../../../ebenen/stoerungen/#regel)
+  - P2 (Inhalt) „Typisch, gleich beleidigt“ ist keine Frage, sondern ein Urteil über Deniz. Quelle: [/ebenen/trennen/#regel](../../../ebenen/trennen/#regel)
+  - P3 (Inhalt) Die Nachricht nimmt „typisch“ zurück oder sagt, dass Nele Deniz nichts vorwirft. Quelle: [/ebenen/stoerungen/#regel](../../../ebenen/stoerungen/#regel)
+  - P4 (Inhalt) Sie fragt nach den Folien und sagt, dass Nele sie heute zusammenfügen will. Quelle: [/ebenen/stoerungen/#regel](../../../ebenen/stoerungen/#regel)
+- Musterantwort: „Deniz hat wohl wie letzte Woche gehört, dass du an der Mitarbeit zweifelst. ‚Typisch, gleich beleidigt‘ war dann ein Urteil. Schreib: ‚Sorry für das „typisch“, ich wollte dir nichts vorwerfen. Ich will heute alles zusammenfügen. Wie weit sind deine Folien?‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)
+- Link: [../?via=tutor#chat-klaeren](../?via=tutor#chat-klaeren)

@@ -45,8 +45,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/nachricht-und-kommentar/, https://lernapps.net/apps/map/deutsch/c/rhetorische-figuren/
 
-**Nachricht und Kommentar:** Ich kann Nachricht und Kommentar unterscheiden und erkennen, wo ein Text informiert
-und wo er wertet. Eine **Nachricht** sagt, was geschah. Ein **Kommentar** sagt, was jemand davon hält.
+Im letzten Kapitel hast du gesehen: Ein Satz spricht über eine Sache und zeigt nebenbei, wie jemand zu dir steht.
+Zettel, Flugblätter und Werbung können noch etwas: dich in eine Richtung schieben, etwa wenn du vor einer Abstimmung
+in der Schule entscheiden sollst. Wie das geht, untersuchst du hier. Dafür brauchst du zwei Dinge.
 
-**Rhetorische Figuren:** Ich kann rhetorische Figuren wie Anapher, Alliteration, Klimax, Antithese und rhetorische
-Frage erkennen und ihre Wirkung erklären. Eine **rhetorische Frage** will keine Antwort („Wer will das schon?“).
+Erstens: Eine **Nachricht** sagt, was geschah. Ein **Kommentar** sagt, was jemand davon hält.
+
+Zweitens: **Rhetorische Figuren** sind sprachliche Mittel, die wirken sollen. Eine **rhetorische Frage** will zum
+Beispiel keine Antwort: „Wer will das schon?“

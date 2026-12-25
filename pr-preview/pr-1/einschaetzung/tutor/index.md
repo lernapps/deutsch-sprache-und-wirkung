@@ -91,7 +91,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe standard-wahl der Seite „Auch Grammatik wandelt sich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe formen-art der Seite „Auch Grammatik wandelt sich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe merkmale-satz der Seite „Woran erkennst du einen Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe art-neu der Seite „Woran erkennst du einen Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe was-anders der Seite „Woran erkennst du einen Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe dialekt-regler der Seite „Wann passt Dialekt?“
 - A8: Aufgabe wann-dialekt der Seite „Wann passt Dialekt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe handlungswort der Seite „Stil erkennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -102,7 +102,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A14: Aufgabe ebenen-trennen der Seite „Zwei Ebenen in einem Satz“
 - A15: Aufgabe ebenen-trennen der Seite „Zwei Ebenen in einem Satz“
 - A16: Aufgabe ebenen-regler der Seite „Wenn es knirscht“
-- A17: Aufgabe dialog-fahrrad der Seite „Wenn es knirscht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe wo-abgebogen der Seite „Wenn es knirscht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A18: Aufgabe wertung-netz der Seite „Wörter, die färben“
 - A19: Aufgabe euphemismus-klartext der Seite „Wörter, die färben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A20: Aufgabe beeinflussen-einordnen der Seite „Sätze, die lenken“

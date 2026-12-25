@@ -1,8 +1,9 @@
 # Wann passt Dialekt?
 
-Dialekt zeigt Herkunft und schafft Nähe, unter Freunden und in der Familie passt er oft. In Aufsätzen, Bewerbungen und
-überregional braucht man die Standardsprache, weil sie alle verstehen. Zwischen beiden gibt es Stufen: Standardsprache
-mit einzelnen regionalen Wörtern. Keine Stufe ist besser, sie passt zu Situation und Empfänger.
+Dialekt und regionale Färbung zeigen Herkunft und schaffen Nähe, unter Vertrauten passen sie oft. In Bewerbungen,
+Aufsätzen und gegenüber Menschen aus anderen Regionen sorgt die Standardsprache dafür, dass alle alles verstehen.
+Zwischen beiden gibt es Stufen. Keine Stufe ist besser, sie passt zu Empfänger und Ziel. Manche regionale Grammatik,
+etwa „ich bin gestanden“, ist selbst Standard.
 
 ## Gehört nicht dazu
 

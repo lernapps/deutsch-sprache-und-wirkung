@@ -47,79 +47,84 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verbalstil und Nominalstil unterscheiden und wissen, wann welcher hilft.
 
-### Welcher klingt nach Amt?
+Du weißt: Aus Verben können Nomen werden. Das verändert, wie ein Satz klingt und was er dir verrät. Wenn du das
+durchschaust, verstehst du auch den steifen Aushang in der Sporthalle und weißt, ob du selbst etwas tun sollst.
+
+### Zwei Zettel an der Hallentür
+
+**Beispiel: Dieselbe Bitte, zweimal (ausgedacht)**
+
+**Zettel 1:** „Wer als Letzter geht, schließt die Fenster.“
+
+**Zettel 2:** „Am Ende ist die Schließung der Fenster erforderlich.“
 
 - Aufgabe `einstieg-amt` (unten)
 
-### Zwei Stile
+### Wo steckt die Handlung?
 
 - **Verbalstil**: Ein Stil, in dem Verben die Handlung tragen. Er nennt meist, wer etwas tut.
 
-- **Nominalstil**: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt amtlich, ist aber oft schwerer zu lesen.
+- **Nominalstil**: Ein Stil, in dem Nomen die Handlung tragen. Er verdichtet und klingt oft amtlich.
 
-**Merke: Merke: die Probe**
+Auf Zettel 1 sagt das Verb „**schließt**“, was geschieht, und davor steht, wer es tut. Auf Zettel 2 steckt es
+im Nomen „**Schließung**“. „ist erforderlich“ sagt nur noch, dass es nötig ist. Weil ein Nomen ohne eine
+handelnde Person auskommt, kann diese verschwinden. So wird der Satz knapp und amtlich, aber du musst
+überlegen, wer gemeint ist.
 
-Frage: **Welches Wort sagt, was geschieht?**
+Neben solchen Nomen steht oft ein Verb, das wenig sagt: **erfolgen, stattfinden, durchführen, kommen zu**. Die
+Zahl der Nomen entscheidet dagegen nicht: „Der Hund frisst den Knochen.“ hat zwei, aber „frisst“ sagt, was
+geschieht. Viele Sätze liegen auch dazwischen und mischen beides.
 
-- Ist es ein Verb („**verdunstet**“), ist es Verbalstil.
-- Ist es ein Nomen („die **Verdunstung** erfolgt“), ist es Nominalstil. Das Verb daneben sagt dann wenig:
-  **erfolgen, kommen zu, stattfinden, durchführen**.
+Keiner der Stile ist der bessere. Eine Überschrift, ein Protokoll oder ein Fachtext dürfen knapp sein. Eine
+Anleitung oder eine Erklärung liest sich im Verbalstil leichter.
 
-Beispiel: „Wir **wählen** am Montag.“ (Verbalstil) und „Die **Wahl** findet am Montag statt.“ (Nominalstil)
+**Merke: Frag, welches Wort sagt, was geschieht.**
 
-**Beispiel: Vorsicht, typischer Fehler**
-
-Ein Satz mit vielen Nomen ist nicht gleich Nominalstil. „Der Hund frisst den Knochen.“ hat zwei Nomen,
-aber „frisst“ sagt, was geschieht. Das ist Verbalstil.
-
-### Übung
+### Finde die Handlung
 
 - Aufgabe `handlungswort` (unten)
 
 - Aufgabe `nominal-ohne-erfolgt` (unten)
 
-Schwerer: Viele Sätze liegen zwischen den beiden Stilen. Ordne die Fassungen einer Aussage vom Verbalstil zum Nominalstil.
+Viele Sätze liegen dazwischen. Ordne die Fassungen einer Aussage vom Verbalstil zum Nominalstil.
 
 - Aufgabe `stil-regler` (unten)
 
-Wann passt welcher Stil?:
-- Nominalstil passt eher | Verbalstil passt eher
-- Überschrift, Protokoll, Fachtext für Fachleute | Erklärung, Anleitung, Gespräch
-- wenn es kurz und amtlich sein soll | wenn klar sein soll, wer etwas tut
-
 - Aufgabe `wann-nominal` (unten)
+
+- Aufgabe `ueberschrift-streit` (unten)
 
 ### Aufgabe einstieg-amt
 
-- Aufgabe: Welcher Satz klingt eher wie ein Schild im Amt?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Vergleiche genau: Was ist bei Zettel 2 anders als bei Zettel 1?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wenn du fertig bist, gib den Schlüssel ab. – Das klingt wie eine Bitte im Gespräch: „bist“ und „gib“ sind Verben.
-  - ✓ Nach Abschluss der Arbeit erfolgt die Abgabe des Schlüssels. – Die Nomen „Abschluss“ und „Abgabe“ tragen die Handlung.
-  - ✗ Sobald du alles erledigt hast, bring den Schlüssel zurück. – Auch hier tragen Verben die Handlung: „erledigt“ und „bring zurück“.
-- Lösung: Nach Abschluss der Arbeit erfolgt die Abgabe des Schlüssels.
-- Erklärung: Beide Sätze meinen dasselbe. Der Unterschied ist, welche Wortart die Handlung trägt.
+  - ✓ Aus „schließt“ ist ein Nomen geworden. – „Schließung“ kommt von „schließen“.
+  - ✗ Er verlangt, dass die Fenster offen bleiben. – Auch Zettel 2 will geschlossene Fenster.
+  - ✓ Es steht nicht mehr da, wer es tun soll. – „Wer als Letzter geht“ ist verschwunden.
+- Lösung: Aus „schließt“ ist ein Nomen geworden.; Es steht nicht mehr da, wer es tun soll.
+- Erklärung: Die Bitte ist dieselbe, aber sie ist anders gebaut.
 - Link: [../?via=tutor#einstieg-amt](../?via=tutor#einstieg-amt)
 
 ### Aufgabe handlungswort
 
-- Aufgabe: Mach die Probe: Welches Wort sagt, was geschieht?
+- Aufgabe: Welches Wort sagt, was geschieht?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Die Abfahrt des Busses erfolgt um acht Uhr. – Abfahrt; Um acht Uhr startet der Bus an der Haltestelle. – startet; Eine Prüfung der Räder findet jeden Monat statt. – Prüfung; In der Werkstatt ölt die Mechanikerin die Kette. – ölt
-- Erklärung: Ist das Wort ein Nomen, steht der Satz im Nominalstil, ist es ein Verb, im Verbalstil.
+- Erklärung: Nomen: Nominalstil. Verb: Verbalstil.
 - Link: [../?via=tutor#handlungswort](../?via=tutor#handlungswort)
 
 ### Aufgabe nominal-ohne-erfolgt
 
-- Aufgabe: Vorsicht, nicht jeder Nominalstil hat „erfolgt“: Welche Sätze stehen im Nominalstil?
+- Aufgabe: Nicht überall steht „erfolgt“. Welche Sätze stehen im Nominalstil?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Ausfall der Heizung dauerte drei Tage. – Was geschieht, sagt das Nomen „Ausfall“: Die Heizung fiel aus.
+  - ✓ Der Ausfall der Heizung dauerte drei Tage. – „Ausfall“ heißt: Die Heizung fiel aus.
   - ✗ Der Hund von Frau Berg frisst im Garten den Knochen. – Viele Nomen, aber „frisst“ sagt, was geschieht.
-  - ✓ Der Jubel über den Sieg dauerte bis Mitternacht. – „Jubel“ und „Sieg“ stehen für: Man jubelte, weil man gesiegt hatte.
+  - ✓ Der Jubel über den Sieg dauerte bis Mitternacht. – Man jubelte, weil man gesiegt hatte.
   - ✗ Weil es in der Nacht stark regnete, fiel das Fest aus. – „regnete“ und „fiel aus“ tragen die Handlung.
 - Lösung: Der Ausfall der Heizung dauerte drei Tage.; Der Jubel über den Sieg dauerte bis Mitternacht.
-- Erklärung: Entscheidend ist nicht die Zahl der Nomen, sondern welches Wort sagt, was geschieht.
+- Erklärung: Die Zahl der Nomen entscheidet nicht.
 - Link: [../?via=tutor#nominal-ohne-erfolgt](../?via=tutor#nominal-ohne-erfolgt)
 
 ### Aufgabe stil-regler
@@ -160,12 +165,24 @@ Wann passt welcher Stil?:
 
 ### Aufgabe wann-nominal
 
-- Aufgabe: Auf der Packung steht die Anleitung: „Vor Inbetriebnahme des Geräts ist die Entfernung der Folie erforderlich.“ Wie kann man sie verständlicher schreiben, ohne den Sinn zu ändern?
+- Aufgabe: Anleitung: „Vor Inbetriebnahme des Geräts ist die Entfernung der Folie erforderlich.“ Was ist verständlicher und meint dasselbe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bevor du das Gerät einschaltest, entferne die Folie. – Die Verben „einschaltest“ und „entferne“ sagen klar, was du wann tust.
+  - ✓ Bevor du das Gerät einschaltest, entferne die Folie. – Zwei Verben sagen, was du wann tust.
   - ✗ Nachdem du das Gerät eingeschaltet hast, entferne die Folie. – „Nachdem“ dreht die Reihenfolge um: Die Folie muss vorher ab.
-  - ✗ Die Inbetriebnahme und die Entfernung der Folie erfolgen am Gerät. – Das ist noch mehr Nominalstil, und die Reihenfolge geht verloren.
+  - ✗ Die Inbetriebnahme und die Entfernung der Folie erfolgen am Gerät. – Noch mehr Nominalstil, ohne Reihenfolge.
 - Lösung: Bevor du das Gerät einschaltest, entferne die Folie.
-- Erklärung: Für eine Anleitung passt der Verbalstil besser: Er sagt, wer was wann tut.
+- Erklärung: In Anleitungen hilft der Verbalstil.
 - Link: [../?via=tutor#wann-nominal](../?via=tutor#wann-nominal)
+
+### Aufgabe ueberschrift-streit
+
+- Aufgabe: Mira will als Überschrift im Protokoll „Wahl der Klassensprecherin“. Jonas findet Nominalstil immer schlecht. Was überzeugt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Jonas hat recht, denn ohne Verb ist die Überschrift falsches Deutsch. – Überschriften brauchen keinen ganzen Satz.
+  - ✓ Mira hat recht, denn eine Überschrift soll knapp das Thema nennen. – Einzelheiten stehen darunter.
+  - ✗ Mira hat recht, denn Nomen sind immer genauer als Verben. – Nomen können verschweigen, wer handelt.
+- Lösung: Mira hat recht, denn eine Überschrift soll knapp das Thema nennen.
+- Erklärung: Welcher Stil passt, hängt davon ab, wozu der Text da ist.
+- Link: [../?via=tutor#ueberschrift-streit](../?via=tutor#ueberschrift-streit)

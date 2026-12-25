@@ -47,22 +47,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verallgemeinernde und abwertende Äußerungen durch genaue, faire Sätze ersetzen.
 
-### Weg vom „die“
+Du kannst jetzt erkennen, wann ein Satz eine Gruppe abwertet. Ärgern darfst du dich trotzdem: wenn jemand beim Film
+redet oder sich vordrängelt. Dann willst du, dass sich etwas ändert, ohne Unbeteiligte zu verletzen.
+
+### Du singst selbst mit
 
 - Aufgabe `einstieg-genau` (unten)
 
-### Fair in drei Schritten
+### Etwas, das man ändern kann
 
-1. **Genau:** wann, wer, was.
-2. **Keine Gruppenwörter mit „alle“ oder „immer“**, keine abwertenden Bilder.
-3. **Sache statt Person:** Sag, was dich stört, und was du dir wünschst.
+Mit „alle so nervig“ kann niemand etwas anfangen: Du erfährst nicht, was passiert ist, und wer nichts getan hat,
+ist mitgemeint. Bei „zwei haben heute vorne gedrängelt“ lässt sich prüfen, ob es stimmt, und die zwei können es
+anders machen. Ein fairer Satz nennt deshalb, **wann wer was** getan hat. Er kommt ohne Urteil mit „alle“ oder
+„immer“ und ohne abwertende Bilder aus. Er bleibt bei der **Sache**: was dich stört und was du dir wünschst.
 
-**Beispiel: Vorsicht, typischer Fehler**
+Vorsicht: „**Manche** von denen sind halt laut“ klingt vorsichtig, bleibt aber ein Urteil über die Gruppe. „Gestern
+haben zwei beim Film geredet.“ berichtet dagegen, was geschehen ist.
 
-„**Manche** von denen sind halt laut“ klingt vorsichtig, bleibt aber ein Urteil über die Gruppe. **Gegenbeispiel:**
-„Gestern haben zwei beim Film geredet.“
+**Merke: Sag, was geschehen ist und was du dir wünschst, nicht, wie jemand angeblich ist.**
 
 ### Übung
+
+Zwischen sachlich und abwertend liegen Stufen. Wie viel behauptet jeder Satz, und über wen?
 
 - Aufgabe `abwertung-regler` (unten)
 
@@ -70,17 +76,17 @@ Verallgemeinernde und abwertende Äußerungen durch genaue, faire Sätze ersetze
 
 - Aufgabe `hilfe-einspruch` (unten)
 
-### Schreib es fair
+### Kann Toni das abschicken?
 
 - Aufgabe `fair-schreiben` (unten)
 
 ### Aufgabe einstieg-genau
 
-- Aufgabe: Welche Fassung ist fair? Ausgangssatz: „Die vom Chor Nebelhorn sind alle so nervig.“
+- Aufgabe: Du liest: „Die vom Chor Nebelhorn sind alle so nervig.“ Welche Fassung sagt dir, was gemeint ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Heute haben zwei aus dem Chor vorne gedrängelt.“ – Wann, wer, was: eine prüfbare Tat ohne Urteil über alle.
   - ✗ „Manche aus dem Chor sind halt nervig, so sind sie eben.“ – „so sind sie“ bleibt ein starres Bild.
+  - ✓ „Heute haben zwei aus dem Chor vorne gedrängelt.“ – Wann, wer, was: eine prüfbare Tat.
   - ✗ „Der Chor Nebelhorn ist gar nicht ganz so schlimm.“ – Auch das bewertet die ganze Gruppe.
 - Lösung: „Heute haben zwei aus dem Chor vorne gedrängelt.“
 - Erklärung: Genau werden hilft: Zeit, Personen, Tat.
@@ -166,38 +172,38 @@ Verallgemeinernde und abwertende Äußerungen durch genaue, faire Sätze ersetze
 
 ### Aufgabe faire-fassungen
 
-- Aufgabe: Schwerer: Welche Sätze sind faire Fassungen von „Die Zorkianer sind immer so laut!“?
+- Aufgabe: Welche Sätze sind faire Fassungen von „Die Zorkianer sind immer so laut!“?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Gestern haben zwei Gäste aus Zork beim Film laut geredet. Bitte seid leiser.“ – Zeit, Beteiligte, Tat und eine Bitte.
-  - ✗ „Die meisten Zorkianer sind halt ziemlich laut, das weiß man doch.“ – „die meisten“ und „das weiß man“ bleiben ein Urteil über die Gruppe.
-  - ✓ „Mich hat gestern das Reden beim Film gestört. Könnt ihr nächstes Mal leise sein?“ – Eine Ich-Botschaft mit Bitte, ohne Urteil über eine Gruppe.
+  - ✓ „Gestern haben zwei Gäste aus Zork beim Film laut geredet. Bitte seid leiser.“ – Zeit, Tat und Bitte.
+  - ✗ „Die meisten Zorkianer sind halt ziemlich laut, das weiß man doch.“ – „die meisten“ und „das weiß man“ bleiben ein Urteil.
+  - ✓ „Mich hat gestern das Reden beim Film gestört. Könnt ihr nächstes Mal leise sein?“ – Eine Ich-Botschaft mit Bitte.
   - ✗ „Nichts gegen Zorkianer, aber leise können die einfach nicht.“ – „Nichts gegen …, aber“ kündigt genau das Urteil an.
 - Lösung: „Gestern haben zwei Gäste aus Zork beim Film laut geredet. Bitte seid leiser.“; „Mich hat gestern das Reden beim Film gestört. Könnt ihr nächstes Mal leise sein?“
-- Erklärung: Fair ist, was eine prüfbare Tat beschreibt und niemandem eine Eigenschaft zuschreibt.
+- Erklärung: Fair beschreibt eine Tat, keine Eigenschaft.
 - Link: [../?via=tutor#faire-fassungen](../?via=tutor#faire-fassungen)
 
 ### Aufgabe hilfe-einspruch
 
-- Aufgabe: Jemand sagt: „Die aus der Parallelklasse sind eben so.“ Wie kannst du widersprechen, ohne selbst abzuwerten?
+- Aufgabe: Jemand sagt: „Die aus der Parallelklasse sind eben so.“ Wie widersprichst du fair?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Das weiß ich nicht. Wer genau war es, und was ist passiert?“ – Die Nachfrage bringt die Rede zurück zu Personen und Taten.
-  - ✗ „Ihr aus unserer Klasse urteilt ja immer so!“ – Auch das verallgemeinert, nur über eine andere Gruppe.
+  - ✗ „Ihr aus unserer Klasse urteilt ja immer so!“ – Auch das verallgemeinert.
   - ✗ „Stimmt, das habe ich auch schon immer über die gedacht.“ – Das stimmt dem Klischee zu.
+  - ✓ „Das weiß ich nicht. Wer genau war es, und was ist passiert?“ – Zurück zu Personen und Taten.
 - Lösung: „Das weiß ich nicht. Wer genau war es, und was ist passiert?“
 - Erklärung: Nachfragen statt mitmachen.
 - Link: [../?via=tutor#hilfe-einspruch](../?via=tutor#hilfe-einspruch)
 
 ### Aufgabe fair-schreiben
 
-- Aufgabe: Schreib diese Sätze fair um und nenne bei jedem das Muster: 1. „Die Zorkianer sind doch alle Angeber.“ (Anlass: Ein Gast aus Zork sagte beim Turnier, er sei der Beste.) 2. „Die vom Chor Nebelhorn sind eine Herde Schafe.“ (Anlass: Alle im Chor haben gestern sofort zugestimmt.) 3. Schwerer: „Nett sind die Zorkianer ja, nur singen können sie nicht.“ (Anlass: Ein Gast aus Zork traf beim Fest gestern den Ton nicht.)
+- Aufgabe: Toni will Kim aus dem Chor Nebelhorn schreiben (ausgedacht): „Gestern habt ihr bis halb sechs geprobt, obwohl wir ab fünf dran waren. Chorleuten ist es eben egal, ob andere üben. Du bist ja nett, gar nicht wie die vom Chor. Hört bitte um fünf auf.“ Antworte Toni: Was kann bleiben, was muss raus, warum?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In meinen Sätzen kommen kein „alle“, „immer“, „typisch“ und kein Tiervergleich vor. Quelle: [/abwertung/muster/#regel](../../../abwertung/muster/#regel)
-  - P2 (Inhalt) Ich habe gesagt, was wann geschah oder was ich mir wünsche. Quelle: [/abwertung/vermeiden/#regel](../../../abwertung/vermeiden/#regel)
-  - P3 (Inhalt) Ich habe zu jedem Satz das Muster genannt, auch beim netten Anfang von Satz 3. Quelle: [/abwertung/muster/#regel](../../../abwertung/muster/#regel)
-  - P4 (Form) Meine Sätze sagen nichts Neues gegen die Gruppe.
-- Musterantwort: Zum Beispiel: 1. (Verallgemeinerung) „Ein Gast aus Zork hat beim Turnier gesagt, er sei der Beste. Das hat mich gestört.“ 2. (Tiervergleich) „Gestern habt ihr im Chor sofort zugestimmt. Mich interessiert, was jeder selbst meint.“ 3. (Klischee mit nettem Vorspann) „Gestern beim Fest hat ein Gast den Ton nicht getroffen. Wollen wir vorher zusammen üben?“
+  - P1 (Inhalt) „Bis halb sechs geprobt“ bleibt: eine Tat mit Zeit. Quelle: [/abwertung/muster/#regel](../../../abwertung/muster/#regel)
+  - P2 (Inhalt) „Chorleuten ist es egal“ muss raus: Es trifft alle. Quelle: [/abwertung/muster/#regel](../../../abwertung/muster/#regel)
+  - P3 (Inhalt) „Gar nicht wie die vom Chor“ muss raus: Es macht die anderen schlecht. Quelle: [/abwertung/muster/#regel](../../../abwertung/muster/#regel)
+  - P4 (Inhalt) Die Bitte um fünf bleibt: Sie ist erfüllbar. Quelle: [/abwertung/vermeiden/#regel](../../../abwertung/vermeiden/#regel)
+- Musterantwort: „Die lange Probe darfst du ansprechen, so war es gestern. ‚Chorleuten ist es egal‘ trifft alle, streich das. ‚Gar nicht wie die vom Chor‘ macht die anderen schlecht. Die Bitte kann bleiben, der Chor kann sie erfüllen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fair-schreiben](../?via=tutor#fair-schreiben)

@@ -45,50 +45,51 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Zwei Ebenen in einem Satz“
 
-In einer Äußerung Sachebene und Beziehungsebene unterscheiden und Signale benennen.
+An einem Satz in zwei Szenen Sachebene und Beziehungsebene entdecken, unterscheiden und Signale deuten.
 
-### Das Licht
+Im Kommunikationsmodell kommt beim Empfänger manchmal etwas anderes an, als gemeint war, obwohl er jedes Wort
+versteht. Wie geht das? Die Antwort hilft dir, wenn dich zu Hause ein harmlos klingender Satz kränkt und du nicht
+sagen kannst, warum.
 
-- Aufgabe `einstieg-licht` (unten)
+### Ein Satz, zwei Szenen
 
-### Sache und Beziehung
+- Aufgabe `einstieg-gekocht` (unten)
 
-- **Sachebene**: Das, was der Sender dem Empfänger über die Sache sagt.
+### Was der Satz noch sagt
 
-- **Beziehungsebene**: Das, was die Äußerung darüber zeigt, wie jemand zum anderen steht.
+- **Sachebene**: Das, was eine Äußerung über die Sache mitteilt.
 
-**Merke: Merke: Signale der Beziehungsebene**
+- **Beziehungsebene**: Das, was eine Äußerung darüber zeigt, wie jemand zum anderen steht.
 
-- **Wörter** wie „schon wieder“, „etwa“, „immer“, „typisch“
-- **Ton** und Lautstärke
-- **kleine Wörter** wie „also“, „ach so“, „doch“
-- **Anrede** (plötzlich „Herr …“)
-- **Körpersprache** (Augen verdrehen, Arme verschränken, Hand auflegen)
+Die Wörter sind in beiden Szenen gleich, darum bleibt die **Sachebene** gleich: Noor hat gekocht. Verschieden
+sind Gesicht und Geste. Sie zeigen, wie der Vater gerade zu Noor und zu dem steht, was Noor getan hat. Das ist
+die **Beziehungsebene**. Der Forscher Paul Watzlawick und seine Kollegen haben beschrieben, dass jede Mitteilung
+einen Inhalts- und einen Beziehungsaspekt hat. In der Schule spricht man meist von Sache und Beziehung.
 
-**Beispiel: Vorsicht, typischer Fehler**
+Die Beziehungsebene kann Ärger zeigen, aber auch Sorge, Nähe oder Abstand. Du erkennst sie an **Signalen**: an
+Ton und Körpersprache, an Wörtern wie „schon wieder“ oder „etwa“ und an einer Anrede, die plötzlich förmlich
+wird. In geschriebenen Nachrichten fehlen Ton und Gesicht. Dann vermutest du leicht etwas, das niemand gemeint
+hat.
 
-„Die Beziehungsebene ist immer Ärger.“ Nein. Sie kann auch Sorge oder ein freundliches Necken zeigen. Schau
-auf die Signale.
+**Merke: Frag zweimal: Was wird über die Sache gesagt? Und was zeigt das über uns beide?**
 
 ### Übung
 
 - Aufgabe `ebenen-trennen` (unten)
 
-- Aufgabe `signale-finden` (unten)
-
 - Aufgabe `signal-wirkung` (unten)
 
-### Aufgabe einstieg-licht
+- Aufgabe `signale-finden` (unten)
 
-- Aufgabe: Dein Vater sagt genervt: „Du hast schon wieder das Licht angelassen.“ Was kommt bei dir an?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass das Licht an ist und dass er sich ärgert. – Ein Satz sagt etwas über die Sache und etwas über euch.
-  - ✗ Nur, dass das Licht an ist. – Der Ärger steckt in „schon wieder“ und im Ton.
-  - ✗ Nur, dass er sich ärgert, die Sache ist egal. – Die Sache (das Licht) wird auch gesagt.
-- Lösung: Dass das Licht an ist und dass er sich ärgert.
-- Erklärung: Beides steckt in einem Satz.
-- Link: [../?via=tutor#einstieg-licht](../?via=tutor#einstieg-licht)
+- Aufgabe `nur-okay` (unten)
+
+### Aufgabe einstieg-gekocht
+
+- Aufgabe: Noors Vater sagt: „Du hast ja gekocht.“ Szene 1: Er strahlt. Szene 2: Er zieht die Augenbrauen hoch und schiebt den Teller weg. Was erfährt Noor wann?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: in beiden Szenen – Noor hat gekocht.; nur in Szene 1 – Der Vater freut sich über Noor.; nur in Szene 2 – Der Vater hält wenig von dem Essen.
+- Erklärung: Dieselben Wörter, aber nicht dieselbe Botschaft.
+- Link: [../?via=tutor#einstieg-gekocht](../?via=tutor#einstieg-gekocht)
 
 ### Aufgabe ebenen-trennen
 
@@ -168,24 +169,35 @@ auf die Signale.
   - Nr. 66: Ein Drache zählt seine Goldstücke. Seine Augen funkeln, er knurrt seinen Gast an: „Du hast mein drittes Goldstück verschoben.“ Sachebene: 1. Der Drache hat zu wenig Gold. 2. Der Drache ist misstrauisch gegenüber seinem Gast. 3. Ein Goldstück liegt nicht mehr an seinem alten Platz. Beziehungsebene: 1. Ich will dir zeigen, wie man richtig zählt. 2. Ein Goldstück liegt an einer anderen Stelle. 3. Ich traue dir nicht. → Lösung: Sachebene: Ein Goldstück liegt nicht mehr an seinem alten Platz. Beziehungsebene: Ich traue dir nicht. (die funkelnden Augen und das Knurren)
   - Nr. 67: Frau Weber nennt Ben sonst immer beim Vornamen. Heute bleibt sie stehen und sagt kühl: „Herr Schulz, die Tür steht noch offen.“ Sachebene: 1. Frau Weber ist verstimmt. 2. Die Tür ist nicht geschlossen. 3. Ben heißt mit Nachnamen Schulz. Beziehungsebene: 1. Die Tür ist offen, mehr nicht. 2. Ich bin verärgert und halte Abstand. 3. Ich will besonders höflich zu dir sein. → Lösung: Sachebene: Die Tür ist nicht geschlossen. Beziehungsebene: Ich bin verärgert und halte Abstand. (die ungewohnte förmliche Anrede und der kühle Ton)
 
-### Aufgabe signale-finden
-
-- Aufgabe: Schwerer: Welche Signale der Beziehungsebene stecken hier? Anna guckt weg und sagt leise: „Ach so. Du hast also ohne mich angefangen.“
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Wort „also“ – „also“ zeigt: Sie hat etwas daraus geschlossen, was sie trifft.
-  - ✓ Die leise Stimme und das Wegsehen – Körpersprache und Ton zeigen Enttäuschung.
-  - ✗ Das Wort „angefangen“ – Das ist die Sache: Man hat etwas begonnen.
-  - ✓ Das „Ach so.“ – Es zeigt, dass ihr gerade etwas klar wird, das sie trifft.
-  - ✗ Das Wort „du“ – Eine normale Anrede zeigt noch nichts über das Verhältnis.
-- Lösung: Das Wort „also“; Die leise Stimme und das Wegsehen; Das „Ach so.“
-- Erklärung: Sache: Ihr habt begonnen. Beziehung: Anna fühlt sich ausgeschlossen.
-- Link: [../?via=tutor#signale-finden](../?via=tutor#signale-finden)
-
 ### Aufgabe signal-wirkung
 
-- Aufgabe: Dieselbe Sache, anderes Signal: Was kommt an? „Du hast das Fenster offen gelassen.“
+- Aufgabe: Jemand sagt zu dir: „Du hast das Fenster offen gelassen.“ Welches Signal passt zu welcher Botschaft über euch?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: besorgte Stimme, du bist erkältet – Ich mache mir Sorgen, dass dir kalt wird.; Augen verdrehen, „schon wieder“ – Ich ärgere mich über dich.; Lachen und Zwinkern – Ich necke dich ein bisschen.
-- Erklärung: Die Wörter bleiben gleich, die Signale ändern die Beziehungsebene.
+- Lösung: leise Stimme, Blick auf deine laufende Nase – Pass auf dich auf, du bist mir wichtig.; Augen verdrehen und stöhnen – Du gehst mir gerade auf die Nerven.; Grinsen und ein Stups in die Seite – Ich ziehe dich auf, alles gut zwischen uns.
+- Erklärung: Die Sache ist dreimal dieselbe. Erst die Signale sagen etwas über euch.
 - Link: [../?via=tutor#signal-wirkung](../?via=tutor#signal-wirkung)
+
+### Aufgabe signale-finden
+
+- Aufgabe: Anna sieht, dass ihre Gruppe schon arbeitet. Sie guckt weg und sagt leise: „Ach so. Ihr habt also ohne mich angefangen.“ Woran merkt man, dass es Anna nicht nur um den Beginn geht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ An „Ach so“ und „also“ – Beides klingt, als ziehe Anna gerade einen Schluss, der sie trifft.
+  - ✓ An der leisen Stimme und am Wegsehen – Ton und Körpersprache sprechen hier über das Verhältnis.
+  - ✗ An dem Wort „angefangen“ – Es benennt, was geschehen ist, gehört also zur Sache.
+  - ✗ An dem Wort „Ihr“ – So spricht man eine Gruppe ganz gewöhnlich an.
+- Lösung: An „Ach so“ und „also“; An der leisen Stimme und am Wegsehen
+- Erklärung: Zur Sache: Die Gruppe hat begonnen. Zur Beziehung: Anna fühlt sich wohl ausgeschlossen.
+- Link: [../?via=tutor#signale-finden](../?via=tutor#signale-finden)
+
+### Aufgabe nur-okay
+
+- Aufgabe: Du sagst Ben per Chat ab: „Muss lernen.“ Er schreibt nur: „ok.“ Deine Schwester meint: „Der ist beleidigt!“ Was hältst du davon?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das kann sein, aber aus diesem Wort allein lässt es sich nicht sicher lesen. – Ton und Gesicht fehlen. Kurz schreiben kann viele Gründe haben, eine Nachfrage hilft.
+  - ✗ Das stimmt, denn wer so kurz antwortet, zeigt damit immer seinen Ärger. – Manche schreiben immer so, oder sie haben es eilig.
+  - ✗ Das ist falsch, denn eine Chatnachricht hat gar keine Beziehungsebene. – Auch Geschriebenes zeigt etwas über euch, nur oft weniger deutlich.
+- Lösung: Das kann sein, aber aus diesem Wort allein lässt es sich nicht sicher lesen.
+- Erklärung: Wo Signale fehlen, ist deine Deutung eine Vermutung.
+- Link: [../?via=tutor#nur-okay](../?via=tutor#nur-okay)

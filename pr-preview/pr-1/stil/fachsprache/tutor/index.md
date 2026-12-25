@@ -47,51 +47,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Merkmale einer Fachsprache in Wortschatz und Satzbau erkennen und beschreiben.
 
+Nominalstil begegnet dir besonders dort, wo Fachleute schreiben: beim Arzt, im Biologiebuch, in der Werkstatt.
+Wenn du weißt, was solche Texte besonders macht, kannst du gezielt nachfragen und sie anderen erklären.
+
 ### Zum Arzt
 
 - Aufgabe `einstieg-arzt` (unten)
 
-### So erkennst du Fachsprache
+### Warum Fachleute anders schreiben
 
 - **Fachsprache**: Die Sprache eines Fachs wie Medizin, Technik oder Recht, mit genau festgelegten Wörtern.
 
-**Merkmale im Wortschatz**
+„Arm gebrochen“ reicht zu Hause. In der Praxis muss klar sein, welcher Knochen auf welcher Seite gemeint ist,
+damit niemand etwas verwechselt. Darum hat jedes Fach Wörter mit **genau festgelegter Bedeutung**, etwa
+„Fraktur“ oder „Algorithmus“. Viele sind Fremdwörter oder lange Zusammensetzungen wie „Herzmuskulatur“. Ein
+Fremdwort allein macht aber noch keine Fachsprache: „cool“ ist Alltagssprache.
 
-- Fachwörter: **Fraktur**, **Algorithmus**
-- Fremdwörter: **Anästhesie**
-- lange Zusammensetzungen: **Herzmuskulatur**
+Auch der Satzbau ist oft besonders. Fachtexte beschreiben Vorgänge, bei denen es weniger darauf ankommt, wer
+sie ausführt. Deshalb stehen dort häufig das **Passiv** („Die Probe wird erwärmt.“), Sätze mit **man** („Man
+misst die Temperatur.“) und der **Nominalstil** („Nach Erwärmung der Probe …“).
 
-**Merkmale im Satzbau**
+Für Fachleute ist das knapp und genau. Wer die Wörter nicht kennt, braucht eine Erklärung.
 
-- **Passiv**: „Die Probe wird erwärmt.“
-- **unpersönlich**: „Man misst …“, „Es kommt zu …“
-- **Nominalstil**: „Nach Erwärmung der Probe …“
+**Merke: Frag bei einem Fachtext immer, wer ihn verstehen soll.**
+
+### Fachtexte durchschauen
 
 - Aufgabe `merkmale-bericht` (unten)
 
-**Beispiel: Beispiel**
+- Aufgabe `satzbau` (unten)
 
-„Nach der **Entnahme** der **Blutprobe** wird die **Einstichstelle** mit einem **Tupfer** abgedrückt.“
-Fachwörter und lange Zusammensetzungen, Passiv („wird abgedrückt“) und Nominalstil („Entnahme“).
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-Ein Fremdwort macht noch keine Fachsprache: „Das Konzert war **cool**.“ ist Alltagssprache. Auch ein
-langer Satz allein ist keine Fachsprache. Suche nach **genau festgelegten Wörtern** und nach den Merkmalen
-im Satzbau.
-
-**Merke: Merke: die Probe**
-
-1. Wortschatz: Gibt es Fachwörter, deren Bedeutung genau festgelegt ist?
-2. Satzbau: Passiv, „man“ oder „es“, Nomen statt Verben?
-3. Für wen ist der Text? Unter Fachleuten ist Fachsprache genau. Wer die Wörter nicht kennt, braucht eine
-   Erklärung.
-
-### Übung
-
-- Aufgabe `merkmale-labor` (unten)
-
-Gleiches Ding, anderes Wort: Das Fachwort ist genauer festgelegt. Welches passt genau?
+Das Fachwort ist genauer festgelegt als das Alltagswort. Lies, was geschieht, und wähle.
 
 - Aufgabe `fach-netz` (unten)
 
@@ -99,7 +85,7 @@ Ordne die Fassungen einer Aussage von der Alltagssprache zur Fachsprache.
 
 - Aufgabe `fach-regler` (unten)
 
-### Dein Fachtext
+### Eine Nachricht für Opa
 
 - Aufgabe `erklaeren` (unten)
 
@@ -117,29 +103,24 @@ Ordne die Fassungen einer Aussage von der Alltagssprache zur Fachsprache.
 
 ### Aufgabe merkmale-bericht
 
-- Aufgabe: Welche Merkmale von Fachsprache hat dieser Satz? „Die Wundversorgung erfolgt unter Lokalanästhesie.“
+- Aufgabe: „Die Wundversorgung erfolgt unter Lokalanästhesie.“ Was macht daraus Fachsprache?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Fachwort – „Lokalanästhesie“ ist ein genau festgelegtes Wort der Medizin.
-  - ✓ Nominalstil – Das Nomen „Wundversorgung“ trägt die Handlung, „erfolgt“ sagt wenig.
-  - ✗ Passiv – „erfolgt“ ist kein Passiv: Es fehlt „wird“ mit einem Partizip.
-  - ✗ Unpersönlicher Satz mit „man“ – Das Wort „man“ kommt nicht vor.
+  - ✓ Ein Fachwort – „Lokalanästhesie“ ist in der Medizin festgelegt.
+  - ✓ Nominalstil – „Wundversorgung“ trägt die Handlung.
+  - ✗ Passiv – Es fehlt „wird“ mit Partizip.
+  - ✗ Ein Satz mit „man“ – „man“ kommt nicht vor.
 - Lösung: Ein Fachwort; Nominalstil
-- Erklärung: Ein Fachwort und Nominalstil: zwei Merkmale in einem kurzen Satz.
+- Erklärung: Wortschatz und Satzbau wirken zusammen.
 - Link: [../?via=tutor#merkmale-bericht](../?via=tutor#merkmale-bericht)
 
-### Aufgabe merkmale-labor
+### Aufgabe satzbau
 
-- Aufgabe: Und dieser Text? „Die Proben werden bei vier Grad gelagert. Man entnimmt sie erst kurz vor der Messung.“
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Passiv – „werden gelagert“ ist Passiv: Wer lagert, bleibt offen.
-  - ✓ Unpersönlicher Satz mit „man“ – „Man entnimmt“ nennt niemanden Bestimmtes.
-  - ✗ Lange Zusammensetzungen aus Fachwörtern – „Proben“, „Grad“ und „Messung“ sind keine langen Zusammensetzungen.
-  - ✗ Nominalstil mit „erfolgt“ – Hier tragen die Verben „lagern“ und „entnehmen“ die Handlung.
-- Lösung: Passiv; Unpersönlicher Satz mit „man“
-- Erklärung: Fachtexte beschreiben oft Vorgänge, ohne zu sagen, wer sie ausführt.
-- Link: [../?via=tutor#merkmale-labor](../?via=tutor#merkmale-labor)
+- Aufgabe: Drei Sätze aus einem Laborheft (ausgedacht): Was ist am Satzbau besonders?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Die Lösung wird zwei Minuten gerührt. – Passiv; Danach gibt man drei Tropfen Essig dazu. – Satz mit „man“; Nun erfolgt die Messung der Temperatur. – Nominalstil
+- Erklärung: Alle drei rücken den Vorgang nach vorn, nicht die Person.
+- Link: [../?via=tutor#satzbau](../?via=tutor#satzbau)
 
 ### Aufgabe fach-netz
 
@@ -214,13 +195,13 @@ Ordne die Fassungen einer Aussage von der Alltagssprache zur Fachsprache.
 
 ### Aufgabe erklaeren
 
-- Aufgabe: 1. Nimm ein Fach, das du kennst (Sport, Musik, Kochen, Computer). Schreib zwei Sätze in Fachsprache. 2. Schreib dasselbe so, dass es jemand ohne Vorwissen versteht. 3. Nenne zwei Merkmale, die du verändert hast.
+- Aufgabe: Dein Opa zeigt dir eine Meldung auf seinem Tablet (ausgedacht): „Vor der Installation des Updates ist eine Datensicherung durchzuführen. Anschließend wird das Endgerät neu gestartet.“ Er schimpft: „Die können kein normales Deutsch!“ Schreib ihm, was er der Reihe nach wissen muss und was du von seinem Vorwurf hältst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Fachsätze enthalten mindestens ein Fachwort und ein Merkmal im Satzbau. Quelle: [/stil/fachsprache/#regel](../../../stil/fachsprache/#regel)
-  - P2 (Inhalt) Die verständliche Fassung sagt dasselbe. Quelle: [/stil/fachsprache/#regel](../../../stil/fachsprache/#regel)
-  - P3 (Inhalt) Ich habe zwei Merkmale benannt, die sich geändert haben. Quelle: [/stil/fachsprache/#regel](../../../stil/fachsprache/#regel)
-  - P4 (Form) Ich habe geprüft, für wen welche Fassung passt.
-- Musterantwort: Zum Beispiel Kochen. Fach: „Die Zwiebeln werden angedünstet, anschließend erfolgt das Ablöschen.“ Verständlich: „Brate die Zwiebeln kurz an und gieße dann etwas Flüssigkeit dazu.“ Verändert: Passiv und Nominalstil sind weg, „Ablöschen“ ist erklärt. Unter Köchinnen ist die erste Fassung genau genug.
+  - P1 (Inhalt) „Datensicherung“: Er soll zuerst eine Kopie seiner Dateien oder Fotos anderswo speichern. Quelle: [/stil/fachsprache/#regel](../../../stil/fachsprache/#regel)
+  - P2 (Inhalt) Reihenfolge: erst sichern, dann Update installieren, dann neu starten. Quelle: [/stil/umformen/#regel](../../../stil/umformen/#regel)
+  - P3 (Inhalt) Neustart: Die Meldung lässt offen, ob Opa oder das Gerät ihn ausführt. Quelle: [/stil/fachsprache/#regel](../../../stil/fachsprache/#regel)
+  - P4 (Inhalt) Vorwurf: Das Deutsch ist nicht falsch. „Endgerät“ passt für alle Geräte, für Opa wäre „Tablet“ verständlicher. Quelle: [/stil/fachsprache/#regel](../../../stil/fachsprache/#regel)
+- Musterantwort: „Opa, speichere zuerst eine Kopie deiner Fotos woanders. Installiere dann das Update. Danach wird das Tablet neu gestartet. Ob es das selbst macht, steht nicht da. Wenn nichts passiert, starte es neu. Falsch ist das Deutsch nicht: ‚Endgerät‘ meint Tablet, Handy und Laptop zugleich. Für dich wäre ‚Tablet‘ aber leichter gewesen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#erklaeren](../?via=tutor#erklaeren)

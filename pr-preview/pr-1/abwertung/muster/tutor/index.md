@@ -47,39 +47,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verallgemeinerung, Klischee, Tiervergleich und Spott erkennen und zwischen Person und Gruppe unterscheiden.
 
-### Die aus der Parallelklasse
+Im letzten Kapitel hast du gesehen, wie „alle“ und „immer“ dich lenken sollen. Richten sich solche Wörter gegen
+Menschen, verletzen sie. Das kennst du vielleicht aus dem Klassenchat oder vom Spielfeldrand. Wenn du weißt, wie
+solche Sätze gebaut sind, kannst du sagen, was an ihnen nicht stimmt, statt nur „Das ist gemein“.
 
-In diesem Kapitel kommen **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor Nebelhorn und
-die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung oft an Herkunft,
-Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen zu
-benachteiligen.
+### Zwei am Ausgang
+
+Nach einem verlorenen Spiel schieben dich am Ausgang zwei aus der Parallelklasse zur Seite. Neben dir sagt jemand:
+„Die aus der Parallelklasse drängeln immer.“
 
 - Aufgabe `einstieg-parallel` (unten)
 
-### So erkennst du Abwertung
+### Vom Vorfall zum Urteil über alle
 
 - **Diskriminierende Sprache**: Sprache, die Menschen abwertet, weil sie zu einer Gruppe gehören.
 
 - **Klischee**: Ein starres Bild von einer Gruppe, das viele ungeprüft weitergeben.
 
-**Muster:** **Verallgemeinerung** (ein Verhalten für alle: „die immer“), **Klischee** (eine Eigenschaft, die alle haben
-sollen: „Chorsänger sind eitel“), **abwertender Vergleich**
-(„benehmen sich wie Gänse“), **Spott über Merkmale**, **verkleinern** („ihr Kleinen mit eurem Meinchen“).
+Der Satz am Ausgang trifft auch die aus der Klasse, die gar nicht dabei waren. Sie werden schlechtgemacht, nur weil
+sie dazugehören. So eine **Verallgemeinerung** macht aus einem Verhalten eines für alle: „die immer“. Ein
+**Klischee** sagt, wie alle angeblich sind: „Chorsänger sind eitel“. Klein machen kann man eine Gruppe auch durch
+einen **abwertenden Vergleich** („benehmen sich wie Gänse“), durch **Spott über Merkmale**, durch ein abwertendes
+Wort oder durch **Verkleinern** („ihr Kleinen mit eurem Meinchen“).
 
-**Merke: Merke: die Probe**
+In diesem Kapitel kommen dafür **erfundene Gruppen** vor: der Fußballverein FC Wolkenkuckucksheim, der Chor
+Nebelhorn und die Zorkianer vom Planeten Zork. So trifft kein Beispiel echte Menschen. Im Leben knüpft Abwertung
+oft an Herkunft, Geschlecht, Behinderung oder Religion an. Das Grundgesetz (Artikel 3) verbietet, Menschen deswegen
+zu benachteiligen.
 
-1. **Person oder Gruppe?** Geht es um eine Tat oder um alle?
-2. **Beschreiben oder werten?** „Er kam zu spät.“ beschreibt. „Typisch für die!“ wertet.
-3. Würdest du es **gern hören**, wenn man so über deine Gruppe redet?
+Heißt das, du darfst nichts mehr kritisieren? Doch. „Ben hat gestern seinen Dienst vergessen.“ ist Kritik an einer
+Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwertung. Im Zweifel hilft auch die Frage, ob du
+es **gern hören** würdest, wenn man so über deine Gruppe redet.
+
+Achte auch darauf, ob ein Satz beschreibt oder wertet: „Er kam zu spät.“ beschreibt, „Typisch für die!“ wertet.
+
+**Merke: Geht es um das, was jemand getan hat, oder darum, wie eine ganze Gruppe angeblich ist?**
 
 ### Übung
 
 - Aufgabe `muster-zuordnen` (unten)
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-„Kritik ist immer Diskriminierung.“ Nein. „Ben hat gestern seinen Dienst vergessen.“ ist Kritik an
-einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwertung.
 
 - Aufgabe `person-oder-gruppe` (unten)
 
@@ -89,22 +95,22 @@ einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwe
 
 ### Aufgabe einstieg-parallel
 
-- Aufgabe: Nach einem verlorenen Spiel sagt jemand: „Die aus der Parallelklasse drängeln immer.“ Was ist das Problem?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Was behauptet der Satz, das du nicht gesehen hast?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus einem Vorfall wird ein Urteil über alle. – „immer“ und „die“ machen aus einzelnen Menschen eine starre Gruppe.
-  - ✗ Man darf über ein verlorenes Spiel nicht reden. – Über das Spiel darf man sprechen.
-  - ✗ Der Satz nennt das Ergebnis des Spiels nicht. – Das Ergebnis fehlt, aber das ist nicht das Problem.
-- Lösung: Aus einem Vorfall wird ein Urteil über alle.
-- Erklärung: Wer alle meint, trifft auch die, die gar nichts getan haben.
+  - ✓ Dass die ganze Klasse drängelt. – Gesehen hast du zwei, der Satz meint alle.
+  - ✗ Dass am Ausgang geschoben wurde. – Genau das hast du erlebt.
+  - ✓ Dass es jedes Mal so ist. – Gesehen hast du nur heute.
+- Lösung: Dass die ganze Klasse drängelt.; Dass es jedes Mal so ist.
+- Erklärung: Aus zwei an einem Tag werden alle für immer.
 - Link: [../?via=tutor#einstieg-parallel](../?via=tutor#einstieg-parallel)
 
 ### Aufgabe muster-zuordnen
 
-- Aufgabe: Neue Sätze: Welches Muster steckt darin? Einer ist keine Abwertung.
+- Aufgabe: Welches Muster? Ein Satz ist keine Abwertung.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Wer im Chor Nebelhorn singt, kommt sowieso nie pünktlich.“ – Verallgemeinerung; „Zorkianer können nicht tanzen, das wissen doch alle.“ – Klischee; „Da watschelt der FC Wolkenkuckucksheim wie eine Entenfamilie aufs Feld.“ – abwertender Tiervergleich; „Ach, unsere niedlichen Möchtegern-Sängerlein!“ – Verkleinern; „Mit drei Augen braucht ihr wohl drei Brillen, haha!“ – Spott über ein Merkmal; „Der Chor Nebelhorn hat gestern zu spät angefangen.“ – keine Abwertung
-- Erklärung: Der letzte Satz beschreibt eine Tat zu einer Zeit. Die anderen schreiben einer Gruppe etwas zu oder machen sie klein.
+- Erklärung: Verallgemeinerung trifft ein Verhalten, Klischee, was alle angeblich können.
 - Link: [../?via=tutor#muster-zuordnen](../?via=tutor#muster-zuordnen)
 
 ### Aufgabe person-oder-gruppe
@@ -112,12 +118,12 @@ einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwe
 - Aufgabe: Welche Sätze kritisieren nur eine Tat und werten keine Gruppe ab?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Kim hat die Abgabefrist gestern verpasst.“ – Eine Person, eine Tat, ohne Wertung der Person.
+  - ✓ „Kim hat die Abgabefrist gestern verpasst.“ – Eine Person, eine Tat.
   - ✗ „Die Leute aus dem Nachbarort kommen eh nie pünktlich.“ – „die Leute“ und „nie“: Das trifft eine ganze Gruppe.
   - ✓ „In der Gruppe B hat gestern niemand den Müll rausgebracht.“ – Es geht um eine Tat an einem Tag, die man prüfen kann.
   - ✗ „Typisch Zorkianer: nie zuhören.“ – „Typisch“ macht aus einer Vermutung eine Eigenschaft der Gruppe.
 - Lösung: „Kim hat die Abgabefrist gestern verpasst.“; „In der Gruppe B hat gestern niemand den Müll rausgebracht.“
-- Erklärung: Entscheidend sind Zeitbezug, Tat und ob eine Eigenschaft für alle behauptet wird.
+- Erklärung: Entscheidend: Zeit, Tat, und ob etwas für alle behauptet wird.
 - Link: [../?via=tutor#person-oder-gruppe](../?via=tutor#person-oder-gruppe)
 
 ### Aufgabe stufen-ordnen
@@ -125,7 +131,7 @@ einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwe
 - Aufgabe: Ordne von sachlich (oben) zu abwertend (unten).
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. „Eine Person aus dem Chor Nebelhorn hat gestern den Einsatz verpasst.“, 2. „Die vom Chor Nebelhorn haben gestern schief gesungen.“, 3. „Die vom Chor Nebelhorn singen immer schief.“, 4. „Die vom Chor Nebelhorn sind alle Jaulbojen.“
-- Erklärung: Von einer Tat einer Person über alle an einem Tag bis zu „immer“ und zum abwertenden Wort.
+- Erklärung: Eine Person, alle heute, alle immer, abwertendes Wort.
 - Link: [../?via=tutor#stufen-ordnen](../?via=tutor#stufen-ordnen)
 
 ### Aufgabe klischee-probe
@@ -133,8 +139,8 @@ einer Tat. Erst wenn daraus „Die sind alle unzuverlässig“ wird, ist es Abwe
 - Aufgabe: Schwer: Welcher Satz legt Menschen auf ein starres Bild fest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Von Zork? Dann kochst du sicher wunderbar!“ – Auch ohne „alle“: Aus der Herkunft wird eine Eigenschaft geschlossen. Ein nettes Klischee bleibt eines.
   - ✗ „Deine Suppe war gestern richtig gut, Zorx!“ – Das lobt eine Person für eine Tat.
+  - ✓ „Von Zork? Dann kochst du sicher wunderbar!“ – Aus der Herkunft wird eine Eigenschaft. Auch ein nettes Klischee ist eines.
   - ✗ „Alle am Tisch haben heute ihre Suppe aufgegessen.“ – „alle am Tisch“ beschreibt, was heute geschah, und schreibt keiner Gruppe eine Eigenschaft zu.
 - Lösung: „Von Zork? Dann kochst du sicher wunderbar!“
 - Erklärung: Positive Klischees legen Menschen auch fest.

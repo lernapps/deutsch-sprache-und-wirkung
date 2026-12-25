@@ -26,11 +26,11 @@ Hilf dem Kind, die Probe selbst zu machen, statt die Antwort zu nennen. Nimm kei
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=einstieg-brot`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=einstieg-nachricht`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/dialekt/merkmale/?via=tutor#einstieg-brot`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/dialekt/merkmale/?via=tutor#einstieg-nachricht`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -45,102 +45,106 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Woran erkennst du einen Dialekt?“
 
-Merkmale von Dialekten in Wörtern, Lauten und Grammatik mit der Standardsprache vergleichen.
+An zwei Nachrichten Unterschiede in Wörtern, Lauten und Grammatik entdecken und erklären.
 
-### Beim Bäcker
+Alltagssprache, das weißt du, ist die Sprache unter Freunden. Sie klingt aber nicht überall gleich. Kommt jemand
+neu in deine Klasse und „redet irgendwie anders“, kannst du genau sagen, was anders ist, statt nur zu staunen.
 
-- Aufgabe `einstieg-brot` (unten)
+### Zweimal dieselbe Nachricht
 
-### Drei Arten von Merkmalen
+**Beispiel: Zwei Verwandte berichten (ausgedacht)**
+
+**Aus Freiburg:** „Die Anna ist eine Stunde vor dem Laden gestanden und hat Weckle geholt.“
+
+**Aus Hamburg:** „Anna hat eine Stunde vor dem Laden gestanden und hat Brötchen geholt.“
+
+- Aufgabe `einstieg-nachricht` (unten)
+
+### Wort, Laut, Grammatik
 
 - **Dialekt**: Eine Sprachform einer Region mit eigenen Wörtern, Lauten und Grammatik.
 
 - **Standardsprache**: Die Form, die man überall versteht, zum Beispiel in Nachrichten und in Aufsätzen.
 
-**Wörter** unterscheiden sich: „Semmel“ (vor allem Bayern), „Schrippe“ (Berlin), „Weck“ oder „Weckle“
-(Südwesten), „Rundstück“ (Hamburg, heute selten). Quelle:
-[Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/brotchen/).
+In den Nachrichten stecken zwei Arten von Unterschieden. „Weckle“ ist ein anderes **Wort**: Im Südwesten sagt man
+„Weck“ oder „Weckle“, vor allem in Bayern „Semmel“, in Berlin „Schrippe“
+([Atlas zur deutschen Alltagssprache](https://www.atlas-alltagssprache.de/brotchen/)). „Die Anna“ und „ist
+gestanden“ sind **Grammatik**, also ein anderer Bau. Von der Mitte Deutschlands nach Süden steht in der
+Alltagssprache oft der Artikel vor Vornamen ([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)). Bei
+„stehen“ sagt man im Süden „ich bin gestanden“, im Norden „ich habe gestanden“, und
+[beides ist Standard](https://www.atlas-alltagssprache.de/hilfsverb/). Regional heißt also nicht falsch.
 
-**Laute** unterscheiden sich: Im Niederdeutschen im Norden sagt man „Water“, „Appel“ und „maken“ statt „Wasser“,
-„Apfel“ und „machen“. Niederdeutsch ist nach der
+Eine dritte Art fehlt in den Nachrichten: der **Laut**. Im Niederdeutschen im Norden sagt man „Water“, „Appel“,
+„maken“ und „Dag“ statt „Wasser“, „Apfel“, „machen“ und „Tag“. Das Wort ist dasselbe, nur sein Klang ist anders.
+Niederdeutsch gilt nach der
 [Europäischen Charta](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Charta_der_Regional-_oder_Minderheitensprachen)
-der Regional- oder Minderheitensprachen eine **Regionalsprache**.
+als **Regionalsprache**, viele nennen es auch Dialekt.
 
-Niederdeutsch gilt rechtlich als Sprache der Region, viele nennen es auch einen Dialekt. An seinen Lauten sieht man
-gut, wie sich Dialekte unterscheiden.
+Die Nachricht aus Freiburg ist deshalb noch kein Dialekt: Sie hat keine eigenen Laute. Sie ist **regional
+gefärbt**. Und ein Dialekt ist kein misslungenes Standarddeutsch, er hat eigene Regeln.
 
-**Grammatik** unterscheidet sich: Von der Mitte Deutschlands nach Süden steht in der Alltagssprache oft der
-Artikel vor Vornamen: „**der** Simon“, „**die** Anna“
-([Atlas](https://www.atlas-alltagssprache.de/artikelvorname/)).
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-„Dialekt ist schlechtes Deutsch.“ Nein. Dialekte haben eigene Regeln und sind keine Fehler. In einem
-Aufsatz nimmst du trotzdem die Standardsprache, weil alle sie verstehen.
+**Merke: Frag bei jedem Unterschied: anderes Wort, anderer Klang oder anderer Bau?**
 
 ### Übung
 
 - Aufgabe `woerter-region` (unten)
 
-- Aufgabe `laute-standard` (unten)
-
 - Aufgabe `merkmale-satz` (unten)
 
-- Aufgabe `art-neu` (unten)
+- Aufgabe `was-anders` (unten)
 
-### Aufgabe einstieg-brot
+- Aufgabe `dag-tag` (unten)
 
-- Aufgabe: In Berlin fragt jemand nach einer „Schrippe“. Was bekommt die Person?
-- Antwortformat: eine Antwort wählen
+### Aufgabe einstieg-nachricht
+
+- Aufgabe: Wo ist nicht einfach ein Wort für eine Sache ausgetauscht, sondern der Satz anders gebaut?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Brötchen. – „Schrippe“ sagt man vor allem in Berlin für ein längliches Brötchen.
-  - ✗ Eine Scheibe Brot. – Gemeint ist ein kleines Gebäck, keine Scheibe.
-  - ✗ Ein Stück Kuchen. – Die Schrippe ist nicht süß.
-- Lösung: Ein Brötchen.
-- Erklärung: Dasselbe Gebäck hat je nach Region verschiedene Namen.
-- Link: [../?via=tutor#einstieg-brot](../?via=tutor#einstieg-brot)
+  - ✓ „Die Anna“ statt „Anna“ – Die Sache bleibt gleich, aber vor dem Namen steht ein Artikel.
+  - ✓ „ist gestanden“ statt „hat gestanden“ – Dasselbe Verb, die Vergangenheit wird mit einem anderen Hilfsverb gebildet.
+  - ✗ „Weckle“ statt „Brötchen“ – Hier steht ein anderes Wort für dasselbe Gebäck.
+  - ✗ „eine Stunde“ – Das ist in beiden Nachrichten gleich.
+- Lösung: „Die Anna“ statt „Anna“; „ist gestanden“ statt „hat gestanden“
+- Erklärung: Die beiden Nachrichten unterscheiden sich nicht nur in einem Wort.
+- Link: [../?via=tutor#einstieg-nachricht](../?via=tutor#einstieg-nachricht)
 
 ### Aufgabe woerter-region
 
-- Aufgabe: Wo sagt man vor allem was?
+- Aufgabe: Vier Nachrichten ohne Absender. Woher kommt jede vermutlich?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Semmel – Bayern; Schrippe – Berlin; Weckle – Südwesten (Baden, Schwaben); Rundstück – Hamburg
-- Erklärung: Die Gebiete sind Schwerpunkte, keine festen Grenzen.
+- Lösung: „Die Semmeln sind aus.“ – Bayern; „Ich hol noch Schrippen.“ – Berlin; „Bringst du Weckle mit?“ – Südwesten; „Wi maakt Appelmoos.“ – Norden
+- Erklärung: Wörter und Laute geben Hinweise. Die Gebiete sind Schwerpunkte, keine festen Grenzen.
 - Link: [../?via=tutor#woerter-region](../?via=tutor#woerter-region)
-
-### Aufgabe laute-standard
-
-- Aufgabe: Niederdeutsch und Standardsprache: Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Water – Wasser; Appel – Apfel; maken – machen
-- Erklärung: Nur die Laute sind anders: t statt ss, pp statt pf, k statt ch.
-- Link: [../?via=tutor#laute-standard](../?via=tutor#laute-standard)
 
 ### Aufgabe merkmale-satz
 
-- Aufgabe: Welche regionalen Merkmale hat der Satz „Die Anna hat beim Bäcker drei Weckle geholt“?
+- Aufgabe: Was ist an diesem Satz regional? „Der Jonas ist am Samstag am Markt gestanden und hat Erdäpfel verkauft.“
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Artikel vor dem Vornamen – „die Anna“ ist vor allem in der Mitte und im Süden üblich.
-  - ✓ Ein regionales Wort – „Weckle“ steht für Brötchen, im Südwesten.
-  - ✗ Ein anderer Laut wie in „Water“ – Im Satz steht keine solche Lautform.
-  - ✗ Eine regionale Verbform – „hat geholt“ ist überall üblich.
-- Lösung: Ein Artikel vor dem Vornamen; Ein regionales Wort
-- Erklärung: Ein Wort und die Grammatik können regional sein, auch wenn alles andere Standard ist.
+  - ✓ „Der Jonas“ – Grammatik: Der Artikel vor dem Vornamen ist vor allem in der Mitte und im Süden üblich.
+  - ✓ „ist gestanden“ – Grammatik: Im Süden bildet man das Perfekt von „stehen“ mit „sein“.
+  - ✓ „Erdäpfel“ – Wort: So heißen Kartoffeln vor allem in Österreich und Teilen Bayerns.
+  - ✗ „Samstag“ – „Samstag“ sagt man in den meisten Regionen. Eher im Norden und Osten hört man auch „Sonnabend“.
+- Lösung: „Der Jonas“; „ist gestanden“; „Erdäpfel“
+- Erklärung: Die Stellen liegen auf zwei Ebenen: Wort und Grammatik. Ein anderer Laut kommt nicht vor.
 - Link: [../?via=tutor#merkmale-satz](../?via=tutor#merkmale-satz)
 
-### Aufgabe art-neu
+### Aufgabe was-anders
 
-- Aufgabe: Neue Fälle: Bei welchen Paaren liegt der Unterschied im Laut?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Was genau ist jeweils anders? Ordne die Erklärung zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Kopp“ und „Kopf“ – Dasselbe Wort, am Ende anders gesprochen; „Kartoffel“ und „Erdapfel“ – Zwei verschiedene Wörter für eine Sache; „ich habe gesessen“ und „ich bin gesessen“ – Die Vergangenheit wird anders gebaut
+- Erklärung: Klingt nur ein Laut anders, bleibt es dasselbe Wort.
+- Link: [../?via=tutor#was-anders](../?via=tutor#was-anders)
+
+### Aufgabe dag-tag
+
+- Aufgabe: Ein Freund sagt: „‚Dag‘ und ‚Tag‘ sind zwei verschiedene Wörter, so wie ‚Weckle‘ und ‚Brötchen‘.“ Was stimmt?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Dag“ und „Tag“ – Dasselbe Wort, anderer Anfangslaut.
-  - ✗ „Sonnabend“ und „Samstag“ – Zwei verschiedene Wörter.
-  - ✗ „größer wie“ und „größer als“ – Das ist Grammatik: der Bau des Vergleichs.
-  - ✓ „Kopp“ und „Kopf“ – Dasselbe Wort mit anderen Lauten.
-  - ✗ „wegen dem“ und „wegen des“ – Sieht ähnlich aus, ist aber Grammatik: ein anderer Fall.
-  - ✗ „Erdapfel“ und „Kartoffel“ – Zwei verschiedene Wörter für dieselbe Sache.
-  - ✓ „Schipp“ und „Schiff“ – „pp“ statt „ff“.
-- Lösung: „Dag“ und „Tag“; „Kopp“ und „Kopf“; „Schipp“ und „Schiff“
-- Erklärung: Frag: Ist es dasselbe Wort mit anderem Klang, ein anderes Wort oder ein anderer Bau?
-- Link: [../?via=tutor#art-neu](../?via=tutor#art-neu)
+  - ✓ „Dag“ ist dasselbe Wort wie „Tag“ mit anderen Lauten, „Weckle“ ist ein anderes Wort. – Bei „Dag“ erkennst du „Tag“ noch Laut für Laut, bei „Weckle“ hilft dir „Brötchen“ nicht.
+  - ✗ Beide Paare sind dasselbe Wort, nur verschieden ausgesprochen. – Aus den Lauten von „Brötchen“ wird nicht „Weckle“.
+  - ✗ „Dag“ ist ein Schreibfehler, „Weckle“ ein richtiges Wort. – „Dag“ ist die niederdeutsche Form, kein Fehler.
+- Lösung: „Dag“ ist dasselbe Wort wie „Tag“ mit anderen Lauten, „Weckle“ ist ein anderes Wort.
+- Erklärung: Entscheidend ist, ob derselbe Wortkörper anders klingt.
+- Link: [../?via=tutor#dag-tag](../?via=tutor#dag-tag)

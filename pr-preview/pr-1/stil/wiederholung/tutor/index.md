@@ -45,8 +45,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/nominalisierung-grossschreiben/
 
-**Großschreibung von Nominalisierungen:** Ich kann Verben und Adjektive, die als Nomen gebraucht werden, erkennen
-und großschreiben.
+Beim Dialekt hast du gesehen: Wie du etwas sagst, hängt davon ab, wem du es sagst und wozu. Auch in der
+Standardsprache hast du diese Wahl. Ein Zettel in der Sporthalle, ein Protokoll oder ein Arztbericht klingen
+anders als du beim Erzählen. In diesem Kapitel findest du heraus, woran das liegt, damit du solche Texte
+verstehst und selbst passend schreibst.
 
-Aus „ankommen“ wird „das **A**nkommen“, aus „schön“ wird „das **S**chöne“. Du erkennst es oft an einem Artikel
-(das, ein) oder an „beim“, „zum“: „beim **L**esen“, „zum **L**ernen“.
+Dabei werden oft aus Verben Nomen, und die schreibt man groß: Aus „ankommen“ wird „das **A**nkommen“, aus
+„schön“ wird „das **S**chöne“. Du erkennst das oft an einem Artikel (das, ein) oder an „beim“ und „zum“:
+„beim **L**esen“, „zum **L**ernen“.

@@ -45,34 +45,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Sätze, die lenken“
 
-Suggestivfragen, Verallgemeinerungen und Schlagwörter erkennen und sachlich formulieren.
+Entdecken, wie eine Frage die Antwort vorgibt, Verallgemeinerungen prüfen und vor einer Abstimmung sachlich urteilen.
 
-### Wollen Sie wirklich …?
+Ein einzelnes Wort kann eine Sache färben. Ein ganzer Satz kann noch mehr: dir eine Antwort in den Mund legen, etwa
+wenn du im Klassenrat abstimmen sollst.
+
+### Sag mal Nein
+
+**Beispiel: Zwei Fragen zum selben Vorschlag (ausgedacht)**
+
+**Mia:** „Sollen wir neue Bänke für den Pausenhof beantragen?“
+
+**Ben:** „Wollt ihr etwa weiter wie alle anderen auf dem kalten Boden hocken?“
 
 - Aufgabe `einstieg-frage` (unten)
 
-### Vier Mittel
+### Wie ein Satz schiebt
 
 - **Suggestivfrage**: Eine Frage, die eine bestimmte Antwort vorgibt.
 
-- **Verallgemeinerung**: Aus einzelnen Fällen wird „alle“, „immer“ oder „niemand“.
+- **Verallgemeinerung**: Eine Aussage über „alle“, „immer“ oder „niemand“, die aus wenigen Fällen oder gar keinen folgt.
 
-Dazu kommen **Beschönigung** (Euphemismus, „passt die Preise an“) und **Schlagwort** („Zukunft“). Wie ein Kommentar
-will ein Satz mit diesen Mitteln, dass du etwas meinst.
+Bens Satz schiebt doppelt. Als **Suggestivfrage** beschreibt er das Nein so unangenehm, dass du Ja sagen sollst.
+Und „wie alle anderen“ ist eine **Verallgemeinerung**: Wer genau sitzt auf dem Boden, und wie oft? Auch
+Beschönigungen und Schlagwörter lenken, aber eine Suggestivfrage schiebt **zwei Stufen** weit, die anderen Mittel
+eine, weil sie dir die Antwort gleich mitliefert. Nicht jede Frage ohne Antwortwunsch ist gleich schlimm:
+„Wer mag schon Regen?“ ist rhetorisch. Suggestiv wird es, wenn dir so eine Entscheidung untergeschoben wird.
 
-**Wie stark?** Jedes Mittel schiebt den Satz ein Stück, die **Suggestivfrage zwei Stücke**, weil sie dir die Antwort
-vorgibt.
-
-Eine **rhetorische Frage** will keine Antwort. **Suggestiv** ist sie, wenn sie dir eine Meinung unterschiebt wie
-„Wer will schon ewig im Beton leben?“.
-
-**Entlarven:** Was wird mir in den Mund gelegt? **Wer genau** sind „alle“? Was **heißt** das Wort? Was
-**passiert wirklich**?
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-Nicht jede Frage ist suggestiv. „Wann beginnt der Kiosk?“ fragt offen. Suggestiv ist sie erst, wenn die
-Antwort schon darin steckt.
+**Merke: Frag, was du glauben sollst und was du wirklich weißt.**
 
 ### Übung
 
@@ -84,20 +84,20 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu be
 
 - Aufgabe `flugblatt` (unten)
 
-### Jetzt sachlich
+### Vor der Abstimmung
 
 - Aufgabe `sachlich-schreiben` (unten)
 
 ### Aufgabe einstieg-frage
 
-- Aufgabe: Was tut diese Frage: „Wollen Sie wirklich, dass unsere Stadt im Müll versinkt?“
+- Aufgabe: Antworte beiden in Gedanken mit „Nein“. Bei wem fühlt sich das seltsam an, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie legt dir die Antwort „Nein“ in den Mund. – Eine Suggestivfrage lässt nur eine Antwort angenehm erscheinen.
-  - ✗ Sie fragt offen, was du über die Stadt denkst. – Offen wäre: „Wie finden Sie die Sauberkeit in der Stadt?“
-  - ✗ Sie informiert dich, wie viel Müll anfällt. – Eine Menge wird nicht genannt.
-- Lösung: Sie legt dir die Antwort „Nein“ in den Mund.
-- Erklärung: Frag dich: Welche Antwort soll ich geben?
+  - ✗ Bei Mia, weil sie genau nach einer Entscheidung fragt. – Hier kannst du ruhig Nein sagen: Dann gibt es keinen Antrag.
+  - ✓ Bei Ben, weil ein Nein klingt, als wolltest du auf dem Boden sitzen. – Ben hat die Antwort schon in die Frage gepackt.
+  - ✗ Bei beiden gleich, weil beide etwas mit Bänken wollen. – Nur eine Frage beschreibt, was ein Nein angeblich bedeutet.
+- Lösung: Bei Ben, weil ein Nein klingt, als wolltest du auf dem Boden sitzen.
+- Erklärung: Nur eine Frage lässt dir die Wahl.
 - Link: [../?via=tutor#einstieg-frage](../?via=tutor#einstieg-frage)
 
 ### Aufgabe beeinflussen-einordnen
@@ -156,32 +156,30 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu be
   - Nr. 15: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Alle Eltern sind längst dafür. Wollen Sie wirklich, dass Ihr Kind am Handy klebt?“ 2. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Wollen Sie wirklich, dass Ihr Kind am Handy klebt?“ 3. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“ 4. „Die Schule führt am Montag ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“ → Lösung: 1. „Die Schule führt am Montag ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Wollen Sie wirklich, dass Ihr Kind am Handy klebt?“: Stufe 4 von 5, näher an „beeinflussen“ 4. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Alle Eltern sind längst dafür. Wollen Sie wirklich, dass Ihr Kind am Handy klebt?“: Stufe 5 von 5, ganz bei „beeinflussen“
   - Nr. 16: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Die Schule führt am Montag ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“ 2. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“ 3. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Wollen Sie wirklich, dass Ihr Kind am Handy klebt?“ 4. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Alle Eltern sind längst dafür. Ausnahmen gibt es für den Unterricht.“ → Lösung: 1. „Die Schule führt am Montag ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Ausnahmen gibt es für den Unterricht.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Alle Eltern sind längst dafür. Ausnahmen gibt es für den Unterricht.“: Stufe 3 von 5, in der Mitte 4. „Die Schule führt für mehr Freiheit im Kopf ein Handyverbot ein. Die Handys bleiben bis Schulschluss aus. Wollen Sie wirklich, dass Ihr Kind am Handy klebt?“: Stufe 4 von 5, näher an „beeinflussen“
   - Nr. 17: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Die Stadt macht aus dem Parkplatz eine Wiese mit zehn Bänken. Der Umbau beginnt im Mai. Wer will schon ewig im Beton leben?“ 2. „Die Stadt macht aus dem Parkplatz eine Wiese, eine Oase der Zukunft. Alle wollen das schon lange. Wer will schon ewig im Beton leben?“ 3. „Die Stadt macht aus dem Parkplatz eine Wiese mit zehn Bänken. Der Umbau beginnt im Mai. Die Kosten stehen noch nicht fest.“ 4. „Die Stadt macht aus dem Parkplatz eine Wiese, eine Oase der Zukunft. Der Umbau beginnt im Mai. Die Kosten stehen noch nicht fest.“ → Lösung: 1. „Die Stadt macht aus dem Parkplatz eine Wiese mit zehn Bänken. Der Umbau beginnt im Mai. Die Kosten stehen noch nicht fest.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Stadt macht aus dem Parkplatz eine Wiese, eine Oase der Zukunft. Der Umbau beginnt im Mai. Die Kosten stehen noch nicht fest.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Stadt macht aus dem Parkplatz eine Wiese mit zehn Bänken. Der Umbau beginnt im Mai. Wer will schon ewig im Beton leben?“: Stufe 3 von 5, in der Mitte 4. „Die Stadt macht aus dem Parkplatz eine Wiese, eine Oase der Zukunft. Alle wollen das schon lange. Wer will schon ewig im Beton leben?“: Stufe 5 von 5, ganz bei „beeinflussen“
-  - Nr. 18: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Der Kiosk passt ab Mai seine Preise an. Jeder vernünftige Mensch findet das gut. Wollen Sie etwa, dass der Kiosk schließt?“ 2. „Der Kiosk passt ab Mai seine Preise an. Jeder vernünftige Mensch findet das gut. Öffnungszeiten und Angebot bleiben gleich.“ 3. „Der Kiosk erhöht ab Mai die Preise. Eine Kugel Eis kostet dann 20 Cent mehr. Öffnungszeiten und Angebot bleiben gleich.“ 4. „Der Kiosk erhöht ab Mai die Preise. Jeder vernünftige Mensch findet das gut. Öffnungszeiten und Angebot bleiben gleich.“ → Lösung: 1. „Der Kiosk erhöht ab Mai die Preise. Eine Kugel Eis kostet dann 20 Cent mehr. Öffnungszeiten und Angebot bleiben gleich.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Der Kiosk erhöht ab Mai die Preise. Jeder vernünftige Mensch findet das gut. Öffnungszeiten und Angebot bleiben gleich.“: Stufe 2 von 5, näher an „informieren“ 3. „Der Kiosk passt ab Mai seine Preise an. Jeder vernünftige Mensch findet das gut. Öffnungszeiten und Angebot bleiben gleich.“: Stufe 3 von 5, in der Mitte 4. „Der Kiosk passt ab Mai seine Preise an. Jeder vernünftige Mensch findet das gut. Wollen Sie etwa, dass der Kiosk schließt?“: Stufe 5 von 5, ganz bei „beeinflussen“
-- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe flugblatt
 
-- Aufgabe: Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollen Sie, dass unsere Kinder im Matsch spielen? Stimmen Sie am Sonntag für die Zukunft!“ Welche Mittel stecken darin?
+- Aufgabe: Ein Flugblatt: „Alle wissen: Unser Sportplatz ist in Gefahr! Wollt ihr, dass wir im Matsch spielen? Stimmt für die Zukunft!“ Welche Mittel stecken darin?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Verallgemeinerung – „Alle wissen“: Wer sind alle?
-  - ✓ Suggestivfrage – „Wollen Sie, dass … im Matsch spielen?“ legt „Nein“ in den Mund.
-  - ✓ Schlagwort – „Zukunft“ sagt nicht, was geschieht.
-  - ✗ Beschönigung – Kein Wort lässt etwas Unangenehmes harmloser klingen, im Gegenteil: Es wird dramatisiert.
-  - ✗ Sachliche Zahlen – Es werden keine Zahlen genannt.
+  - ✗ Beschönigung – Nichts wird verharmlost, eher im Gegenteil.
+  - ✓ Suggestivfrage – Ein Nein klänge wie: Ja, spielt im Matsch.
+  - ✓ Schlagwort – „Zukunft“ sagt nicht, was geschehen soll.
 - Lösung: Verallgemeinerung; Suggestivfrage; Schlagwort
-- Erklärung: Ein informierender Text würde sagen, was am Sonntag zur Abstimmung steht.
+- Erklärung: Informierend wäre: was zur Abstimmung steht.
 - Link: [../?via=tutor#flugblatt](../?via=tutor#flugblatt)
 
 ### Aufgabe sachlich-schreiben
 
-- Aufgabe: Schreib den Text des Flugblatts von oben so um, dass er nur informiert. Du darfst Angaben erfinden, die ein informierender Text braucht. Nenne zu jedem Mittel, das du entfernt hast, warum.
+- Aufgabe: Am Dienstag stimmt deine Schule über die Bücherei ab. Alles ausgedacht. **Flugblatt:** „Jeder weiß: Unsere Bücherei steht vor dem Aus! Wollt ihr etwa, dass Lesen bei uns keine Zukunft hat? Wir optimieren die Öffnungszeiten. Stimmt mit Ja!“ **Protokoll des Schülerrats:** Bisher ist die Bücherei an fünf Tagen bis 13 Uhr offen. Vorschlag: nur noch drei Tage, dafür bis 16 Uhr. Bei Nein bleibt alles wie bisher. Befragt wurden 38 von 400, 30 davon wollen längere Zeiten. Dein Mitschüler Toni schreibt: „Muss ich mit Ja stimmen, sonst macht die Bücherei zu?“ Antworte Toni in vier bis sechs Sätzen, ohne selbst zu drängen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Fassung enthält keine Suggestivfrage. Quelle: [/beeinflussen/saetze/#regel](../../../beeinflussen/saetze/#regel)
-  - P2 (Inhalt) Ich habe „alle“ und „Zukunft“ entfernt oder genau gesagt, was gemeint ist. Quelle: [/beeinflussen/saetze/#regel](../../../beeinflussen/saetze/#regel)
-  - P3 (Inhalt) Meine Fassung sagt, wer was wann entscheidet. Quelle: [/beeinflussen/saetze/#regel](../../../beeinflussen/saetze/#regel)
-  - P4 (Form) Ich habe zu jedem entfernten Mittel begründet, warum.
-- Musterantwort: Zum Beispiel: „Am Sonntag stimmt die Gemeinde darüber ab, ob der Sportplatz für 40 000 Euro neu befestigt wird. Heute ist er bei Regen matschig.“ Entfernt: „Alle wissen“ (Verallgemeinerung), die Suggestivfrage und das Schlagwort „Zukunft“.
+  - P1 (Inhalt) Bei Nein schließt nichts. „Wollt ihr etwa …“ unterstellt das nur. Quelle: [/beeinflussen/saetze/#regel](../../../beeinflussen/saetze/#regel)
+  - P2 (Inhalt) Hinter „optimieren“ steckt: drei statt fünf Tage, dafür bis 16 statt 13 Uhr. Quelle: [/beeinflussen/woerter/#regel](../../../beeinflussen/woerter/#regel)
+  - P3 (Inhalt) Nicht „jeder“: Nur 38 von 400 wurden gefragt. Quelle: [/beeinflussen/saetze/#regel](../../../beeinflussen/saetze/#regel)
+  - P4 (Inhalt) Der Vorschlag kann trotzdem gut sein: längere Nachmittage gegen zwei Tage weniger. Quelle: [/beeinflussen/saetze/#regel](../../../beeinflussen/saetze/#regel)
+- Musterantwort: „Nein, Toni, die Bücherei macht nicht zu: Bei Nein bleibt alles wie bisher. Beim Ja wäre sie nur noch drei statt fünf Tage offen, dafür bis 16 statt 13 Uhr. Dass jeder das will, stimmt nicht, nur 38 von 400 wurden gefragt. Überleg, was dir wichtiger ist: nachmittags hinzugehen oder an mehr Tagen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sachlich-schreiben](../?via=tutor#sachlich-schreiben)

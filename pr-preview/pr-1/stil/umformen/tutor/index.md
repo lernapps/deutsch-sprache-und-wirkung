@@ -47,62 +47,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sätze vom Verbalstil in den Nominalstil und zurück umformen, ohne den Sinn zu ändern.
 
-### Zweimal dasselbe
+Du erkennst jetzt, wo die Handlung steckt. Nun verschiebst du sie selbst: Einen steifen Satz aus einem Bericht
+erzählst du verständlich nach, und für ein Protokoll machst du deinen Satz knapp. Dabei darf sich nicht ändern,
+was passiert ist.
 
-Du liest in einem Bericht: „Nach der Ankunft des Zuges erfolgte seine Reinigung.“
+### Ein Satz aus einem Bericht
+
+„Nach der Ankunft des Zuges erfolgte seine Reinigung.“
 
 - Aufgabe `einstieg-raten` (unten)
 
-### So formst du um
+### Was beim Umformen wandert
 
-Ein Wort **trägt die Handlung**, wenn es sagt, was geschieht. Das kann ein Verb sein („der Zug **kommt an**“)
-oder ein Nomen („die **Ankunft** des Zuges“).
+Im Bericht stecken zwei Ereignisse in zwei Nomen: „**Ankunft**“ und „**Reinigung**“. Erzählst du sie, wird aus
+jedem wieder ein Verb: „ankommen“ und „reinigen“. Oft endet so ein Nomen auf **‑ung**, manchmal ist es das Verb
+selbst (das Eintreffen) oder ein anderes Wort (die Ankunft).
 
-Im **Verbalstil** tragen Verben die Handlung, im **Nominalstil** Nomen. Hier formst du von einem in den anderen
-um.
+Auch das Wort für die Zeit wechselt, aber nicht sein Sinn: Aus der Präposition **nach** wird die Konjunktion
+**nachdem**, aus **vor** wird **bevor**, **während** bleibt „während“.
 
-Wie wird aus dem Verbalstil der Nominalstil?:
-- Verbalstil | Nominalstil
-- Verb: das Flugzeug **landet** | Nomen: die **Landung** des Flugzeugs
-- Konjunktion **nachdem** | Präposition **nach** (nach **der** Landung)
-- Konjunktion **bevor** | Präposition **vor** (vor **der** Landung)
-- Konjunktion **während** | Präposition **während** (während **der** Landung, mit Genitiv)
-- der Techniker **prüft** es | seine **Prüfung** durch den Techniker
+Schwieriger sind die Rollen. „des Zuges“ steht im Genitiv (wessen Ankunft?): Der Zug kommt selbst an. „**seine**
+Reinigung“ meint dagegen: Jemand reinigt ihn. Bei Verben mit Objekt (reinigen: wen oder was?) nennt also der
+Genitiv oder „sein, ihr“ oft, wen es trifft. Wer handelt, steht dann nach **durch**: „der Techniker prüft das
+Flugzeug“ wird zu „die Prüfung des Flugzeugs **durch den Techniker**“.
 
-**Aus dem Verb wird ein Nomen:** oft mit **‑ung** (prüfen, Prüfung), manchmal als das Verb selbst (eintreffen,
-das Eintreffen) oder als ein anderes Wort (ankommen, Ankunft).
+„**erfolgte**“ sagt selbst nichts, es gibt dem Satz nur ein Verb. Zurück geht alles umgekehrt: Wer nach „durch“
+stand, wird wieder zum Subjekt.
 
-**Wer steht im Genitiv (wessen?)** Das hängt vom Verb ab:
-
-- Ohne Objekt (landen, ankommen): Wer etwas tut, steht im Genitiv. „das Flugzeug landet“, „die Landung
-  **des Flugzeugs**“.
-- Mit Objekt (prüfen wen oder was?): Im Genitiv oder als **sein, ihr** steht, wen es trifft. Wer handelt, steht
-  nach **durch**. „der Techniker prüft das Flugzeug“, „die Prüfung **des Flugzeugs durch den Techniker**“.
-
-Im Nominalstil steht oft **erfolgte**. Das Wort sagt selbst nichts, es gibt dem Satz nur ein Verb.
-
-**Zurück** geht es genauso rückwärts: Aus dem Nomen wird das Verb, aus der Präposition die Konjunktion, und wer
-nach „durch“ stand, wird zum Subjekt.
-
-**Beispiel: Beispiel**
-
-Verbalstil: „Nachdem der Chor aufgetreten war, befragte ihn eine Reporterin.“
-
-Nominalstil: „Nach dem Auftritt des Chors erfolgte seine Befragung durch eine Reporterin.“
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-„Nach der Landung **das Flugzeug** …“ ist falsch: Hinter dem Nomen steht der **Genitiv** (**des
-Flugzeugs**). Prüfe mit der Frage „Wessen Landung?“.
-
-Auch die Zeit darf sich nicht ändern: „**Während** der Landung“ sagt etwas anderes als „**Nach** der
-Landung“.
-
-**Merke: Merke: die Umformprobe**
-
-1. Welches Verb wird zu welchem Nomen (oder umgekehrt)?
-2. Wer handelt, wen trifft es? Genitiv, „sein, ihr“ oder „durch“.
-3. Welche Zeit: nach, vor oder während?
+**Merke: Prüfe nach dem Umformen, ob Zeit und Rollen noch gleich sind.**
 
 ### Übung
 
@@ -118,13 +90,9 @@ Jetzt baust du den Satz selbst aus Karten.
 
 - Aufgabe `wer-fragt` (unten)
 
-### Deine Sätze
-
-- Aufgabe `eigener-satz` (unten)
-
 ### Aufgabe einstieg-raten
 
-- Aufgabe: Welcher Satz sagt dasselbe, so wie man es eher erzählen würde?
+- Aufgabe: Welcher Satz sagt dasselbe, so, wie du es erzählen würdest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Bevor der Zug ankam, wurde er gereinigt. – „Bevor“ dreht die Reihenfolge um: Die Reinigung kommt erst nach der Ankunft.
@@ -168,7 +136,8 @@ Jetzt baust du den Satz selbst aus Karten.
   - Nr. 21: Ausgangssatz: „Bevor die Expedition in die Antarktis aufbrach, beobachtete sie der Reporter.“ Im Nominalstil: „Vor dem Aufbruch der Expedition erfolgte ihre Beobachtung durch den Reporter.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Eine Angabe zum Ort fehlt.
   - Nr. 22: Ausgangssatz: „Nachdem der Hamster im Käfig geschlafen hatte, untersuchte ihn der Tierarzt.“ Im Nominalstil: „Nach dem Schlaf des Hamsters im Käfig erfolgte seine Untersuchung durch den Tierarzt.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Alles richtig umgeformt.
   - Nr. 23: Ausgangssatz: „Bevor der Patient im Krankenhaus aufwachte, untersuchte ihn die Ärztin.“ Im Nominalstil: „Wegen des Aufwachens des Patienten im Krankenhaus erfolgte seine Untersuchung durch die Ärztin.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Der Satz sagt etwas anderes (Zeit oder Grund).
-- Hier stehen die Nummern 1 bis 23 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 24: Ausgangssatz: „Während der Schüler am Tisch arbeitete, beobachtete ihn der Lehrer.“ Im Nominalstil: „Während der Arbeit des Schülers erfolgte seine Beobachtung durch den Lehrer.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Eine Angabe zum Ort fehlt.
+- Hier stehen die Nummern 1 bis 24 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe umformen-pruefen-verbal
 
@@ -203,7 +172,9 @@ Jetzt baust du den Satz selbst aus Karten.
   - Nr. 20: Ausgangssatz: „Nach dem Eintreffen des Schiffes im Hafen erfolgte seine Kontrolle durch den Hafenmeister.“ Im Verbalstil: „Weil das Schiff im Hafen eingetroffen war, kontrollierte es der Hafenmeister.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Der Satz sagt etwas anderes (Zeit oder Grund).
   - Nr. 21: Ausgangssatz: „Vor dem Aufbruch der Expedition in die Antarktis erfolgte ihre Beobachtung durch den Reporter.“ Im Verbalstil: „Bevor die Expedition aufbrach, beobachtete sie der Reporter.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Eine Angabe zum Ort fehlt.
   - Nr. 22: Ausgangssatz: „Nach dem Schlaf des Hamsters im Käfig erfolgte seine Untersuchung durch den Tierarzt.“ Im Verbalstil: „Nachdem der Hamster im Käfig geschlafen hatte, untersuchte ihn der Tierarzt.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Alles richtig umgeformt.
-- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 23: Ausgangssatz: „Vor dem Aufwachen des Patienten im Krankenhaus erfolgte seine Untersuchung durch die Ärztin.“ Im Verbalstil: „Weil der Patient im Krankenhaus aufwachte, untersuchte ihn die Ärztin.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Der Satz sagt etwas anderes (Zeit oder Grund).
+  - Nr. 24: Ausgangssatz: „Während der Arbeit des Schülers am Tisch erfolgte seine Beobachtung durch den Lehrer.“ Im Verbalstil: „Während der Schüler arbeitete, beobachtete ihn der Lehrer.“ Was stimmt? 1. Alles richtig umgeformt. 2. Ein Fall ist falsch: So ist es kein richtiges Deutsch. 3. Der Satz sagt etwas anderes (Zeit oder Grund). 4. Die Rollen sind vertauscht: richtiges Deutsch, aber der Falsche handelt. 5. Eine Angabe zum Ort fehlt. → Lösung: Eine Angabe zum Ort fehlt.
+- Hier stehen die Nummern 1 bis 24 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe umformen-ordnen-verbal
 
@@ -238,7 +209,9 @@ Jetzt baust du den Satz selbst aus Karten.
   - Nr. 20: „Nach der Landung des Flugzeugs in Hamburg erfolgte seine Prüfung durch den Techniker.“ Baue daraus den Satz im Verbalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [in Hamburg] [es] [nachdem] [gelandet war] [der Techniker] [während] [das Flugzeug] [ihm] [prüfte] → Lösung: Nachdem das Flugzeug in Hamburg gelandet war, prüfte es der Techniker.
   - Nr. 21: „Nach dem Start der Rakete in Richtung Mars erfolgte ihre Überwachung durch den Funker.“ Baue daraus den Satz im Verbalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [in Richtung Mars] [sie] [ihr] [nachdem] [der Funker] [gestartet war] [die Rakete] [überwachte] [während] → Lösung: Nachdem die Rakete in Richtung Mars gestartet war, überwachte sie der Funker.
   - Nr. 22: „Nach dem Eintreffen des Schiffes im Hafen erfolgte seine Kontrolle durch den Hafenmeister.“ Baue daraus den Satz im Verbalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [es] [der Hafenmeister] [kontrollierte] [im Hafen] [eingetroffen war] [das Schiff] [nachdem] [während] [ihm] → Lösung: Nachdem das Schiff im Hafen eingetroffen war, kontrollierte es der Hafenmeister.
-- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 23: „Vor dem Aufbruch der Expedition in die Antarktis erfolgte ihre Beobachtung durch den Reporter.“ Baue daraus den Satz im Verbalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [aufbrach] [beobachtete] [ihr] [der Reporter] [in die Antarktis] [sie] [bevor] [während] [die Expedition] → Lösung: Bevor die Expedition in die Antarktis aufbrach, beobachtete sie der Reporter.
+  - Nr. 24: „Nach dem Schlaf des Hamsters im Käfig erfolgte seine Untersuchung durch den Tierarzt.“ Baue daraus den Satz im Verbalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [der Tierarzt] [ihm] [nachdem] [der Hamster] [bevor] [geschlafen hatte] [ihn] [untersuchte] [im Käfig] → Lösung: Nachdem der Hamster im Käfig geschlafen hatte, untersuchte ihn der Tierarzt.
+- Hier stehen die Nummern 1 bis 24 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe umformen-ordnen-nominal
 
@@ -273,7 +246,9 @@ Jetzt baust du den Satz selbst aus Karten.
   - Nr. 20: „Nachdem das Flugzeug in Hamburg gelandet war, prüfte es der Techniker.“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [des Flugzeugs] [seine Prüfung] [nach] [in Hamburg] [durch den Techniker] [während] [der Landung] [das Flugzeug] [erfolgte] → Lösung: Nach der Landung des Flugzeugs in Hamburg erfolgte seine Prüfung durch den Techniker.
   - Nr. 21: „Nachdem die Rakete in Richtung Mars gestartet war, überwachte sie der Funker.“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [der Rakete] [ihre Überwachung] [die Rakete] [nach] [durch den Funker] [in Richtung Mars] [dem Start] [erfolgte] [während] → Lösung: Nach dem Start der Rakete in Richtung Mars erfolgte ihre Überwachung durch den Funker.
   - Nr. 22: „Nachdem das Schiff im Hafen eingetroffen war, kontrollierte es der Hafenmeister.“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [seine Kontrolle] [durch den Hafenmeister] [erfolgte] [des Schiffes] [im Hafen] [dem Eintreffen] [nach] [während] [das Schiff] → Lösung: Nach dem Eintreffen des Schiffes im Hafen erfolgte seine Kontrolle durch den Hafenmeister.
-- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 23: „Bevor die Expedition in die Antarktis aufbrach, beobachtete sie der Reporter.“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [in die Antarktis] [erfolgte] [die Expedition] [durch den Reporter] [der Expedition] [ihre Beobachtung] [vor] [während] [dem Aufbruch] → Lösung: Vor dem Aufbruch der Expedition in die Antarktis erfolgte ihre Beobachtung durch den Reporter.
+  - Nr. 24: „Nachdem der Hamster im Käfig geschlafen hatte, untersuchte ihn der Tierarzt.“ Baue daraus den Satz im Nominalstil. Beginne mit dem Wort, das die Zeit nennt. Zwei Karten passen nicht. [durch den Tierarzt] [den Hamster] [nach] [dem Schlaf] [vor] [im Käfig] [seine Untersuchung] [erfolgte] [des Hamsters] → Lösung: Nach dem Schlaf des Hamsters im Käfig erfolgte seine Untersuchung durch den Tierarzt.
+- Hier stehen die Nummern 1 bis 24 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wer-fragt
 
@@ -286,16 +261,3 @@ Jetzt baust du den Satz selbst aus Karten.
 - Lösung: Das lässt der Satz offen.
 - Erklärung: Im Nominalstil kann unklar werden, wer handelt. Der Verbalstil sagt es: „Der Reporter befragte den Zeugen lange.“
 - Link: [../?via=tutor#wer-fragt](../?via=tutor#wer-fragt)
-
-### Aufgabe eigener-satz
-
-- Aufgabe: 1. Schreib einen eigenen Satz im Verbalstil mit „nachdem“, „bevor“ oder „während“. 2. Forme ihn in den Nominalstil um. 3. Schreib dazu, welchen Stil du hier besser findest, und warum.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In meinem ersten Satz tragen Verben die Handlung. Quelle: [/stil/umformen/#regel](../../../stil/umformen/#regel)
-  - P2 (Inhalt) Im zweiten Satz ist aus dem Verb ein Nomen geworden, und man erkennt, wer handelt. Quelle: [/stil/umformen/#regel](../../../stil/umformen/#regel)
-  - P3 (Inhalt) Zeit und Rollen sind in beiden Sätzen gleich. Quelle: [/stil/umformen/#regel](../../../stil/umformen/#regel)
-  - P4 (Form) Ich habe mit einem Grund gesagt, welcher Stil hier besser passt.
-- Musterantwort: Zum Beispiel: „Bevor die Gäste eintrafen, prüfte Lina den Tisch.“ Nominalstil: „Vor dem Eintreffen der Gäste erfolgte die Prüfung des Tisches durch Lina.“ Besser ist hier der Verbalstil: Er ist leichter zu lesen und sagt gleich, wer was tut. In einem Protokoll kann der Nominalstil passen, weil er knapp und sachlich klingt.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-satz](../?via=tutor#eigener-satz)
