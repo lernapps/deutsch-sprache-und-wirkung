@@ -1,0 +1,129 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "wandel/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/bedeutungswandel",
+        "deutsch/erbwort-lehnwort-fremdwort"
+      ]
+    },
+    {
+      "path": "wandel/ursachen/",
+      "title": "Warum ändert sich Sprache?",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "wandel/formen/",
+      "title": "Auch Grammatik wandelt sich",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "dialekt/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/standard-und-bildungssprache"
+    },
+    {
+      "path": "dialekt/merkmale/",
+      "title": "Woran erkennst du einen Dialekt?",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "dialekt/passend/",
+      "title": "Wann passt Dialekt?",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "stil/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/nominalisierung-grossschreiben"
+    },
+    {
+      "path": "stil/erkennen/",
+      "title": "Stil erkennen",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/umformen/",
+      "title": "Sätze umformen",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/fachsprache/",
+      "title": "Fachsprache",
+      "competencies": [
+        "fachsprache"
+      ]
+    },
+    {
+      "path": "ebenen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kommunikationsmodell"
+    },
+    {
+      "path": "ebenen/trennen/",
+      "title": "Zwei Ebenen in einem Satz",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "ebenen/stoerungen/",
+      "title": "Wenn es knirscht",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "beeinflussen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nachricht-und-kommentar",
+        "deutsch/rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "beeinflussen/woerter/",
+      "title": "Wörter, die färben",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "beeinflussen/saetze/",
+      "title": "Sätze, die lenken",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/muster/",
+      "title": "Muster der Abwertung",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/vermeiden/",
+      "title": "Fair formulieren",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    }
+  ]
+}
